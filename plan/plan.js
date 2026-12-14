@@ -417,7 +417,7 @@ function renderBooking() {
   $('#avail2').hidden = !!mine;
   // while the "last call" banner is on: if the house is not open for these dates, the waitlist takes the booking line's place
   const closed = !!A && A.state !== 'off' && !mine && !A.covers(state.from, state.to);
-  $('#avail-row').hidden = closed; $('#avail-closed').hidden = !closed; if (A) $('#avail-year').textContent = A.year;
+  $('#avail-row').hidden = closed; $('#avail-closed').hidden = !closed; if (A) $('#avail-year').textContent = A.year; $('#avail-wait').hidden = !document.querySelector('[data-waitlist]');
   if (closed) $('#avail2').hidden = true;
   const card = document.querySelector('#stay3 .avail'); if (card) card.hidden = !closed;
 }

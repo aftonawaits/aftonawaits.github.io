@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The House in Plan | Afton Awaits, Afton VA Rental</title>
+  <meta name="description" content="Afton Awaits in plan: the pool, the patio and every room of the house drawn from above, and a walk through the house from the front doors to the back porch.">
+  <link rel="canonical" href="https://aftonawaits.github.io/farmhouse/house/">
+  <meta name="theme-color" content="#f1ead9">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Afton Awaits">
+  <meta property="og:title" content="Afton Awaits: the house in plan">
+  <meta property="og:description" content="The grounds from above and the house on foot.">
+  <meta property="og:url" content="https://aftonawaits.github.io/farmhouse/house/">
+  <meta property="og:image" content="https://aftonawaits.github.io/farmhouse/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/farmhouse/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/farmhouse/apple-touch-icon.png">
+  <link rel="preload" href="/farmhouse/assets/bricolage-grotesque-latin-wght-normal-CWj9-4Zo.woff2" as="font" type="font/woff2" crossorigin>
+  <script>document.documentElement.classList.add('js')</script>
+<script>(function availRuntime(A, B, T) {
+  var P = new URLSearchParams(location.search), qd = P.get('date'), d = qd ? new Date(qd + 'T12:00:00') : new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; }, iso = function (x) { return x.getFullYear() + '-' + pad(x.getMonth() + 1) + '-' + pad(x.getDate()); }, today = iso(d);
+  var next = function (day, n) { var x = new Date(day + 'T12:00:00'); x.setDate(x.getDate() + (n || 1)); return iso(x); };
+  var closedIn = A.noCheckIn || [];
+  // the stays still open; one that can be joined late (Christmas) starts today once its first day has gone by
+  var open = !A.active ? [] : (A.openDates || []).filter(function (o) { return (o.lastArrival || o.from) >= today; }).map(function (o) {
+    var from = o.from > today ? o.from : today; while (closedIn.indexOf(from) >= 0 && from < o.to) from = next(from);
+    return { from: from, to: o.to, label: o.label, christmas: !!o.christmas, note: o.note || '', lastArrival: o.lastArrival || o.from }; }).filter(function (o) { return o.from < o.to && closedIn.indexOf(o.from) < 0; });
+  var state = !A.active ? 'off' : open.length ? 'open' : 'full';
+  var Y = A.nextYear, was = Y - 1, html = document.documentElement; html.dataset.avail = state;
+  // every open night: the nights of each open stay, and the midweek nights while they are open
+  var nights = {}, mark = function (from, last) { for (var x = from; x <= last; x = next(x)) if (x >= today) nights[x] = 1; };
+  open.forEach(function (o) { mark(o.from, next(o.to, -1)); }); if (A.active && A.midweekOpen) (A.midweekNights || []).forEach(function (r) { mark(r[0], r[1]); });
+  var midweek = A.active && A.midweekOpen && (A.midweekNights || []).some(function (r) { return r[1] >= today; });
+  /** Is the house open for a stay from..to? Every night must be open, and arrival must not fall on a no-check-in day. */
+  var covers = function (from, to) { if (!(from < to) || closedIn.indexOf(from) >= 0) return false; for (var x = from; x < to; x = next(x)) if (!nights[x]) return false; return true; };
+  /** The booking page on these dates, or null when the stay would start on a no-check-in day. */
+  var link = function (from, to) { if (closedIn.indexOf(from) >= 0) return null; var u = new URL(B.url), k; u.searchParams.set(B.start, from); u.searchParams.set(B.end, to); for (k in B.extra) u.searchParams.set(k, B.extra[k]); return u.href; };
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); };
+  var opens = A.nextYearOpens ? Y + ' opens ' + new Date(A.nextYearOpens + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + '.' : Y + ' opens soon.';
+  window.AA_AVAIL = { state: state, open: open, link: link, covers: covers, year: Y };
+  if (state === 'off') return;
+  // "Two December weekends and Christmas are all that's left", from the list
+  var WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'], xmas = open.some(function (o) { return o.christmas; }), ends = open.filter(function (o) { return !o.christmas; });
+  var months = ends.map(function (o) { return new Date(o.from + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' }); }), month = months.length && months.every(function (m) { return m === months[0]; }) ? months[0] + ' ' : '';
+  var count = ends.length ? (WORDS[ends.length] || ends.length) + ' ' + month + (ends.length === 1 ? 'weekend' : 'weekends') : '';
+  var left = count && xmas ? count + ' and Christmas are all that’s left' : count ? count + (ends.length === 1 ? ' is all that’s left' : ' are all that’s left') : 'Just Christmas is left';
+  var dateLinks = function () { return open.map(function (o) { return '<a data-avail-date href="' + esc(link(o.from, o.to)) + '" target="_blank" rel="noopener"' + (o.note ? ' title="' + esc(o.note) + '"' : '') + '>' + esc(o.label) + '</a>'; }).join(' · '); };
+  var keep = qd ? '?date=' + qd : '';
+  /** Fills the strip, the date line and the pill. Safe to call more than once: pages call it as soon as each piece has
+   *  been read (so nothing changes size after the first paint), and it runs again when the whole page is ready. */
+  var paint = function () {
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // the top strip
+    document.querySelectorAll('[data-avail-strip]').forEach(function (s) {
+      s.hidden = false; s.classList.add('strip--avail'); s.removeAttribute('target'); s.removeAttribute('rel');
+      if (state === 'open') { s.href = toDates; s.innerHTML = '<b>Last call for ' + was + '.</b> ' + left + ', and ' + Y + ' isn’t open yet. <u>See the dates →</u>'; }
+      else if (T.wait) { s.href = toWait; s.innerHTML = '<b>' + was + ' is full.</b> ' + opens + ' <u>Get first pick →</u>'; }
+      else { s.removeAttribute('href'); s.innerHTML = '<b>' + was + ' is full.</b> ' + opens; }   // no waitlist: the strip only says so
+    });
+    var pin = document.querySelector('.strip--pin'); if (pin) { var size = function () { html.style.setProperty('--avail-h', pin.offsetHeight + 'px'); }; size(); if (!pin.sized) { pin.sized = 1; addEventListener('resize', size); } }
+    // the date line: each date opens the booking page with those dates filled in
+    document.querySelectorAll('[data-avail-dates]').forEach(function (p) {
+      if (open.length) { var x = open.filter(function (o) { return o.christmas; })[0], by = x ? +x.lastArrival.slice(8) : 0, th = by % 10 === 1 && by !== 11 ? 'st' : by % 10 === 2 && by !== 12 ? 'nd' : by % 10 === 3 && by !== 13 ? 'rd' : 'th';
+        var small = [midweek ? 'Midweek nights are open too.' : '', x ? 'Christmas guests: arrive by the ' + by + th + '.' : ''].filter(Boolean).join(' ');
+        p.hidden = false; p.innerHTML = 'The last of ' + was + ' is going fast: ' + dateLinks() + '. After that, the calendar’s closed until ' + Y + '.' + (small ? '<small>' + small + '</small>' : ''); }
+      else if (p.dataset.availDates === 'full') { p.hidden = false; p.innerHTML = was + ' is full. ' + opens + (T.wait ? ' <a href="' + toWait + '">Get first pick →</a>' : ''); }
+    });
+    // on a phone the home page's photo carries a short pointer to that line (the line itself sits below the first screen)
+    document.querySelectorAll('[data-avail-pill]').forEach(function (p) { p.hidden = false; var a = p.firstElementChild; if (state !== 'open' && !T.wait) { p.hidden = true; return; } a.href = state === 'open' ? toDates : toWait; a.textContent = state === 'open' ? 'Last call for ' + was + '. See the dates' : was + ' is full. Get first pick of ' + Y; });
+    document.querySelectorAll('[data-avail-block]').forEach(function (b) { b.hidden = false; });
+  };
+  window.AA_AVAIL.paint = paint;
+  var run = function () {
+    paint();
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // booking buttons never open an empty calendar: they go to the list of open dates, or to the waitlist
+    var base = B.url.split('?')[0];
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.href.indexOf(base) !== 0 || a.hasAttribute('data-avail-date') || a.hasAttribute('data-avail-strip') || a.hasAttribute('data-avail-keep') || a.closest('[data-moment]')) return;
+      if (state === 'full' && !T.wait) return;   // nothing open and no waitlist: booking buttons stay as they are and open the booking page
+      a.removeAttribute('target'); a.removeAttribute('rel'); a.href = state === 'open' ? toDates : toWait;
+      if (state === 'full') { var t = a.children.length === 1 && !a.firstElementChild.children.length ? a.firstElementChild : a, said = t.textContent.trim().replace(/\.$/, '');
+        if ((!a.children.length || t !== a) && (said === T.book || said === T.direct)) t.textContent = a.classList.contains('hd__book') ? Y + ' waitlist' : 'Join the ' + Y + ' waitlist'; }
+    });
+    // a link to the waitlist puts the cursor in the email field
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href$="#waitlist"]'); if (a && form && a.pathname === location.pathname) setTimeout(function () { form.querySelector('input[type=email]').focus({ preventScroll: true }); }, 500); });
+    // the sign-up form
+    document.querySelectorAll('[data-waitlist]').forEach(function (f) {
+      var input = f.querySelector('input[type=email]'), err = f.querySelector('.wl__err'), btn = f.querySelector('button'), done = f.parentNode.querySelector('.wl__done');
+      var fail = function (msg) { err.textContent = msg; err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); };
+      input.addEventListener('input', function () { err.hidden = true; input.removeAttribute('aria-invalid'); });
+      f.addEventListener('submit', function (e) {
+        e.preventDefault(); var v = input.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return fail(v ? 'That doesn’t look like an email address. Please check it.' : 'Please enter your email address.');
+        var body = new URLSearchParams(new FormData(f)); body.set('email', v); body.set('page', location.pathname); btn.disabled = true;
+        fetch(f.getAttribute('action') || '/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
+          .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; })
+          .catch(function () { btn.disabled = false; fail('Sorry, that didn’t go through. Please try again in a moment.'); });
+      });
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})({"active":true,"openDates":[{"from":"2026-12-04","to":"2026-12-06","label":"Dec 4–6"},{"from":"2026-12-18","to":"2026-12-20","label":"Dec 18–20"},{"from":"2026-12-23","to":"2026-12-26","label":"Christmas","christmas":true,"lastArrival":"2026-12-24","note":"Arrive any day through Dec 24, leave by Dec 27. No check-in on Dec 25."}],"midweekOpen":true,"midweekNights":[["2026-12-01","2026-12-10"],["2026-12-13","2026-12-24"],["2026-12-26","2026-12-26"]],"noCheckIn":["2026-12-25"],"nextYear":2027,"nextYearOpens":null},{"url":"https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true","start":"startdate","end":"enddate","extra":{"adults1":"2","children1":"0"}},{"home":"/","book":"Check dates and book","direct":"Book direct and save","wait":false})</script>
+  <script type="module" crossorigin src="/farmhouse/assets/house-C7IRDE_S.js?v=1797263635"></script>
+  <link rel="modulepreload" crossorigin href="/farmhouse/assets/lenis-BT8RysTm.js?v=1797263635">
+  <link rel="stylesheet" crossorigin href="/farmhouse/assets/lenis-DcVB1IUU.css?v=1797263635">
+  <link rel="stylesheet" crossorigin href="/farmhouse/assets/house-CNgUUhP9.css?v=1797263635">
+</head>
+<body class="guide">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="gtop">
+    <a class="gtop__back" href="../"><span aria-hidden="true">←</span> Back to the day</a>
+    <p class="gtop__title"><a href="/plan/">Plan your trip</a></p>
+    <a class="btn btn--book" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener">Check dates and book</a>
+  </header>
+
+  <main id="main">
+    <section class="cover">
+      <p class="tag">Afton Awaits <span>Two plates</span></p>
+      <h1><span>The</span> <span>House</span></h1>
+      <div class="cover__row">
+        <p class="cover__lede">One level, three bedrooms, and a backyard with a pool in it. Two plates: the whole place from above, and the house on foot.</p>
+        <dl class="cover__meta"><div><dt>Bedrooms</dt><dd>3</dd></div><div><dt>Baths</dt><dd>2.5</dd></div><div><dt>Sleeps</dt><dd>6</dd></div></dl>
+      </div>
+      <svg class="contours" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M0 250c200-90 380-40 560-80s300-120 480-90 260 90 400 60"/><path d="M0 215c210-80 380-30 560-70s300-110 480-80 260 80 400 50"/><path d="M0 180c220-70 380-20 560-60s300-100 480-70 260 70 400 40"/><path d="M0 145c230-60 380-10 560-50s300-90 480-60 260 60 400 30"/><path d="M0 110c240-50 380 0 560-40s300-80 480-50 260 50 400 20"/><path d="M380 96c60-30 130-24 190-34s110-44 170-34"/></g></svg>
+    </section>
+
+    <!-- Plate I -->
+    <section class="plate1" id="grounds" aria-labelledby="p1-h">
+      <header class="phead">
+        <p class="tag">Plate I</p>
+        <h2 id="p1-h">The whole place, from directly above</h2>
+        <p>It starts as a real drone photograph of the backyard. Scroll, and it becomes a plan of the pool, the patio and every room in the house. Tap a number to see what it is.</p>
+      </header>
+      <div class="plan">
+        <div class="plan__stage">
+          <div class="plan__photo"><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAwAgCdASoOAAoABABoJbACdAEVineOM1BogAD5PjYf7VAqlBxDmfmTD8986v12pAX1Tk8fxCJ8akzDybS5Ops20KHQj7BHGnx+xAFu2sAAAA==);--ar:2560/1917"><source type="image/avif" srcset="/farmhouse/img/poolPlan-480.avif 480w, /farmhouse/img/poolPlan-800.avif 800w, /farmhouse/img/poolPlan-1200.avif 1200w, /farmhouse/img/poolPlan-1600.avif 1600w, /farmhouse/img/poolPlan-2400.avif 2400w" sizes="(min-width: 900px) 62vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/poolPlan-480.webp 480w, /farmhouse/img/poolPlan-800.webp 800w, /farmhouse/img/poolPlan-1200.webp 1200w, /farmhouse/img/poolPlan-1600.webp 1600w, /farmhouse/img/poolPlan-2400.webp 2400w" sizes="(min-width: 900px) 62vw, 100vw"><img src="/farmhouse/img/poolPlan-1200.jpg" width="2560" height="1917" alt="Drone photo looking straight down on the rectangular pool, pool house, hot tub and the round stone patio with its fire pit." loading="lazy" decoding="async"></picture></div>
+          <svg class="plan__svg" viewBox="0 -230 1620 990" role="img" aria-labelledby="plan-t">
+            <title id="plan-t">Plan of the whole property from above. On the left, the fenced pool with the pool house and hot tub. On the right, the house: two queen bedrooms and a bath at one end, the living room, kitchen and dining table in the middle, and the king suite at the other end. A covered porch and a round stone patio with a fire pit sit between the house and the pool, and a long front porch runs along the far side.</title>
+            <defs>
+              <pattern id="water" width="26" height="12" patternUnits="userSpaceOnUse"><path d="M0 6c4-5 9-5 13 0s9 5 13 0" fill="none" stroke="#2f7f84" stroke-width="1.2"/></pattern>
+              <pattern id="stone" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 11h9v-11M9 11v11M9 16h13M15 0v16" fill="none" stroke="currentColor" stroke-width=".7" opacity=".45"/></pattern>
+              <pattern id="mulch" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="currentColor" opacity=".45"/></pattern>
+            </defs>
+            <g class="ink" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+              <path class="soft" d="M180 556c20 104 150 144 240 134s150-80 180-134Z" fill="url(#mulch)" stroke-dasharray="3 5"/>
+              <rect x="151" y="221" width="495" height="302" fill="#fffdf6"/>
+              <rect x="249" y="154" width="63" height="67" fill="#fffdf6"/>
+              <rect x="551" y="157" width="95" height="64" fill="#fffdf6"/>
+              <rect class="fence" x="106" y="134" width="576" height="422" stroke-dasharray="1 9" stroke-width="4"/>
+              <rect x="646" y="351" width="197" height="42" fill="#fffdf6"/>
+              <g class="hs" data-n="1"><rect x="194" y="287" width="388" height="170" rx="14" fill="#cfe6e4"/><rect x="194" y="287" width="388" height="170" rx="14" fill="url(#water)"/><path d="M366 457a34 34 0 0 0 68 0" fill="#cfe6e4"/><path d="M500 289v166M510 289v166M521 289v166" stroke-width="1"/></g>
+              <g class="hs" data-n="3"><rect x="311" y="49" width="208" height="130" fill="#e7dfcb"/><path d="M311 49l62 58h84l62-58M311 179l62-72M519 179l-62-72" stroke-width="1.2"/></g>
+              <g class="hs" data-n="2"><path d="M594 146h46a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12h-46a12 12 0 0 1-12-12v-30Z" fill="#cfe6e4"/><circle cx="617" cy="179" r="17" stroke-width="1"/></g>
+              <g stroke-width="1.4"><circle cx="513" cy="231" r="9"/><rect x="484" y="222" width="14" height="18" rx="3"/><rect x="528" y="222" width="14" height="18" rx="3"/></g>
+              <g class="hs" data-n="4" stroke-width="1.4"><rect x="488" y="496" width="18" height="27" rx="3"/><rect x="527" y="496" width="18" height="27" rx="3"/><rect x="574" y="492" width="18" height="27" rx="3" transform="rotate(-14 583 505)"/><rect x="598" y="494" width="18" height="27" rx="3"/><circle cx="558" cy="520" r="9" fill="#b23a2a" stroke="#b23a2a"/></g>
+              <!-- The house, drawn from the builder's plan (simplified, not to scale). Back wall faces the pool. -->
+              <g class="hs" data-n="7"><rect x="843" y="14" width="172" height="300" fill="#fffdf6" stroke-dasharray="6 5"/><g stroke-width="1.4"><circle cx="850" cy="22" r="5" fill="currentColor"/><circle cx="850" cy="306" r="5" fill="currentColor"/><rect x="900" y="110" width="20" height="26" rx="4"/><rect x="900" y="150" width="20" height="26" rx="4"/><circle cx="945" cy="143" r="13"/></g></g>
+              <g class="hs" data-n="15"><rect x="1457" y="14" width="113" height="473" fill="#fffdf6" stroke-dasharray="6 5"/><g stroke-width="1.4"><rect x="1526" y="50" width="26" height="58" rx="5"/><rect x="1530" y="372" width="22" height="22" rx="5"/><rect x="1530" y="412" width="22" height="22" rx="5"/></g></g>
+              <rect class="shell" x="1015" y="-203" width="442" height="855" fill="#fffdf6" stroke-width="5"/>
+              <g class="hs" data-n="12"><path d="M1015-203h165v180h-165ZM1292-203h165v180h-165Z" fill="#f3ead6"/><g stroke-width="1.3"><rect x="1050" y="-190" width="96" height="112" rx="6" fill="#fffdf6"/><rect x="1056" y="-184" width="39.0" height="22" rx="5"/><rect x="1101.0" y="-184" width="39.0" height="22" rx="5"/><path d="M1050 -150h96"/><rect x="1326" y="-190" width="96" height="112" rx="6" fill="#fffdf6"/><rect x="1332" y="-184" width="39.0" height="22" rx="5"/><rect x="1377.0" y="-184" width="39.0" height="22" rx="5"/><path d="M1326 -150h96"/><path d="M1015-23h165v37h-165M1292-23h165v37h-165" stroke-dasharray="3 4"/></g></g>
+              <g class="hs" data-n="13"><rect x="1180" y="-203" width="112" height="150" fill="#dfeceb"/><g stroke-width="1.3"><rect x="1190" y="-196" width="92" height="40" rx="12" fill="#fffdf6"/><ellipse cx="1205" cy="-128" rx="11" ry="14" fill="#fffdf6"/><rect x="1238" y="-112" width="46" height="24" rx="4" fill="#fffdf6"/></g></g>
+              <g class="hs" data-n="8"><rect x="1232" y="14" width="225" height="300" fill="#fbf3e1"/><g stroke-width="1.3"><rect x="1290" y="60" width="110" height="38" rx="9" fill="#fffdf6"/><rect x="1262" y="118" width="38" height="96" rx="9" fill="#fffdf6"/><rect x="1326" y="130" width="56" height="62" rx="6"/><rect x="1300" y="296" width="96" height="14" fill="currentColor" stroke="none"/></g></g>
+              <g class="hs" data-n="10"><rect x="1015" y="14" width="217" height="113" fill="#fbf3e1"/><g stroke-width="1.3"><rect x="1078" y="48" width="96" height="44" rx="5" fill="#fffdf6"/><path d="M1086 40h80M1086 100h80"/></g></g>
+              <g class="hs" data-n="9"><rect x="1015" y="127" width="217" height="187" fill="#f3ead6"/><g stroke-width="1.3"><path d="M1015 140h30v144h187v30h-217Z" fill="#fffdf6"/><rect x="1088" y="160" width="52" height="92" rx="5" fill="#fffdf6"/><circle cx="1158" cy="180" r="7"/><circle cx="1158" cy="206" r="7"/><circle cx="1158" cy="232" r="7"/></g></g>
+              <g class="hs" data-n="11"><path d="M1240 319h217v333h-217Z" fill="#f3ead6"/><g stroke-width="1.3"><rect x="1300" y="350" width="118" height="124" rx="6" fill="#fffdf6"/><rect x="1306" y="356" width="50.0" height="22" rx="5"/><rect x="1362.0" y="356" width="50.0" height="22" rx="5"/><path d="M1300 390h118"/><path d="M1240 532h217"/><rect x="1262" y="538" width="150" height="20" rx="3" fill="#fffdf6"/><ellipse cx="1340" cy="618" rx="46" ry="22" fill="#fffdf6"/><rect x="1412" y="578" width="38" height="66" fill="#fffdf6"/><ellipse cx="1262" cy="612" rx="11" ry="14" fill="#fffdf6"/><path d="M1015 532h225v120" stroke-dasharray="3 4"/></g></g>
+              <g class="hs" data-n="14"><rect x="1015" y="319" width="217" height="213" fill="#dfeceb"/><g stroke-width="1.3"><path d="M1015 420h217M1127 319v101M1127 420v112"/><rect x="1150" y="486" width="34" height="38" rx="4" fill="#fffdf6"/><rect x="1190" y="486" width="34" height="38" rx="4" fill="#fffdf6"/><ellipse cx="1050" cy="392" rx="11" ry="14" fill="#fffdf6"/></g></g>
+              <g class="walls" stroke-width="3"><path d="M1015 14h217M1292 14h165M1015 314h217v5M1240 319h217M1232 319v333M1240 319v333M1180-203v217M1292-203v217M1015 532h217"/><path d="M1232 14v40M1232 274v40" /></g>
+              <g class="doors" stroke="#fffdf6" stroke-width="7"><path d="M1457 140v54"/><path d="M1015 46v40"/><path d="M1015 340v34"/><path d="M1232 420v0"/></g>
+              <g class="doors2" stroke-width="1.6"><path d="M1457 140a54 54 0 0 1 30 27M1457 194a54 54 0 0 0 30-27"/><path d="M1015 46a40 40 0 0 0-40 40"/><path d="M1015 374a34 34 0 0 1-34-34"/></g>
+              <g class="rooms" font-family="DM Mono, monospace" font-size="15" text-anchor="middle" fill="currentColor" stroke="none"><text x="1345" y="260">LIVING</text><text x="1124" y="272">KITCHEN</text><text x="1348" y="500">KING</text><text x="1098" y="-48">QUEEN</text><text x="1374" y="-48">QUEEN</text><text x="929" y="250">PORCH</text><text x="1513" y="250" transform="rotate(90 1513 250)">FRONT PORCH</text><text x="1124" y="600">CLOSET</text></g>
+              <g class="patio"><circle cx="850" cy="511" r="114"/><rect x="843" y="334" width="172" height="200"/><circle cx="850" cy="511" r="113" fill="#fffdf6" stroke="none"/><rect x="844" y="335" width="171" height="198" fill="#fffdf6" stroke="none"/><circle cx="850" cy="511" r="113" fill="url(#stone)" stroke="none"/><rect x="844" y="335" width="171" height="198" fill="url(#stone)" stroke="none"/></g>
+              <g class="hs" data-n="6"><rect x="857" y="314" width="96" height="21" fill="#e7dfcb"/><path d="M880 314v21M925 314v21" stroke-width="1"/></g>
+              <g class="hs" data-n="5"><circle cx="849" cy="516" r="21" fill="#fffdf6"/><circle cx="849" cy="516" r="8" fill="#b23a2a" stroke="none" opacity=".85"/><g stroke-width="1.4" fill="#fffdf6"><rect x="849" y="456" width="18" height="18" rx="4" transform="rotate(12 858 465)"/><rect x="798" y="474" width="18" height="18" rx="4" transform="rotate(-40 807 483)"/><rect x="888" y="492" width="18" height="18" rx="4" transform="rotate(60 897 501)"/><rect x="806" y="545" width="18" height="18" rx="4" transform="rotate(-130 815 554)"/><rect x="867" y="549" width="18" height="18" rx="4" transform="rotate(150 876 558)"/></g></g>
+              <g class="shrubs" stroke-width="1.2"><circle cx="186" cy="120" r="12"/><circle cx="230" cy="112" r="12"/><circle cx="283" cy="102" r="13"/><circle cx="364" cy="30" r="13"/><circle cx="410" cy="14" r="12"/><circle cx="460" cy="14" r="13"/><circle cx="500" cy="34" r="12"/><circle cx="542" cy="80" r="13"/><circle cx="592" cy="104" r="12"/><circle cx="646" cy="124" r="12"/><circle cx="734" cy="440" r="10"/><circle cx="716" cy="484" r="10"/><circle cx="706" cy="528" r="10"/><circle cx="724" cy="600" r="10"/><circle cx="766" cy="632" r="10"/><circle cx="838" cy="652" r="10"/><circle cx="916" cy="640" r="10"/><circle cx="958" cy="594" r="10"/><circle cx="778" cy="410" r="10"/><circle cx="810" cy="344" r="9"/></g>
+            </g>
+            <g class="nums" font-family="DM Mono, monospace" font-size="24" text-anchor="middle">
+              <g data-n="1"><circle cx="388" cy="372" r="24"/><text x="388" y="380">1</text></g>
+              <g data-n="2"><circle cx="617" cy="179" r="24"/><text x="617" y="187">2</text></g>
+              <g data-n="3"><circle cx="415" cy="140" r="24"/><text x="415" y="148">3</text></g>
+              <g data-n="4"><circle cx="545" cy="560" r="24"/><text x="545" y="568">4</text></g>
+              <g data-n="5"><circle cx="849" cy="590" r="24"/><text x="849" y="598">5</text></g>
+              <g data-n="6"><circle cx="975" cy="324" r="24"/><text x="975" y="332">6</text></g>
+              <g data-n="7"><circle cx="929" cy="90" r="24"/><text x="929" y="98">7</text></g>
+              <g data-n="8"><circle cx="1345" cy="160" r="24"/><text x="1345" y="168">8</text></g>
+              <g data-n="9"><circle cx="1196" cy="160" r="24"/><text x="1196" y="168">9</text></g>
+              <g data-n="10"><circle cx="1196" cy="52" r="24"/><text x="1196" y="60">10</text></g>
+              <g data-n="11"><circle cx="1359" cy="560" r="24"/><text x="1359" y="568">11</text></g>
+              <g data-n="12"><circle cx="1098" cy="-150" r="24"/><text x="1098" y="-142">12</text></g>
+              <g data-n="13"><circle cx="1236" cy="-76" r="24"/><text x="1236" y="-68">13</text></g>
+              <g data-n="14"><circle cx="1071" cy="470" r="24"/><text x="1071" y="478">14</text></g>
+              <g data-n="15"><circle cx="1500" cy="450" r="24"/><text x="1500" y="458">15</text></g>
+            </g>
+          </svg>
+          <button class="plan__toggle" type="button" aria-pressed="false">Show the photograph</button>
+        </div>
+        <ol class="key" role="list">
+          <li><button type="button" data-n="1"><b>1</b><span><strong>The pool</strong> Saltwater, private, open May to September. Steps at one end and a round ledge on the long side.</span></button></li>
+          <li><button type="button" data-n="2"><b>2</b><span><strong>The hot tub</strong> In the corner of the pool deck, facing the lawn and the ridge.</span></button></li>
+          <li><button type="button" data-n="3"><b>3</b><span><strong>The pool house</strong> The small hip-roofed building at the head of the pool.</span></button></li>
+          <li><button type="button" data-n="4"><b>4</b><span><strong>Loungers and the red umbrella</strong> The one red thing in every pool photograph.</span></button></li>
+          <li><button type="button" data-n="5"><b>5</b><span><strong>The fire circle</strong> A round stone patio with a fire at the center and chairs around it. This is where sunset happens.</span></button></li>
+          <li><button type="button" data-n="6"><b>6</b><span><strong>The outdoor kitchen</strong> Gas grill and sink, built in stone under the porch roof.</span></button></li>
+          <li><button type="button" data-n="7"><b>7</b><span><strong>The covered porch</strong> Under its own roof at the back of the house, between the kitchen and the pool. The outdoor kitchen is at its corner.</span></button></li>
+          <li><button type="button" data-n="8"><b>8</b><span><strong>The living room</strong> Straight in from the front doors. Two sofas, a gas fireplace and the television.</span></button></li>
+          <li><button type="button" data-n="9"><b>9</b><span><strong>The kitchen</strong> Open to the living room, with an island that seats three.</span></button></li>
+          <li><button type="button" data-n="10"><b>10</b><span><strong>The table</strong> Seats six. The glass door beside it opens onto the covered porch.</span></button></li>
+          <li><button type="button" data-n="11"><b>11</b><span><strong>The king suite</strong> At the quiet end of the house: a king bed, an electric fireplace, a walk-in closet, and a bath with a soaking tub, a double vanity and a walk-in shower.</span></button></li>
+          <li><button type="button" data-n="12"><b>12</b><span><strong>The two queen bedrooms</strong> At the other end, either side of the hall bath. The Iron Bed and the Teal Room.</span></button></li>
+          <li><button type="button" data-n="13"><b>13</b><span><strong>The hall bath</strong> Between the queen bedrooms, with a tub and shower.</span></button></li>
+          <li><button type="button" data-n="14"><b>14</b><span><strong>Laundry and the half bath</strong> Washer and dryer, and a half bath by the back door, a few steps from the patio and the pool.</span></button></li>
+          <li><button type="button" data-n="15"><b>15</b><span><strong>The front porch</strong> Runs along the front of the house. A swing and rocking chairs.</span></button></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Plate II -->
+    <section class="plate2" id="house" aria-labelledby="p2-h">
+      <header class="phead">
+        <p class="tag">Plate II</p>
+        <h2 id="p2-h">The house, on foot</h2>
+        <p>From the front doors to the last chair on the patio. About ninety seconds if nobody stops you.</p>
+      </header>
+      <div class="walk">
+        <svg class="walk__line" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 10 100"><path d="M5 0V100" vector-effect="non-scaling-stroke"/></svg>
+        <ol role="list">
+          <li class="stop"><p class="stop__n">A</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwBACdASoOABUAPxFysFAsJqSisAgBgCIJaAC1AuATQAG9rNOKIFzvGOV8IAD9U8INWPpfNEMl2LjdygNmjUFLsUD5RQgUJm/rXo1dA1eaX5LvI+XrrWqQ+os9b1OCY3EdqZ2EdwH+/VCf8ZYhkAb/+ICAAAAA);--ar:1024/1536"><source type="image/avif" srcset="/farmhouse/img/frontDoors-480.avif 480w, /farmhouse/img/frontDoors-800.avif 800w, /farmhouse/img/frontDoors-1024.avif 1024w" sizes="(min-width: 900px) 22vw, 60vw"><source type="image/webp" srcset="/farmhouse/img/frontDoors-480.webp 480w, /farmhouse/img/frontDoors-800.webp 800w, /farmhouse/img/frontDoors-1024.webp 1024w" sizes="(min-width: 900px) 22vw, 60vw"><img src="/farmhouse/img/frontDoors-1024.jpg" width="1024" height="1536" alt="The black double front doors, each with a basket of cream flowers hanging on the glass." loading="lazy" decoding="async"></picture></figure><div><h3>The front doors</h3><p>Black, double, with a keypad. Your code arrives before you do.</p></div></li>
+          <li class="stop"><p class="stop__n">B</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOAAkABABoJQBOgCPRr7F0p8IAAP7pXzDDD4WMnYj0zKAnLcsXbF9R2DN/Z75DYitw4LhDGrGTrGUZk+MBeSu/P4F1AAAA);--ar:1024/683"><source type="image/avif" srcset="/farmhouse/img/living-480.avif 480w, /farmhouse/img/living-800.avif 800w, /farmhouse/img/living-1024.avif 1024w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/living-480.webp 480w, /farmhouse/img/living-800.webp 800w, /farmhouse/img/living-1024.webp 1024w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/living-1024.jpg" width="1024" height="683" alt="Living room with two cream sofas, a live-edge wood coffee table and a gas fire burning in a black fireplace wall." loading="lazy" decoding="async"></picture></figure><div><h3>The living room</h3><p>Two sofas, a gas fireplace in a black wall, a smart TV above it.</p></div></li>
+          <li class="stop"><p class="stop__n">C</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoOAAkABABoJZACdAD6vCjwAPz59yQparGBVSBGusECi/Mgl0Yx2YO3sukayRs5x0KCco3HcrLddlVNuUB9ZkUUAAA=);--ar:1024/683"><source type="image/avif" srcset="/farmhouse/img/kitchen-480.avif 480w, /farmhouse/img/kitchen-800.avif 800w, /farmhouse/img/kitchen-1024.avif 1024w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/kitchen-480.webp 480w, /farmhouse/img/kitchen-800.webp 800w, /farmhouse/img/kitchen-1024.webp 1024w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/kitchen-1024.jpg" width="1024" height="683" alt="Kitchen with a long white quartz island, white cabinets, gray tile and a natural wood range hood." loading="lazy" decoding="async"></picture></figure><div><h3>The kitchen</h3><p>Fully equipped, with an island that seats three. Coffee is provided.</p></div></li>
+          <li class="stop"><p class="stop__n">D</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAQCdASoOAAkABABoJQBOgBBR+2AA38bUgRleN2ZvaeNt8UdWqoFwr/tqYabY5agLrG8wTzfA4CvophX9luVd9ACj1g8mrcAAAA==);--ar:1024/683"><source type="image/avif" srcset="/farmhouse/img/dining-480.avif 480w, /farmhouse/img/dining-800.avif 800w, /farmhouse/img/dining-1024.avif 1024w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/dining-480.webp 480w, /farmhouse/img/dining-800.webp 800w, /farmhouse/img/dining-1024.webp 1024w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/dining-1024.jpg" width="1024" height="683" alt="Farm table with a bench and black chairs beside a glass door; the mountain is visible through it." loading="lazy" decoding="async"></picture></figure><div><h3>The table</h3><p>Seats six. The glass door beside it leads straight to the patio.</p></div></li>
+          <li class="stop"><p class="stop__n">E</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAACwAQCdASoOAAkABABoJYgCdADcdZMYAP6Q3yWY7dLnEphg7W80pM9Zx2tfjNFwmp/x1gAA);--ar:1024/683"><source type="image/avif" srcset="/farmhouse/img/hallway-480.avif 480w, /farmhouse/img/hallway-800.avif 800w, /farmhouse/img/hallway-1024.avif 1024w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/hallway-480.webp 480w, /farmhouse/img/hallway-800.webp 800w, /farmhouse/img/hallway-1024.webp 1024w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/hallway-1024.jpg" width="1024" height="683" alt="Hallway with oak floors and a white panelled wall of coat hooks, a bedroom at the far end." loading="lazy" decoding="async"></picture></figure><div><h3>The hall</h3><p>A wall of hooks, and three bedrooms off it: one king, two queens. Two and a half baths.</p></div></li>
+          <li class="stop"><p class="stop__n">F</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAABQAgCdASoOAAkABABoJZACdAYuvzg4mqVBagAA/VOPZrzVs0lwnPswfOZgjVF1E5SMANJbFDzXvk+OcbTAOM3Ium6f0jfsrGVtkgoqAAA=);--ar:1024/683"><source type="image/avif" srcset="/farmhouse/img/king-480.avif 480w, /farmhouse/img/king-800.avif 800w, /farmhouse/img/king-1024.avif 1024w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/king-480.webp 480w, /farmhouse/img/king-800.webp 800w, /farmhouse/img/king-1024.webp 1024w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/king-1024.jpg" width="1024" height="683" alt="King bedroom with a deep teal wall, a whitewashed bed frame, a red patterned rug and a window onto the lawn." loading="lazy" decoding="async"></picture></figure><div><h3>The king room</h3><p>Electric fireplace, walk-in closet, and a bathroom with a soaking tub.</p></div></li>
+          <li class="stop"><p class="stop__n">G</p><figure><picture class="pic " style="--lqip:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoOAAkABABoJZACdAEQE6cYFrGoAPzq1AWxxUatR1B6vSknsr3z8zN0ITD3F4w8HuAioHxvkVsIaP47Qk4uTdLQJGmVkAAA);--ar:2560/1707"><source type="image/avif" srcset="/farmhouse/img/porchView-480.avif 480w, /farmhouse/img/porchView-800.avif 800w, /farmhouse/img/porchView-1200.avif 1200w, /farmhouse/img/porchView-1600.avif 1600w, /farmhouse/img/porchView-2400.avif 2400w" sizes="(min-width: 900px) 36vw, 100vw"><source type="image/webp" srcset="/farmhouse/img/porchView-480.webp 480w, /farmhouse/img/porchView-800.webp 800w, /farmhouse/img/porchView-1200.webp 1200w, /farmhouse/img/porchView-1600.webp 1600w, /farmhouse/img/porchView-2400.webp 2400w" sizes="(min-width: 900px) 36vw, 100vw"><img src="/farmhouse/img/porchView-1200.jpg" width="2560" height="1707" alt="View from under the covered back porch: wooden Adirondack chairs, the stone patio, and a rounded mountain beyond the trees." loading="lazy" decoding="async"></picture></figure><div><h3>The back porch</h3><p>Out the door and under the roof. The view starts here and the walk ends.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="gend">
+      <h2>That is the house.</h2>
+      <p><a class="btn btn--big" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener">Check dates and book</a></p>
+      <p class="proof">5.0 ★ from 52 stays · Guest Favorite (top 5% on Airbnb) · Superhost host</p><p class="proof proof--safe">Same house as our Guest Favorite Airbnb listing · Secure booking through eviivo · Jamie usually replies within the hour.</p>
+      <p><strong>Book direct and save.</strong> No booking-site service fees.</p>
+      <p><a href="../">Go back and spend the day</a>, or <a href="/plan/">plan your trip</a></p>
+    </section>
+  </main>
+  <style>.hd{z-index:30;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#f3eadb;background:#17120feb;border-bottom:1px solid #c8955a47;justify-content:space-between;align-items:center;gap:.75rem;padding:.6rem clamp(.75rem,3vw,2rem);display:flex;position:sticky;top:0}.hd .mark{color:#f3eadb;white-space:nowrap;text-decoration:none}.hd nav{font-family:var(--sans);align-items:center;gap:.5rem;font-size:.875rem;display:flex}.hd nav a{white-space:nowrap;border:1px solid #0000;border-radius:99px;padding:.45rem .95rem;font-weight:600;line-height:1.2;text-decoration:none}.hd nav a.hd__link{color:#b5a48f;text-underline-offset:.3em;padding-inline:.2rem;font-weight:500;text-decoration:underline}.hd nav a.hd__link:hover{color:#f3eadb}.hd__plan{color:#f3eadb;border-color:#c8955a!important}.hd__plan:hover{background:#c8955a29}.hd__book{color:#2a2019;background:#d6a45e;border-color:#d6a45e!important}.hd__book:hover{background:#e0b577}@media (width<=520px){.hd{gap:.4rem;padding-inline:.7rem}.hd .mark{font-size:1.02rem}.hd nav{gap:.35rem;font-size:.75rem}.hd nav a{padding:.4rem .6rem}.hd nav a.hd__link{display:none}}@media (width<=370px){.hd .mark em{display:none}}.ft{padding:2.6rem clamp(1.1rem, 4vw, 4rem) calc(2.8rem + env(safe-area-inset-bottom));color:#f3eadb;font-family:var(--sans);background:#17120f;border-top:1px solid #c8955a47;justify-items:start;gap:.7rem;font-size:.9375rem;display:grid}.ft p{margin:0}.ft .mark{color:#f3eadb;font-size:1.5rem}.ft .mark em{color:#d6a45e}.ft__where,.ft__note{color:#b5a48f}.ft__note{max-width:46rem;font-size:.8125rem}.ft nav{flex-wrap:wrap;gap:.3rem 1.4rem;display:flex}.ft nav a{color:#f3eadb;text-underline-offset:.3em;padding:.35rem 0;text-decoration-color:#c8955a}.ft nav a:hover{color:#f0b352}.ft__book{margin-top:.5rem!important}.ft .btn{color:#2a2019;background:#d6a45e;border:1px solid #d6a45e;border-radius:99px;align-items:center;min-height:3rem;padding:.55rem 1.4rem;font-weight:600;text-decoration:none;display:inline-flex}.proof{font-family:var(--sans);letter-spacing:.01em;color:color-mix(in srgb, currentColor 78%, transparent);margin:.7rem 0 0;font-size:.8125rem;line-height:1.45}.proof--safe{opacity:.9;margin-top:.25rem;font-size:.78rem}[data-season=pool] .s-cool,[data-season=cool] .s-pool,[data-snow=on] .w-off,[data-snow=off] .w-on,html:not([data-snow]) .w-on{display:none!important}.iglink{min-height:2.75rem;color:inherit;text-underline-offset:.3em;align-items:center;gap:.4rem;text-decoration-color:#c8955a;display:inline-flex}.iglink .ig{flex:none}.iglink:hover{color:#f0b352}.ft nav a.ft__ig{color:#d6a45e;padding:0}.ft nav a.ft__ig span{color:#f3eadb}.ft__insta{white-space:nowrap}.ft__insta .ft__ig{vertical-align:middle;color:#d6a45e;margin-left:.25em}.ft__insta .ft__ig span{color:#f3eadb}.tagus{max-width:44rem;padding:0 var(--gutter,1.1rem);text-align:center;font-family:var(--serif);color:var(--ink-soft,inherit);margin:2.2rem auto 0;font-size:1.0625rem;font-style:italic}.strip--avail{text-align:center;font-family:var(--serif);margin:0;padding:.6rem 1rem;font-size:.9375rem;font-style:italic;line-height:1.4;text-decoration:none;display:block;color:#d6a45e!important;background:#17120f!important;border-block:1px solid #c8955a80!important}@keyframes strip-in{0%{transform:translateY(-100%)}}@keyframes aa-fade{0%{opacity:0}}@keyframes aa-draw{0%{stroke-dashoffset:1px}}.mo .strip--avail,.mo[data-avail=off] .strip{animation:strip-in var(--t-fast,.2s) cubic-bezier(.2, .7, .1, 1) both}.mo .wl__done{animation:aa-fade var(--t-mid,.4s) both}.mo .wl__err{animation:aa-fade var(--t-fast,.2s) both}.wl__done svg{vertical-align:-.15em;fill:none;stroke:#8a5a22;stroke-width:2.4px;stroke-linecap:round;stroke-linejoin:round;width:1.1em;height:1.1em;margin-right:.35em}.wl__done path{stroke-dasharray:1}.mo .wl__done path{animation:aa-draw var(--t-mid,.4s) cubic-bezier(.2, .7, .1, 1) var(--t-fast,.2s) both}.strip--avail[hidden]{display:none}.strip--pin{z-index:60;position:sticky;top:0}.strip--avail b{font-weight:500;color:#f3eadb!important}.strip--avail u{text-underline-offset:.3em;white-space:nowrap}.strip--avail:hover{background:#221a15!important}html:not([data-avail=off]) [data-avail-strip]:not(.strip--avail){visibility:hidden}html:not([data-avail=off]) [data-moment]{display:none!important}.avail{gap:1rem;display:grid}.avail[hidden]{display:none}.avail__dates{font-family:var(--serif);margin:0;font-size:1.125rem;line-height:1.5}.avail__dates small{opacity:.85;margin-top:.15rem;font-size:.9375rem;font-style:italic;display:block}.avail__dates[hidden]{display:none}.avail__dates a{color:#d6a45e;font-weight:600;font-family:var(--sans);text-underline-offset:.3em;white-space:nowrap;padding:.5rem 0;font-size:1rem;display:inline-block}.avail__dates a:hover{color:#f0b352}.wl-card{color:#2a2019;text-align:left;background:#efe6d8;border:1px solid #2a201924;border-radius:1.1rem;max-width:34rem;padding:1.2rem 1.25rem 1.1rem}.wl{gap:.6rem;margin:0;display:grid}.wl[hidden]{display:none}.wl__h{font-family:var(--serif);letter-spacing:-.01em;color:#2a2019;margin:0;font-size:1.45rem;font-style:normal;font-weight:400;line-height:1.15}.wl__p{font-family:var(--sans);color:#2a2019;max-width:none;margin:0;font-size:1rem;line-height:1.5}.wl__row{flex-wrap:wrap;gap:.5rem;margin-top:.2rem;display:flex}.wl__row input{color:#2a2019;min-width:0;min-height:3rem;font:inherit;font-family:var(--sans);background:#fbf6ee;border:1px solid #8a7460;border-radius:.7rem;flex:13rem;padding:.5rem .9rem;font-size:1rem}.wl__row input:focus-visible{outline-offset:2px;outline:2px solid #2a2019}.wl__row input[aria-invalid=true]{border-color:#a3341f;box-shadow:0 0 0 1px #a3341f}.wl__row button{color:#f3eadb;min-height:3rem;font:inherit;font-family:var(--sans);cursor:pointer;white-space:nowrap;background:#2a2019;border:1px solid #2a2019;border-radius:99px;flex:none;padding:.5rem 1.2rem;font-size:1rem;font-weight:600}.wl__row button:hover{background:#3a2c22}.wl__row button:disabled{opacity:.6;cursor:progress}.wl__err{font-family:var(--sans);color:#8f2c1a;margin:0;font-size:.9375rem;font-weight:600}.wl__err[hidden],.wl__done[hidden]{display:none}.wl__fine{font-family:var(--sans);color:#6a5744;margin:0;font-size:.875rem;line-height:1.45}.wl__done{font-family:var(--serif);color:#2a2019;margin:0;font-size:1.25rem;line-height:1.35}.wl__done:focus{outline:none}.wl__sr{clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}@media (width<=480px){.wl__row button{flex:100%}}.tagus .iglink{min-height:0;color:var(--brass-deep,inherit);padding:.8rem 0;font-style:normal;display:inline}</style><script>(function(){var K='aa-utm',q=new URLSearchParams(location.search),u={};q.forEach(function(v,k){if(k.indexOf('utm_')===0)u[k]=v});try{if(Object.keys(u).length)sessionStorage.setItem(K,JSON.stringify(u));else u=JSON.parse(sessionStorage.getItem(K)||'{}')}catch(e){}if(!Object.keys(u).length)return;document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="eviivo.com"]').forEach(function(a){try{var h=new URL(a.href);Object.keys(u).forEach(function(k){h.searchParams.set(k,u[k])});a.href=h.href}catch(e){}})})})()</script><footer class="ft" data-mood="evening">
+<p class="mark">Afton <em>Awaits</em></p>
+<p class="ft__where">Afton, Nelson County, Virginia · Hosted by Jamie of Be Still Getaways</p>
+<nav aria-label="Footer"><a href="./">The house</a><a href="/plan/">Plan your trip</a><a href="/explore/">Things to do</a><a class="iglink ft__ig" href="https://www.instagram.com/afton.awaits/" target="_blank" rel="noopener" aria-label="Afton Awaits on Instagram (opens in a new tab)"><svg class="ig" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span>@afton.awaits</span></a></nav>
+<p class="ft__book"><a class="btn" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener" data-book>Check dates and book</a></p>
+<p class="proof">5.0 ★ from 52 stays · Guest Favorite (top 5% on Airbnb) · Superhost host</p>
+<p class="proof proof--safe">Same house as our Guest Favorite Airbnb listing · Secure booking through eviivo · Jamie usually replies within the hour.</p>
+<p class="ft__note">Plan drawn from a drone photograph. Not to scale.</p>
+</footer>
+<p id="preview-stamp" style="position:fixed;z-index:99;left:.5rem;bottom:.5rem;margin:0;padding:.2rem .55rem;border-radius:99px;background:#f0b352;color:#1b1408;font:600 11px/1.4 system-ui,sans-serif;pointer-events:none">Preview · updated Dec 14, 10:53 AM ET</p>
+</body>
+</html>

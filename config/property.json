@@ -7,8 +7,8 @@
   "approximate": true
  },
  "bookingUrl": "https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true",
- "houseUrl": "/long-light/",
- "roomsUrl": "/long-light/house/",
+ "houseUrl": "https://aftonawaits.github.io/farmhouse/",
+ "roomsUrl": "https://aftonawaits.github.io/farmhouse/house/",
  "homeBy": {
   "minutes": 1320,
   "message": "You would be home after 10 PM, when quiet hours start at the house."
@@ -25,7 +25,7 @@
   }
  },
  "siteUrl": "https://aftonawaits.github.io",
- "indexable": false,
+ "indexable": true,
  "direct": {
   "short": "Book direct and save",
   "long": "Book direct and save. No booking-site service fees."
@@ -82,5 +82,6 @@
   "note": "Home page, desktop. Each photo uses the first name in img that exists in /img (so a season photo takes over when it is added)."
  },
  "guestQuotes": [],
- "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to."
+ "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to.",
+ "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap."
 }
