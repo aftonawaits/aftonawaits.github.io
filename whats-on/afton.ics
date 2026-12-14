@@ -7,7 +7,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:veritas-illuminated-veritas-vineyard-and-winery@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261227
 SUMMARY:Veritas Illuminated (time TBA)
@@ -18,7 +18,7 @@ URL:https://aftonawaits.com/whats-on/e/veritas-illuminated-veritas-vineyard-and-
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-trail-of-lights-boar-s-head-resort@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20270103
 SUMMARY:Winter Wander Trail of Lights (time TBA)
@@ -32,7 +32,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-trail-of-lights-boar-s-head
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Make a Glass Ornament class (time TBA)
@@ -44,7 +44,7 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-carols-pollak-vineyards-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas Carols (time TBA)
@@ -53,7 +53,7 @@ URL:https://aftonawaits.com/whats-on/e/christmas-carols-pollak-vineyards-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-songs-with-waynesboro-choral-society-veritas-vineyard-and-winery-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261218T230000Z
 SUMMARY:Christmas Songs with Waynesboro Choral Society
 LOCATION:Veritas Winery
@@ -62,7 +62,7 @@ URL:https://aftonawaits.com/whats-on/e/christmas-songs-with-waynesboro-choral-so
 END:VEVENT
 BEGIN:VEVENT
 UID:charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T140000Z
 DTEND:20261219T180000Z
 SUMMARY:Charlottesville City Holiday Market
@@ -73,7 +73,7 @@ URL:https://aftonawaits.com/whats-on/e/charlottesville-city-holiday-market-city-
 END:VEVENT
 BEGIN:VEVENT
 UID:forest-lakes-holiday-market-forest-lakes-south-pool-parking-lot-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T150000Z
 DTEND:20261219T180000Z
 SUMMARY:Forest Lakes Holiday Market
@@ -83,7 +83,7 @@ URL:https://aftonawaits.com/whats-on/e/forest-lakes-holiday-market-forest-lakes-
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Make a Glass Ornament class (time TBA)
@@ -95,7 +95,7 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Chili Cook-Off & Fundraiser (time TBA)
@@ -104,7 +104,7 @@ URL:https://aftonawaits.com/whats-on/e/chili-cook-off-fundraiser-woodbrook-farm-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-holiday-caroling-eastwood-farm-and-winery-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Live Holiday Caroling (time TBA)
@@ -113,7 +113,7 @@ URL:https://aftonawaits.com/whats-on/e/live-holiday-caroling-eastwood-farm-and-w
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-shane-click-afton-mountain-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Shane Click
@@ -124,7 +124,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-shane-click-afton-mountain-vin
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-sean-stringer-brewing-tree-beer-co-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Sean Stringer
@@ -134,7 +134,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-sean-stringer-brewing-tree-bee
 END:VEVENT
 BEGIN:VEVENT
 UID:community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T190000Z
 DTEND:20261220T010000Z
 SUMMARY:Community Christmas Party with 3 Dudes Pickin'
@@ -146,7 +146,7 @@ URL:https://aftonawaits.com/whats-on/e/community-christmas-party-with-3-dudes-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-drone-show-king-family-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T223000Z
 DTEND:20261220T013000Z
 SUMMARY:Holiday Drone Show
@@ -160,7 +160,7 @@ URL:https://aftonawaits.com/whats-on/e/holiday-drone-show-king-family-vineyards-
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-performance-with-albemarle-ballet-theatre-veritas-vineyard-and-winery-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261219T233000Z
 SUMMARY:The Nutcracker Performance with Albemarle Ballet Theatre
 LOCATION:Veritas Winery
@@ -169,7 +169,7 @@ URL:https://aftonawaits.com/whats-on/e/the-nutcracker-performance-with-albemarle
 END:VEVENT
 BEGIN:VEVENT
 UID:hazy-mountain-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Hazy Mountain Holiday Market
@@ -179,7 +179,7 @@ URL:https://aftonawaits.com/whats-on/e/hazy-mountain-holiday-market-hazy-mountai
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-20@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:Sunday Brunch
@@ -192,7 +192,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:santa-sundays-eastwood-farm-and-winery-2026-12-20@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Santa Sundays (time TBA)
@@ -202,7 +202,7 @@ URL:https://aftonawaits.com/whats-on/e/santa-sundays-eastwood-farm-and-winery-20
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Winter Wander Holiday Drone Show (time TBA)
@@ -211,7 +211,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-holiday-drone-show-boar-s-h
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-airloom-drone-show-2026-12-21@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Winter Wander: Airloom Drone Show (time TBA)
@@ -222,7 +222,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-airloom-drone-show-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-rob-midnight-afton-mountain-vineyards-2026-12-26@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:Live Music: Rob Midnight
@@ -233,7 +233,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-rob-midnight-afton-mountain-vi
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-alex-arbaugh-brewing-tree-beer-co-2026-12-26@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261226T190000Z
 DTEND:20261226T220000Z
 SUMMARY:Live Music: Alex Arbaugh
@@ -243,7 +243,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-alex-arbaugh-brewing-tree-beer
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-27@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:Sunday Brunch
@@ -256,7 +256,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve Fireworks at Wintergreen Resort (time TBA)
@@ -265,7 +265,7 @@ URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-wintergreen-r
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-new-year-s-eve-celebration-2026-12-31@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Winter Wander: New Year's Eve Celebration (time TBA)
@@ -276,7 +276,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-new-year-s-eve-celebration-
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-01@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Winter Wander: SPCA Night (time TBA)
@@ -287,7 +287,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-02@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Winter Wander: SPCA Night (time TBA)
@@ -298,7 +298,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:a-starfall-dinner-hazy-mountain-vineyards-brewery-2027-01-11@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20270112T020000Z
 SUMMARY:A Starfall Dinner
 LOCATION:Hazy Mountain Vineyards
@@ -309,7 +309,7 @@ URL:https://aftonawaits.com/whats-on/e/a-starfall-dinner-hazy-mountain-vineyards
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wine-derland-woodbrook-farm-vineyard-2027-01-30@aftonawaits.com
-DTSTAMP:20261214T222941Z
+DTSTAMP:20261214T223116Z
 DTSTART:20270130T170000Z
 DTEND:20270130T220000Z
 SUMMARY:Winter Wine-derland

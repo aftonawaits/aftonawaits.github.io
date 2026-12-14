@@ -1,5 +1,6 @@
 {
  "brand": "Afton Awaits",
+ "eventsRefresh": "daily",
  "origin": {
   "label": "The house",
   "lat": 37.94,
