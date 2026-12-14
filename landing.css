@@ -19,7 +19,7 @@
 .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
 .hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: 99px; background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
 /* the weekends: a plain list, each line a link to its page */
-.pick .kicker, .house .kicker { margin-bottom: .7rem; color: var(--muted); }
+.pick .kicker, .house .kicker { margin-bottom: .7rem; }
 .choices { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgb(200 149 90 / .35); }
 .choices li { border-bottom: 1px solid rgb(200 149 90 / .35); }
 .choices a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem; min-height: 4.25rem; padding: .7rem .2rem; color: var(--cream); text-decoration: none; transition: background-color 150ms; }

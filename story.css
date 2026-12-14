@@ -4,16 +4,17 @@
 main { display: block; }
 .st { padding: clamp(2.6rem, 6vw, 4.2rem) 0; scroll-margin-top: 3.5rem; }
 .st[data-mood='evening'] { background-image: var(--firelight); }
-.st .kicker { color: var(--text-soft); }
+/* kickers are brass, like everywhere else: --brass on the evening sections, --brass-deep on linen (shared.css) */
 .st__p { margin: 0; max-width: var(--w-text); font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.55; color: var(--text); }
 .st__p--after { margin-top: 1.4rem; font-family: var(--sans); font-size: 1rem; color: var(--text-soft); }
 .st__p + .tiles, .st__p + .st__pair, .st__p + .st__plan, .st__fig + .tiles { margin-top: 1.5rem; }
 .st__fig { margin: 0; } .st__fig img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 1.2rem; background: var(--surface); }
 .st__fig figcaption { margin-top: .5rem; font-family: var(--serif); font-style: italic; font-size: .9375rem; color: var(--text-soft); }
 .st__split, .st__pair, .st__cols { display: grid; gap: 1.4rem; align-items: center; } .st__cols { align-items: start; }
-.st__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.4rem; margin: 1.3rem 0 0; max-width: 26rem; }
-.st__stats div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
-.st__stats dt { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--text-soft); } .st__stats dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; }
+/* four facts in one row: the values share a baseline at every width, and "35 min" never breaks */
+.st__stats { display: flex; justify-content: space-between; align-items: baseline; gap: .9rem; margin: 1.3rem 0 0; padding-top: .8rem; border-top: 1px solid var(--rule); max-width: 30rem; }
+.st__stats div { display: flex; flex-direction: column-reverse; gap: .15rem; }
+.st__stats dt { font-variant: all-small-caps; letter-spacing: .08em; font-size: .9375rem; color: var(--text-soft); white-space: nowrap; } .st__stats dd { margin: 0; font-family: var(--serif); font-size: 1.375rem; line-height: 1.1; white-space: nowrap; }
 .st__h3 { margin: 2rem 0 .8rem; font-size: 1.35rem; } .st__cols .st__h3:first-child { margin-top: 0; }
 /* the house from above: the drawing on its own sheet of paper, the numbered list beside it */
 .st__plan { display: grid; gap: 1.4rem; align-items: start; }

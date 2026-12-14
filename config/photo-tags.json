@@ -1,0 +1,211 @@
+{
+ "aerialPool": {
+  "season": "summer",
+  "light": "day"
+ },
+ "poolLevel": {
+  "season": "summer",
+  "light": "day"
+ },
+ "poolPlan": {
+  "season": "summer",
+  "light": "day"
+ },
+ "poolHouse": {
+  "season": "summer",
+  "light": "day"
+ },
+ "heroAerial": {
+  "season": "summer",
+  "light": "day"
+ },
+ "hotTub": {
+  "season": "summer",
+  "light": "day"
+ },
+ "patioFire": {
+  "season": "summer",
+  "light": "day"
+ },
+ "patioPorch": {
+  "season": "summer",
+  "light": "day"
+ },
+ "porchView": {
+  "season": "summer",
+  "light": "day"
+ },
+ "valleyDay": {
+  "season": "summer",
+  "light": "day"
+ },
+ "driveDay": {
+  "season": "summer",
+  "light": "day"
+ },
+ "houseDay": {
+  "season": "summer",
+  "light": "day"
+ },
+ "outdoorKitchen": {
+  "season": "summer",
+  "light": "day"
+ },
+ "porchFront": {
+  "season": "summer",
+  "light": "day"
+ },
+ "aerialDusk": {
+  "season": "any",
+  "light": "evening"
+ },
+ "houseDusk": {
+  "season": "any",
+  "light": "evening"
+ },
+ "valleyDusk": {
+  "season": "any",
+  "light": "evening"
+ },
+ "patioNight": {
+  "season": "any",
+  "light": "evening"
+ },
+ "dining": {
+  "season": "any",
+  "light": "day"
+ },
+ "king": {
+  "season": "any",
+  "light": "day"
+ },
+ "kingFire": {
+  "season": "any",
+  "light": "day"
+ },
+ "kitchen": {
+  "season": "any",
+  "light": "day"
+ },
+ "kitchenIsland": {
+  "season": "any",
+  "light": "day"
+ },
+ "living": {
+  "season": "any",
+  "light": "day"
+ },
+ "livingWide": {
+  "season": "any",
+  "light": "day"
+ },
+ "queenIron": {
+  "season": "any",
+  "light": "day"
+ },
+ "queenTeal": {
+  "season": "any",
+  "light": "day"
+ },
+ "soakingTub": {
+  "season": "any",
+  "light": "day"
+ },
+ "vanity": {
+  "season": "any",
+  "light": "day"
+ },
+ "hallway": {
+  "season": "any",
+  "light": "day"
+ },
+ "frontDoors": {
+  "season": "any",
+  "light": "day"
+ },
+ "_note": "season: any | summer | winter. light: day | evening. While winter is on (the winter window in seasons.json), landing, story and trip pages show only photos tagged any or winter; a summer photo is swapped for the first photo in its \"winter\" list that is not already on the page (lib/chrome.mjs, seasonPhoto). Tag a new photo here when it is added to img/.",
+ "_winterInstead": {
+  "hotTub": [
+   "winter-hottub-steam",
+   "patioNight",
+   "living"
+  ],
+  "patioFire": [
+   "winter-fire-bluehour",
+   "patioNight",
+   "living"
+  ],
+  "patioPorch": [
+   "patioNight",
+   "dining"
+  ],
+  "poolHouse": [
+   "dining",
+   "living",
+   "kitchenIsland"
+  ],
+  "poolLevel": [
+   "houseDusk",
+   "valleyDusk",
+   "living"
+  ],
+  "aerialPool": [
+   "aerialDusk",
+   "houseDusk",
+   "valleyDusk"
+  ],
+  "poolPlan": [
+   "aerialDusk",
+   "valleyDusk"
+  ],
+  "heroAerial": [
+   "aerialDusk",
+   "houseDusk"
+  ],
+  "porchView": [
+   "valleyDusk",
+   "livingWide",
+   "living"
+  ],
+  "valleyDay": [
+   "valleyDusk",
+   "aerialDusk"
+  ],
+  "driveDay": [
+   "frontDoors",
+   "houseDusk"
+  ],
+  "houseDay": [
+   "houseDusk",
+   "aerialDusk"
+  ],
+  "outdoorKitchen": [
+   "kitchenIsland",
+   "dining",
+   "kitchen"
+  ],
+  "porchFront": [
+   "frontDoors",
+   "houseDusk"
+  ]
+ },
+ "_anyOrder": [
+  "patioNight",
+  "living",
+  "dining",
+  "kitchenIsland",
+  "kingFire",
+  "houseDusk",
+  "valleyDusk",
+  "aerialDusk",
+  "livingWide",
+  "kitchen",
+  "king",
+  "soakingTub",
+  "queenIron",
+  "queenTeal",
+  "frontDoors",
+  "vanity",
+  "hallway"
+ ]
+}

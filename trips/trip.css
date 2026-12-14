@@ -1,5 +1,5 @@
 /* Trip and occasion pages. Evening at the top (bar, hero) and at the close; linen for the body.
-   Colours come only from the tokens in /shared.css. Each trip's --accent tints small labels, rules and highlights. */
+   Colours come only from the tokens in /shared.css. Brass is the only accent. */
 main { display: block; }
 a { text-underline-offset: .22em; }
 :root { --gutter: max(clamp(1rem, 4vw, 2.5rem), calc((100vw - 80rem) / 2)); }   /* the wide container's edge */
@@ -7,7 +7,7 @@ a { text-underline-offset: .22em; }
 
 /* the linen body */
 .jump { display: flex; gap: .5rem; overflow-x: auto; padding: 1.2rem var(--gutter) .4rem; scrollbar-width: none; } .jump::-webkit-scrollbar { display: none; }
-.jump a { flex: none; font-size: .875rem; text-decoration: none; color: var(--ink-soft); border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: .45rem .9rem; transition: border-color 150ms, color 150ms; } .jump a:hover { border-color: var(--accent-deep); color: var(--ink); }
+.jump a { flex: none; font-size: .875rem; text-decoration: none; color: var(--ink-soft); border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: .45rem .9rem; transition: border-color 150ms, color 150ms; } .jump a:hover { border-color: var(--brass-deep); color: var(--ink); }
 .sec { padding: clamp(2.4rem, 7vw, 4.5rem) var(--gutter) 0; scroll-margin-top: 3.5rem; }
 .sec__intro { max-width: var(--w-text); margin: 0 0 1rem; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.55; color: var(--ink); } .sec__intro + .tiles { margin-top: 1.4rem; }
 .sec h3 { font-size: 1.3rem; line-height: 1.15; }
@@ -16,15 +16,15 @@ a { text-underline-offset: .22em; }
 .more { margin-top: 1.2rem; } .more a { color: var(--brass-deep); font-family: var(--serif); font-style: italic; }
 
 
-.day { display: grid; gap: 0; border-left: 1px solid var(--accent-deep); margin-left: .4rem; }
+.day { display: grid; gap: 0; border-left: 1px solid var(--brass-deep); margin-left: .4rem; }
 .day li { position: relative; padding: 0 0 1.6rem 1.5rem; } .day li:last-child { padding-bottom: 0; }
-.day li::before { content: ''; position: absolute; left: -.45rem; top: .3rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--accent-deep); box-shadow: 0 0 0 4px var(--paper); }
-.day span, .days li span, .on span { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--accent-deep); }
-@media (min-width: 900px) { .day { grid-template-columns: repeat(3, 1fr); border-left: 0; margin: 0; gap: 2rem 2.4rem; } .day li { padding: 1.1rem 0 0; border-top: 1px solid var(--accent-deep); } .day li::before { left: 0; top: -.45rem; } }
+.day li::before { content: ''; position: absolute; left: -.45rem; top: .3rem; width: .8rem; height: .8rem; border-radius: 50%; background: var(--brass-deep); box-shadow: 0 0 0 4px var(--paper); }
+.day span, .days li span, .on span { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--brass-deep); }
+@media (min-width: 900px) { .day { grid-template-columns: repeat(3, 1fr); border-left: 0; margin: 0; gap: 2rem 2.4rem; } .day li { padding: 1.1rem 0 0; border-top: 1px solid var(--brass-deep); } .day li::before { left: 0; top: -.45rem; } }
 
 .near { display: grid; gap: .7rem; }
 .near li { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: .4rem 1rem; background: var(--card); border-radius: 1rem; padding: .9rem 1rem .9rem 1.1rem; box-shadow: var(--shadow); }
-.near h3 a { text-decoration: none; } .near h3 a:hover { text-decoration: underline; text-decoration-color: var(--accent-deep); }
+.near h3 a { text-decoration: none; } .near h3 a:hover { text-decoration: underline; text-decoration-color: var(--brass-deep); }
 .near .mins { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); white-space: nowrap; }
 .near .add { display: inline-flex; align-items: center; min-height: 2.6rem; padding: .3rem 1rem; border-radius: 99px; border: 1px solid var(--brass-deep); color: var(--ink); text-decoration: none; font-weight: 600; font-size: .9375rem; transition: background-color 150ms; } .near .add:hover { background: color-mix(in srgb, var(--brass-deep) 14%, transparent); }
 .near .add::before { content: '+'; margin-right: .35rem; color: var(--brass-deep); }
@@ -41,7 +41,7 @@ a { text-underline-offset: .22em; }
 
 /* occasion pages */
 .days { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); align-items: start; }
-.days section { background: var(--card); border-radius: 1.25rem; padding: 1.2rem 1.2rem 1rem; box-shadow: var(--shadow); border-top: 2px solid var(--accent-deep); }
+.days section { background: var(--card); border-radius: 1.25rem; padding: 1.2rem 1.2rem 1rem; box-shadow: var(--shadow); border-top: 2px solid var(--brass-deep); }
 .days h3 { font-style: italic; margin-bottom: .7rem; }
 .days ol { display: grid; gap: .8rem; } .days li span { color: var(--ink-soft); } .days li p { margin-top: .1rem; color: var(--ink); }
 .faq { display: grid; gap: .5rem; max-width: 52rem; }
@@ -49,7 +49,7 @@ a { text-underline-offset: .22em; }
 .faq summary { cursor: pointer; padding: .95rem 0; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.15rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; } .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: '+'; color: var(--brass-deep); font-family: var(--sans); } .faq details[open] summary::after { content: '–'; }
 .faq p { padding: 0 0 1rem; color: var(--ink-soft); max-width: 44rem; }
-.policy { margin-top: 1.2rem; max-width: 52rem; padding: 1rem 1.1rem; border-left: 2px solid var(--accent-deep); background: var(--card); border-radius: 0 1rem 1rem 0; color: var(--ink); font-family: var(--serif); font-style: italic; }
+.policy { margin-top: 1.2rem; max-width: 52rem; padding: 1rem 1.1rem; border-left: 2px solid var(--brass-deep); background: var(--card); border-radius: 0 1rem 1rem 0; color: var(--ink); font-family: var(--serif); font-style: italic; }
 .also { display: flex; flex-wrap: wrap; gap: .6rem; } .also a { display: inline-flex; align-items: center; min-height: 2.8rem; padding: .4rem 1.1rem; border-radius: 99px; border: 1px solid var(--brass-deep); color: var(--ink); text-decoration: none; font-family: var(--serif); transition: background-color 150ms; } .also a:hover { background: color-mix(in srgb, var(--brass-deep) 14%, transparent); }
 
 /* the close: back to the evening */
@@ -62,7 +62,7 @@ a { text-underline-offset: .22em; }
 @media (max-width: 560px) { .dock span { display: none; } .dock { padding-left: .5rem; } }
 @media (max-width: 480px) { .bar { gap: .6rem; } .bar .mark { font-size: 1.1rem; white-space: nowrap; } .bar nav { gap: .6rem; font-size: .8125rem; } .bar nav a { white-space: nowrap; } .bar nav .pill { padding: .4rem .75rem; } }
 .aside { margin-top: 1.1rem; font-family: var(--serif); font-style: italic; color: var(--ink-soft); }
-.games li { grid-template-columns: 1fr auto; } .games li span { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--accent-deep); } .games .add::before { content: none; } .games .on__wait { background: none; box-shadow: none; padding-left: 0; color: var(--ink-soft); }
+.games li { grid-template-columns: 1fr auto; } .games li span { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--brass-deep); } .games .add::before { content: none; } .games .on__wait { background: none; box-shadow: none; padding-left: 0; color: var(--ink-soft); }
 .games-more { margin-top: 1rem; } .games-more summary { cursor: pointer; font-family: var(--serif); font-style: italic; color: var(--brass-deep); padding: .5rem 0; } .games-more ul { margin-top: .6rem; }
 /* home games: weekend tag, weekends-only filter, one-line kickers */
 .games-filter { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin: 0 0 1rem; font-size: .9375rem; color: var(--ink-soft); } .games-filter[hidden] { display: none; }

@@ -13,3 +13,6 @@
 .ontrips { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; font-family: var(--serif); font-style: italic; } .ontrips a { display: inline-block; padding: .5rem 0; }
 .planbanner { padding: .7rem 1rem; border-radius: 1rem; background: var(--card); border: 1px solid var(--line); font-size: .9375rem; } .planbanner a { font-weight: 600; white-space: nowrap; display: inline-block; padding: .6rem 0; }
 .near__h, .ex__body h3.grouph { font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); margin: .8rem 0 -.4rem; }
+
+/* the Explore index: months are a line of small links under the two what's-on cards */
+.months { display: flex; flex-wrap: wrap; gap: 0 1.2rem; align-items: baseline; font-size: .9375rem; color: var(--ink-soft); } .months a { display: inline-block; padding: .55rem 0; }

@@ -28,25 +28,16 @@
   --map-land: #efe6d8; --map-land-2: #e8dcc9; --map-green: #dfdfc4; --map-wood: #d2d5b6; --map-water: #b4bfbd; --map-road: #fbf6ee; --map-road-major: #f5e6c4; --map-road-edge: #d6c6a9; --map-rail: #b5a48f; --map-building: #e6dac6;
   --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .22 0 0 0 0 .15 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
 
-  /* one accent per trip, warm and muted: the first for the evening hero, the -deep one for labels and rules on linen */
-  --t-family: #a7c2b4; --t-family-deep: #4c6c5f;       /* pool tile */
-  --t-girls: #dcaaa0; --t-girls-deep: #8f4f4b;         /* dusty rose */
-  --t-game-day: #a3b2c4; --t-game-day-deep: #44566c;   /* a warm navy-slate, not a team colour */
-  --t-outdoors: #b9b477; --t-outdoors-deep: #64662c;   /* moss */
-  --t-trail151: #9c4a5a; --t-trail151-text: #bd7281; --t-trail151-deep: #7c2f3d;   /* deep claret; -text is the same claret lifted enough for small labels on the dark hero */
-
   /* what's on the map: one colour per interest, for pins and filter chips */
   --i-wine: #7c2f3d; --i-beer-cider: #936018; --i-music: #75566f; --i-outdoors: #64662c; --i-scenic: #4c6c5f;
   --i-food: #a85a34; --i-family: #8f4f4b; --i-festival: #7a6a2a; --i-market: #6a5744;
   /* a day's route on the map, and its path in the itinerary */
   --route-1: #8a5a22; --route-2: #7c2f3d; --route-3: #64662c; --route-4: #75566f; --route-5: #a85a34;
 }
-[data-trip='family'] { --accent: var(--t-family); --accent-deep: var(--t-family-deep); }
-[data-trip='girls'] { --accent: var(--t-girls); --accent-deep: var(--t-girls-deep); }
-[data-trip='game-day'] { --accent: var(--t-game-day); --accent-deep: var(--t-game-day-deep); }
-[data-trip='outdoors'] { --accent: var(--t-outdoors); --accent-deep: var(--t-outdoors-deep); }
-[data-trip='trail151'] { --accent: var(--t-trail151); --accent-text: var(--t-trail151-text); --accent-deep: var(--t-trail151-deep); }
 
+/* One accent on every page: brass. On the dark moods it is --brass (7.0:1 on night); on linen and cards --brass-deep
+   (5.2:1 on paper, 5.5:1 on a card). No page or trip sets a colour of its own. */
+:root { --accent: var(--brass); --accent-deep: var(--brass-deep); }
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; font-family: var(--sans); font-size: 1rem; line-height: 1.5; color: var(--cream); background: var(--night); -webkit-font-smoothing: antialiased; min-height: 100svh; }
@@ -98,13 +89,15 @@ body[data-mood='evening']::after { opacity: .045; mix-blend-mode: soft-light; }
 .w-text, .w-content, .w-wide { width: min(100% - 2 * var(--gutter), var(--w)); margin-inline: auto; }
 .w-text { --w: var(--w-text); } .w-content { --w: var(--w-content); } .w-wide { --w: var(--w-wide); }
 h1, h2, h3 { font-family: var(--serif); font-weight: 400; font-variation-settings: 'SOFT' 100; letter-spacing: -.015em; margin: 0; }
-.kicker { margin: 0 0 .7rem; font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; line-height: 1.3; color: var(--accent-text, var(--accent, var(--link))); }
-[data-mood='linen'] .kicker, [data-mood='linen'] > .kicker { color: var(--accent-deep, var(--ink-soft)); }
+.kicker { margin: 0 0 .7rem; font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; line-height: 1.3; color: var(--brass); }
+[data-mood='linen'] .kicker { color: var(--brass-deep); }
+[data-mood='linen'] [data-mood='evening'] .kicker, [data-mood='linen'] [data-mood='night'] .kicker { color: var(--brass); }   /* a dark section inside a linen page */
 .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0; }
 /* the page hero */
 .ph { padding: clamp(1.4rem, 4vw, 3rem) 0 clamp(2rem, 5vw, 3.4rem); background-image: var(--firelight); } .ph[data-mood='linen'] { background-image: none; }
 .ph__in { display: grid; gap: 1.4rem; align-items: center; }
-.ph h1 { font-size: clamp(2.3rem, 6.2vw, 3.9rem); line-height: 1.02; font-weight: 400; } .ph h1 em, .sh em { font-style: italic; color: var(--accent, var(--link)); } [data-mood='linen'] .sh em, .ph[data-mood='linen'] h1 em { color: var(--accent-deep, var(--link)); }
+.ph h1 { font-size: clamp(2.3rem, 6.2vw, 3.9rem); line-height: 1.02; font-weight: 400; } .ph h1 em, .sh em { font-style: italic; color: var(--brass); } [data-mood='linen'] .sh em, .ph[data-mood='linen'] h1 em { color: var(--brass-deep); }
+[data-mood='linen'] [data-mood='evening'] .sh em, [data-mood='linen'] [data-mood='night'] .sh em { color: var(--brass); }
 .ph__lede { margin: .9rem 0 1.3rem; max-width: 36rem; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.5; color: color-mix(in srgb, var(--text) 90%, transparent); }
 .ph .proof { margin-top: .8rem; } .ph__extra { margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; font-size: .9375rem; }
 .ph__extra a, .ph__extra button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0; border: 0; background: none; cursor: pointer; color: var(--text); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .3em; }
@@ -117,11 +110,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; font-variation-setting
 .sh { margin: 0 0 1.1rem; font-size: clamp(1.7rem, 3.6vw, 2.35rem); line-height: 1.1; font-weight: 400; }
 /* the card */
 .tiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+.tiles--2 { grid-template-columns: 1fr; } @media (min-width: 640px) { .tiles--2 { grid-template-columns: 1fr 1fr; } }   /* two or four cards: no empty third */
 .tiles--3 { grid-template-columns: 1fr; } @media (min-width: 640px) { .tiles--3 { grid-template-columns: 1fr 1fr; } } @media (min-width: 960px) { .tiles--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .tile { display: grid; align-content: start; background: var(--card); color: var(--ink); border-radius: 1.2rem; box-shadow: var(--shadow); overflow: hidden; min-width: 0; }
 .tile__img img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .tile__body { padding: 1rem 1.15rem 1.1rem; display: grid; gap: .3rem; align-content: start; min-width: 0; }
-.tile__k { margin: 0; font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .875rem; line-height: 1.3; color: var(--accent-deep, var(--brass-deep)); }
+.tile__k { margin: 0; font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .875rem; line-height: 1.3; color: var(--brass-deep); }
 .tile h3, .tile h2 { font-size: 1.25rem; line-height: 1.2; } .tile h3 a, .tile h2 a { color: inherit; text-decoration: none; } .tile h3 a:hover, .tile h2 a:hover { text-decoration: underline; text-decoration-color: var(--brass-deep); text-underline-offset: .2em; }
 .tile p { margin: 0; font-size: .9375rem; line-height: 1.45; color: var(--ink-soft); } .tile__foot { margin-top: .3rem !important; display: flex; flex-wrap: wrap; gap: .2rem 1rem; align-items: center; } .tile__foot a { color: var(--brass-deep); display: inline-block; padding: .35rem 0; }
 /* the closing band */
