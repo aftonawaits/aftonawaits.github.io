@@ -52,7 +52,7 @@ const state = {
   basket: q.has('b') ? q.get('b').split(',').filter(Boolean).map((s) => { const [type, id, date, start] = s.split('~'); return { type: type === 'e' ? 'event' : 'place', id, ...(date ? { pin: { date, start: +start } } : {}) }; }) : saved.basket ?? [],
   open: null,
   // the view: which day and tab, the three switches, the open row and any "show more" that has been opened. All of it travels in the link.
-  day: q.get('d') ?? saved.day ?? null, tab: q.get('tab') ?? saved.tab ?? 'events', row: q.get('r') ?? null,
+  day: q.get('d') ?? saved.day ?? null, tab: 'map', row: q.get('r') ?? null,
   near: q.has('f') ? q.get('f').includes('near') : !!saved.near, free: q.has('f') ? q.get('f').includes('free') : !!saved.free, kid: q.has('f') ? q.get('f').includes('kid') : saved.kid ?? (q.has('b') ? q.get('kids') === '1' : !!saved.kids),
   more: new Set((q.get('x') ?? saved.more?.join(',') ?? '').split(',').filter(Boolean)),
   booked: q.has('in') && q.has('out') ? { from: q.get('in'), to: q.get('out') } : saved.booked ?? null,   // arrived from a booking confirmation link
@@ -366,7 +366,7 @@ function renderPlan() {
   const n = state.basket.length;
   $('#send').hidden = $('#opts').hidden = !n; $('#tray').hidden = !n; $('#tray-text').textContent = `${n} added`;
   if (n && !hadPlan) once($('#plan'), 'is-fresh', 1500); hadPlan = n > 0;
-  if (!n) { plan = null; $('#plan').innerHTML = '<p class="empty"><strong>Nothing here yet.</strong> Add a few things in step 2 and your days appear here in order, with drive times. Then you can email the plan to yourself, add it to your calendar, or share a link.</p>'; return; }
+  if (!n) { plan = null; $('#plan').innerHTML = '<p class="empty">Your weekend is empty. Add things from <a href="/whats-on/">What’s on</a> or <a href="/explore/">Places</a> and they’ll show up here in order.</p>'; return; }
   plan = api.planItinerary({ origin: HOME, from: state.from, to: state.to, items: state.basket.map((b) => ({ type: b.type, slug: b.id, pin: b.pin })), interests: [...state.interests], constraints: { pace: state.pace, driver: state.driver, kids: state.kids, homeBy: property.homeBy } });
   const LABEL = { hard: 'These two clash', soft: 'Worth knowing', info: 'A small note', gap: 'Room to breathe' };
   const bad = new Set(plan.days.flatMap((d) => d.notes.filter((n) => n.level === 'hard').flatMap((n) => n.keys)));
@@ -379,7 +379,7 @@ function renderPlan() {
   };
   const leg = (l) => `<li class="leg">${l.minutes ? `About ${l.minutes} min drive${l.miles ? ` · ${l.miles} mi` : ''}` : 'Next door'}</li>`;
   $('#plan').innerHTML = plan.days.map((d, i) => `<article class="day" style="--c:${DAYCOLOR[i % DAYCOLOR.length]}"><header class="day__date"><h3>${fmtDay(d.date)}</h3><small>Sunset ${clock(d.sunset)}</small></header>
-    ${d.stops.length ? `<ol class="line"><li class="leg" style="opacity:1">Leave the house</li>${d.stops.map((s, k) => leg(d.legs[k]) + stop(s, d)).join('')}${leg(d.legs.at(-1))}<li class="leg" style="opacity:1">Back at the house, about ${clock(d.stops.at(-1).end + d.legs.at(-1).minutes)}</li></ol>` : '<p class="empty">A free day. Pool, porch, nothing.</p>'}
+    ${d.stops.length ? `<ol class="line"><li class="leg" style="opacity:1">Leave the house</li>${d.stops.map((s, k) => leg(d.legs[k]) + stop(s, d)).join('')}${leg(d.legs.at(-1))}<li class="leg" style="opacity:1">Back at the house, about ${clock(d.stops.at(-1).end + d.legs.at(-1).minutes)}</li></ol>` : '<p class="empty">Nothing planned for this day yet.</p>'}
     ${d.notes.length ? `<ul class="notes">${d.notes.map((n) => `<li class="${n.level}"><b>${LABEL[n.level]}</b>${esc(n.text)}${n.suggest?.length ? `<span>${n.suggest.map((id) => `<button type="button" data-add="place" data-id="${esc(id)}">Add ${esc(placeById[id].name)}</button>`).join('')}</span>` : ''}</li>`).join('')}</ul>` : ''}</article>`).join('')
     + (plan.unplaced.length ? `<ul class="notes">${plan.unplaced.map((u) => `<li class="hard"><b>Not placed</b>${esc(u.item.data.title ?? u.item.data.name)}. ${esc(u.why)} <button type="button" data-act="remove" data-key="${esc(u.item.key)}">Remove</button></li>`).join('')}</ul>` : '');
 }
@@ -447,7 +447,6 @@ $('#mail').addEventListener('submit', async (e) => {
   e.preventDefault();
   const form = e.target, to = $('#mail-to').value.trim(); if (!to) return;
   $('#mail-plan').value = planText(); $('#mail-link').value = shareUrl(); $('#mail-dates').value = `${state.from} to ${state.to}`;
-  try { await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() }); } catch { /* offline or not deployed: the mail link below still works */ }
   location.href = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent('My trip near Afton, Virginia')}&body=${encodeURIComponent(planText())}`;
   toast('Your mail app is opening with the plan addressed to you. Press send.');
 });

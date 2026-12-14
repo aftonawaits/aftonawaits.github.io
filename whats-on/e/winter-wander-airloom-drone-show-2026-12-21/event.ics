@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-wander-airloom-drone-show-2026-12-21@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Wander: Airloom Drone Show (time TBA)
+LOCATION:
+DESCRIPTION:A drone show by Airloom Drone Shows during Winter Wander\,
+  a holiday light trail now in its sixth season. Parking is free.
+URL:https://aftonawaits.com/whats-on/e/winter-wander-airloom-drone-show-2026-12-21/
+END:VEVENT
+END:VCALENDAR

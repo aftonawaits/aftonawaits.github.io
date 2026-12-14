@@ -4,39 +4,42 @@
 .home { width: min(100% - 2 * var(--gutter), var(--w-wide)); margin-inline: auto; padding: 1.1rem 0 3.5rem; display: grid; gap: 2.4rem; }
 .home > * { min-width: 0; }
 /* the photo */
-.hero__pic { position: relative; height: clamp(13rem, 34vh, 20rem); border-radius: 1.5rem; overflow: hidden; }
+.hero__pic { position: relative; aspect-ratio: 16 / 10; border-radius: var(--r); overflow: hidden; }
 .hero__pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
 .mo .hero__pic img { animation: settle 1.2s var(--ease) both; } @keyframes settle { from { transform: scale(1.04); } }
 /* what it is */
-.home h1 { margin: 1.2rem 0 0; font-size: clamp(2.1rem, 3.6vw, 3.1rem); line-height: 1.05; }   /* smaller than the page hero's, so the booking buttons stay on the first screen beside the photo */ .home h1 em { font-style: italic; color: var(--link); }
+.home h1 { margin: var(--s-5) 0 0; font-size: var(--fs-display); line-height: var(--lh-display); }   /* smaller than the page hero's, so the booking buttons stay on the first screen beside the photo */ .home h1 em { font-style: italic; color: var(--link); }
 .home .lede { margin: .7rem 0 0; max-width: 38rem; font-size: 1.125rem; line-height: 1.5; color: color-mix(in srgb, var(--cream) 85%, transparent); }
 .points { list-style: none; margin: 1.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-family: var(--sans); font-size: .9375rem; line-height: 1.3; color: var(--muted); }
 .points li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; } .points svg { color: var(--brass); flex: none; } .points b { color: var(--cream); font-weight: 600; } .points[hidden] { display: none; }
 .home .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.4rem 0 0; }
-.home .proof { margin: .9rem 0 0; font-size: .875rem; color: var(--muted); }
+.home .proof { margin: .9rem 0 0; font-size: var(--fs-meta); color: var(--muted); }
 /* a line for something timely (the season's moment); one at a time, and never while the availability banner is on */
 .moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
 .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
-.hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: 99px; background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
-/* the house at a glance: the labeled plan as one link, and the facts */
-.glance .kicker, .house .kicker { margin-bottom: .7rem; }
-.glance__plan { display: block; border-radius: 1.2rem; background: var(--paper, #f6efe3); color: #1f1812; padding: .6rem .6rem .2rem; text-decoration: none; transition: box-shadow 150ms; } .glance__plan:hover { box-shadow: 0 0 0 2px var(--brass); }
-.glance__plan svg { display: block; width: 100%; height: auto; color: #1f1812; } .glance__plan .soft { color: #6a5744; } .glance__plan .shrubs { color: #5c5e26; } .glance__plan .rooms { letter-spacing: .08em; }
-.glance__plan span { display: block; padding: .6rem .5rem .7rem; font-weight: 600; font-size: .9375rem; color: #8a5a22; text-decoration: underline; text-underline-offset: .25em; }
-.glance .facts { color: var(--muted); }
+.hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: var(--r-pill); background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
+/* this weekend around Afton: a linen card of event rows */
+.wk { border-radius: var(--r); padding: var(--pad); background: var(--paper); color: var(--ink); display: grid; gap: var(--s-3); align-content: start; }
+.wk .t-label { margin: 0; color: var(--ink-soft); } .wk h2 { font-size: var(--fs-h3); line-height: var(--lh-h3); color: var(--ink); }
+.wk .evs--flat { padding: 0; border: 0; background: none; } .wk .ev h3 { font-size: 1.125rem; }
+.wk__foot { margin: 0; padding-top: var(--s-3); border-top: 1px solid var(--hair-linen); } .wk__foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .3em; }
 .also { margin: 0; font-size: .9375rem; line-height: 1.9; color: var(--muted); } .also a { color: var(--cream); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .25em; display: inline-block; padding: .5rem 0; }
 /* open dates (only while the availability banner is on) */
 .lastcall { background: none; color: var(--cream); } .lastcall[hidden], html[data-avail='off'] .lastcall, html:not([data-avail]) .lastcall { display: none; }
 .lastcall .avail__dates { font-size: clamp(1.4rem, 2.5vw, 2.1rem); line-height: 1.25; letter-spacing: -.01em; } .lastcall .avail__dates a { font-size: .8em; font-family: var(--serif); font-weight: 400; color: var(--honey); padding: 0; } .lastcall .avail__dates small { margin-top: .6rem; font-size: 1rem; letter-spacing: 0; }
 /* the house: six photos, a short fact under each */
 .house ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 1rem; } .house figure { margin: 0; }
-.house img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1.1rem; background: var(--hearth); }
+.house img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); background: var(--hearth); }
 .house figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.35; color: var(--muted); }
 .quote { margin: 0; } .quote blockquote { margin: 0; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.3; } .quote figcaption { margin-top: .7rem; font-size: .9375rem; color: var(--muted); } .quote figcaption b { color: var(--honey); font-weight: 600; }
 @media (max-width: 600px) { .house ul { grid-template-columns: 1fr 1fr; } }
 /* wide screens: the photo and the words on the left, the weekends beside them */
 @media (min-width: 1024px) {
-  .home { grid-template-columns: minmax(0, 1fr) min(38%, 26rem); column-gap: clamp(2rem, 4vw, 4rem); row-gap: 3rem; padding-top: 1.5rem; align-items: start; }
-  .home > * { grid-column: 1 / -1; } .home .home__main { grid-column: 1; } .home .glance { grid-column: 2; grid-row: 1; padding-top: .3rem; }
-  .hero__pic { height: clamp(16rem, 38vh, 28rem); }   /* short enough that the booking buttons are on the first screen */
+  .home { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 4vw, 4rem); row-gap: 3rem; padding-top: 1.5rem; align-items: start; }
+  .home > * { grid-column: 1 / -1; } .home .home__main { grid-column: 1; } .home .wk { grid-column: 2; grid-row: 1; }
 }
+/* phones: photo, headline, sentence, open dates, buttons, rating, then the weekend card, then the drive times */
+@media (max-width: 1023px) { .home { gap: 0; } .home__main { display: contents; } .home .hero { order: 1; } .home h1 { order: 2; } .home .lede { order: 3; } .home .moment--line { order: 4; } .home .cta { order: 5; } .home .proof { order: 6; }
+  .home .wk { order: 7; margin-top: var(--s-6); } .home .points { order: 8; margin-top: var(--s-5); } .home .lastcall { order: 9; } .home .house { order: 10; margin-top: var(--s-7); } .home .also { order: 11; margin-top: var(--s-6); } .home .quote { order: 12; }
+  .hero__pic { aspect-ratio: 3 / 2; } }
+.house .kicker { font-family: var(--serif); font-weight: 400; text-transform: none; font-variant: normal; letter-spacing: -.015em; font-size: var(--fs-h2); line-height: var(--lh-h2); color: var(--cream); margin-bottom: var(--s-5); }

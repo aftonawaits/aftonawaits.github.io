@@ -6,12 +6,12 @@
 .ex__body .lede { font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.5; color: var(--ink); } .ex__body a { color: var(--brass-deep); text-underline-offset: .22em; }
 .crumbs { margin: 0 0 1rem; font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); word-spacing: .15em; } .crumbs a { color: var(--ink-soft); text-decoration-color: color-mix(in srgb, var(--brass-deep) 45%, transparent); display: inline-block; padding: .4rem 0; } .crumbs a:hover { color: var(--brass-deep); } .crumbs span { color: var(--ink); }
 .ph .ph__lede a { color: var(--brass-deep); }
-.facts2 { display: grid; margin: .2rem 0 0; background: var(--card); border-radius: 1.2rem; box-shadow: var(--shadow); padding: .4rem 1.3rem; }
+.facts2 { display: grid; margin: .2rem 0 0; background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: .4rem 1.3rem; }
 .facts2 div { display: grid; grid-template-columns: 7rem 1fr; gap: 1.2rem; padding: 1rem 0; border-top: 1px solid var(--line); } .facts2 div:first-child { border-top: 0; }
 .facts2 dt { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); } .facts2 dd { margin: 0; overflow-wrap: anywhere; }
 .row { display: flex; flex-wrap: wrap; gap: .7rem 1.3rem; align-items: center; } .row .btn { text-decoration: none; color: var(--ink); }
 .ontrips { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; font-family: var(--serif); font-style: italic; } .ontrips a { display: inline-block; padding: .5rem 0; }
-.planbanner { padding: .7rem 1rem; border-radius: 1rem; background: var(--card); border: 1px solid var(--line); font-size: .9375rem; } .planbanner a { font-weight: 600; white-space: nowrap; display: inline-block; padding: .6rem 0; }
+.planbanner { padding: .7rem 1rem; border-radius: var(--r); background: var(--card); border: 1px solid var(--line); font-size: .9375rem; } .planbanner a { font-weight: 600; white-space: nowrap; display: inline-block; padding: .6rem 0; }
 .near__h, .ex__body h3.grouph { font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); margin: .8rem 0 -.4rem; }
 
 /* the Explore index: months are a line of small links under the two what's-on cards */

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART:20261219T190000Z
+DTEND:20261220T010000Z
+SUMMARY:Community Christmas Party with 3 Dudes Pickin'
+LOCATION:Blue Mountain Barrel House
+DESCRIPTION:Santa visits 3-5pm\, then live music from 3 Dudes Pickin' 
+ 5-8pm. Also a tacky sweater competition\, hot chocolate bar and kids a
+ ctivities.
+URL:https://aftonawaits.com/whats-on/e/community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19/
+END:VEVENT
+END:VCALENDAR

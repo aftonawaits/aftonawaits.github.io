@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Winter Wander Holiday Drone Show (time TBA)
+LOCATION:Boars Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 22903
+URL:https://aftonawaits.com/whats-on/e/winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21/
+END:VEVENT
+END:VCALENDAR

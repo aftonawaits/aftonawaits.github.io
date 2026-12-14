@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:forest-lakes-holiday-market-forest-lakes-south-pool-parking-lot-2026-12-19@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART:20261219T150000Z
+DTEND:20261219T180000Z
+SUMMARY:Forest Lakes Holiday Market
+LOCATION:Forest Lakes South Pool Parking Lot
+DESCRIPTION:Holiday market in the Forest Lakes South pool parking lot.
+URL:https://aftonawaits.com/whats-on/e/forest-lakes-holiday-market-forest-lakes-south-pool-parking-lot-2026-12-19/
+END:VEVENT
+END:VCALENDAR

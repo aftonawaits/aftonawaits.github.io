@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:santa-s-visiting-eastwood-eastwood-farm-and-winery-2026-12-20@aftonawaits.com
+DTSTAMP:20261214T214608Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Santa's Visiting Eastwood (time TBA)
+LOCATION:Eastwood Farm and Winery
+DESCRIPTION:Santa visits Eastwood Farm and Winery.
+URL:https://aftonawaits.com/whats-on/e/santa-s-visiting-eastwood-eastwood-farm-and-winery-2026-12-20/
+END:VEVENT
+END:VCALENDAR

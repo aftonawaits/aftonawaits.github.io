@@ -88,7 +88,7 @@
  "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap.",
  "home": {
   "headline": "A farmhouse for six in <em>Afton, Virginia</em>",
-  "lede": "Three bedrooms on Route 151 in Nelson County, with a hot tub, a fire pit and a saltwater pool from May to September.",
+  "lede": "Three bedrooms on Route 151, with a hot tub, a fire pit and a saltwater pool from May to September.",
   "pickHeading": "What kind of weekend?",
   "weekends": {
    "girls": [

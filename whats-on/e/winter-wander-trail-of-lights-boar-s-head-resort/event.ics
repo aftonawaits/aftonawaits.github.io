@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-wander-trail-of-lights-boar-s-head-resort@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20270103
+SUMMARY:Winter Wander Trail of Lights (time TBA)
+LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
+ 3
+DESCRIPTION:A lakeside walk through holiday light displays at Boar’s H
+ ead Resort. Tickets are sold online\, so check the calendar for open n
+ ights before you go. Drone show on December 21 and fireworks on New Ye
+ ar’s Eve.
+URL:https://aftonawaits.com/whats-on/e/winter-wander-trail-of-lights-boar-s-head-resort/
+END:VEVENT
+END:VCALENDAR

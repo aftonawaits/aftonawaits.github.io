@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-wine-derland-woodbrook-farm-vineyard-2027-01-30@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART:20270130T170000Z
+DTEND:20270130T220000Z
+SUMMARY:Winter Wine-derland
+LOCATION:Woodbrook Farm Vineyard
+DESCRIPTION:Ticketed winter wine event with participating wineries inc
+ luding Chestnut Oak\, Dogwood & Thistle\, Hark\, Honah Lee\, Horton\, 
+ Michael Shaps\, Revalation\, 7 Lady\, Veritas and Woodbrook Farm. Tick
+ ets must be purchased in advance.
+URL:https://aftonawaits.com/whats-on/e/winter-wine-derland-woodbrook-farm-vineyard-2027-01-30/
+END:VEVENT
+END:VCALENDAR

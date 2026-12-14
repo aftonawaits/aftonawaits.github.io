@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:santa-at-eastwood-farm-winery-eastwood-farm-winery-2026-12-20@aftonawaits.com
+DTSTAMP:20261214T214608Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Santa at Eastwood Farm & Winery (time TBA)
+LOCATION:Eastwood Farm & Winery
+DESCRIPTION:Free Santa visit.
+URL:https://aftonawaits.com/whats-on/e/santa-at-eastwood-farm-winery-eastwood-farm-winery-2026-12-20/
+END:VEVENT
+END:VCALENDAR

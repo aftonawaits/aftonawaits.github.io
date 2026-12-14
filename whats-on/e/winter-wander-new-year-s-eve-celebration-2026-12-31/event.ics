@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:winter-wander-new-year-s-eve-celebration-2026-12-31@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Winter Wander: New Year's Eve Celebration (time TBA)
+LOCATION:
+DESCRIPTION:A New Year's Eve celebration on the Winter Wander light tr
+ ail. Hot cocoa and spiked cider are available\, and parking is free.
+URL:https://aftonawaits.com/whats-on/e/winter-wander-new-year-s-eve-celebration-2026-12-31/
+END:VEVENT
+END:VCALENDAR

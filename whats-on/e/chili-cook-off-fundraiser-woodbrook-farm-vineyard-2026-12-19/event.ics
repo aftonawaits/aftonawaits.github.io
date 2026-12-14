@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Chili Cook-Off & Fundraiser (time TBA)
+LOCATION:Woodbrook Farm Vineyard
+URL:https://aftonawaits.com/whats-on/e/chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:live-music-rob-midnight-afton-mountain-vineyards-2026-12-26@aftonawaits.com
+DTSTAMP:20261214T215213Z
+DTSTART:20261226T180000Z
+DTEND:20261226T210000Z
+SUMMARY:Live Music: Rob Midnight
+LOCATION:Afton Mountain Vineyards\, 234 Vineyard Lane\, Afton\, VA\, 2
+ 2920
+DESCRIPTION:Tasting Room Open 11-6PM
+URL:https://aftonawaits.com/whats-on/e/live-music-rob-midnight-afton-mountain-vineyards-2026-12-26/
+END:VEVENT
+END:VCALENDAR
