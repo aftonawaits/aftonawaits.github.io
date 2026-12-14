@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28@aftonawaits.com
+DTSTAMP:20261214T224204Z
+DTSTART:20270128T230000Z
+DTEND:20270129T010000Z
+SUMMARY:Bold Book Club: A Court of Splintered Harmony
+LOCATION:Bold Rock Hard Cider
+URL:https://aftonawaits.com/whats-on/e/bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28/
+END:VEVENT
+END:VCALENDAR

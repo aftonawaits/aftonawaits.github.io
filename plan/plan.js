@@ -39,6 +39,13 @@ const SECTIONS = [['wineries', 'Wineries', ['winery']], ['breweries', 'Breweries
 for (const p of places) p.color = COLOR[p.interests[0]] ?? 'var(--ink)';
 const api = createApi({ events, places, region });
 const placeById = Object.fromEntries(places.map((p) => [p.id, p])), eventById = Object.fromEntries(events.map((e) => [e.id, e]));
+// An ongoing run (lights every night through Dec 26) is saved once, under its series. On the plan it stands on the first
+// of the chosen days that falls inside the run, or on the day it has been moved to.
+const TODAY_P = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+const runOf = (id) => events.filter((e) => e.seriesId === id && e.through).sort((a, b) => a.start.localeCompare(b.start));
+const rid = (b) => { if (b.type !== 'event' || eventById[b.id]) return b.id; const run = runOf(b.id), days = dayList(state.from, state.to), day = (e) => e.start.slice(0, 10);
+  return (run.find((e) => day(e) === b.pin?.date) ?? run.find((e) => days.includes(day(e))) ?? run.find((e) => day(e) >= TODAY_P) ?? run.at(-1)).id; };
+const bkey = (x) => `${x.type[0]}:${rid(x)}`;
 $('#updated').textContent = `Last refreshed ${new Date(evData.updated).toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}.`;
 
 // ---------- state ----------
@@ -59,7 +66,12 @@ const state = {
 };
 if (state.from < iso(new Date())) [state.from, state.to] = [f0, t0];
 if (q.has('add')) { const [t, id] = q.get('add').split('~'), type = t === 'e' ? 'event' : 'place'; if (!state.basket.some((b) => b.type === type && b.id === id)) state.basket.push({ type, id }); }   // arriving from an Explore page
-state.basket = state.basket.filter((b) => (b.type === 'event' ? eventById : placeById)[b.id]);
+state.basket = state.basket.filter((b) => (b.type === 'event' ? eventById[b.id] || runOf(b.id).length : placeById[b.id]));
+// No dates in the link: open on the dates that cover what has been saved, not on whatever was looked at last.
+if (!q.has('from') && !q.has('in') && window.aaStay) { const dated = state.basket.filter((b) => b.type === 'event' && eventById[b.id]).map((b) => eventById[b.id].start.slice(0, 10)).filter((d) => d >= TODAY_P).sort();
+  if (dated.length) { if (dated[0] < state.from || dated.at(-1) > state.to) [state.from, state.to] = window.aaStay(dated[0], dated.at(-1)); }
+  else { const run = state.basket.filter((b) => b.type === 'event' && !eventById[b.id]).map((b) => runOf(b.id).map((e) => e.start.slice(0, 10)).filter((d) => d >= TODAY_P))[0];
+    if (run?.length && !run.some((d) => d >= state.from && d <= state.to)) [state.from, state.to] = window.aaStay(run.find((d) => new Date(d + 'T12:00:00Z').getUTCDay() === 5) ?? run[0]); } }
 const inBasket = (type, id) => state.basket.some((b) => b.type === type && b.id === id);
 function shareUrl() {
   const p = new URLSearchParams({ from: state.from, to: state.to, i: [...state.interests].join(','), d: state.day ?? '', tab: state.tab, f: ['near', 'free', 'kid'].filter((k) => state[k]).join(','), x: [...state.more].join(','), r: state.row ?? '', pace: state.pace, kids: +state.kids, dd: +state.driver, b: state.basket.map((b) => [b.type[0], b.id, b.pin?.date, b.pin?.start].filter((x) => x != null).join('~')).join(',') });
@@ -70,6 +82,9 @@ function save() {
   try { localStorage.setItem(KEY, JSON.stringify({ ...state, interests: [...state.interests], more: [...state.more], open: undefined, row: undefined })); } catch { /* private mode */ }
   history.replaceState(null, '', shareUrl());
 }
+// "Move dates to Dec 25 to 27": one tap for a saved event that falls outside the chosen dates
+const moveTo = (item) => { const d = item.type === 'event' && item.data.start?.slice(0, 10); if (!d || d < TODAY_P || !window.aaStay) return ''; const [a, z] = window.aaStay(d), f = (x, o) => new Date(x + 'T12:00:00Z').toLocaleDateString('en-US', { timeZone: 'UTC', ...o });
+  return `<button type="button" data-act="dates" data-from="${a}" data-to="${z}">Move dates to ${a.slice(0, 7) === z.slice(0, 7) ? `${f(a, { month: 'short' })} ${+a.slice(8)} to ${+z.slice(8)}` : `${f(a, { month: 'short', day: 'numeric' })} to ${f(z, { month: 'short', day: 'numeric' })}`}</button> `; };
 const toast = (t) => { $('#toast').textContent = t; clearTimeout(toast.t); toast.t = setTimeout(() => { $('#toast').textContent = ''; }, 5000); };
 
 // ---------- dates, filters, options ----------
@@ -88,7 +103,7 @@ $('#setup').addEventListener('submit', (e) => e.preventDefault());
 // The principle: a few good things shown large, everything else small, sorted and one tap away.
 const hm = (s) => +s.slice(11, 13) * 60 + +s.slice(14, 16);
 const short = (m) => clock(m).replace(':00', '');
-const timeOf = (e) => (e.allDay ? 'Confirm times with organizer' : `${clock(hm(e.start))}${e.end ? ` to ${clock(hm(e.end))}` : ''}`);
+const timeOf = (e) => (e.allDay ? 'Time TBA' : `${clock(hm(e.start))}${e.end ? ` to ${clock(hm(e.end))}` : ''}`);
 const label = (k) => INTERESTS.find(([x]) => x === k)?.[1] ?? k;
 const minsHome = (placeId) => (placeId && ROAD.has(placeId) ? ROAD.get(placeId) : null);
 const kidOk = (e) => e.familyFriendly === true || e.categories.includes('family');
@@ -128,7 +143,7 @@ function row({ key, place, time, title, sub, cats, more, add, cls = '' }) {
     <div class="row__more" id="${id}" ${open ? '' : 'hidden'}>${open ? more : ''}${clashNote(key)}</div></li>`;
 }
 const eventRow = (e) => { const m = minsHome(e.placeId), f = facts(e);
-  return row({ key: 'e:' + e.id, place: e.placeId, time: e.allDay ? '<small>Time<br>to confirm</small>' : esc(short(hm(e.start))), title: e.title, cats: e.categories, cls: inBasket('event', e.id) ? 'is-in' : '',
+  return row({ key: 'e:' + e.id, place: e.placeId, time: e.allDay ? '<small>TBA</small>' : esc(short(hm(e.start))), title: e.title, cats: e.categories, cls: inBasket('event', e.id) ? 'is-in' : '',
     sub: [esc(e.venueName), m != null ? `<span class="nw">${m} min</span>` : '', esc(e.categories.slice(0, 2).map(label).join(', '))].filter(Boolean).join(' · '), add: addBtn('event', e.id),
     more: `<p class="row__when">${esc(timeOf(e))}${f ? ' · ' + f : ''}</p>${e.description ? `<p>${esc(e.description)}</p>` : ''}<p class="row__links">${sourceLinks(e)}${e.ticketUrl ? ` · <a href="${esc(e.ticketUrl)}" rel="noopener">Tickets</a>` : ''}${e.placeId ? ` · <button type="button" class="ghost" data-show="${esc(e.placeId)}">Show on map</button>` : ''}</p>` }); };
 const placeRow = (p) => { const m = minsHome(p.id);
@@ -367,30 +382,31 @@ function renderPlan() {
   $('#send').hidden = $('#opts').hidden = !n; $('#tray').hidden = !n; $('#tray-text').textContent = `${n} added`;
   if (n && !hadPlan) once($('#plan'), 'is-fresh', 1500); hadPlan = n > 0;
   if (!n) { plan = null; $('#plan').innerHTML = '<p class="empty">Your weekend is empty. Add things from <a href="/whats-on/">What’s on</a> or <a href="/explore/">Places</a> and they’ll show up here in order.</p>'; return; }
-  plan = api.planItinerary({ origin: HOME, from: state.from, to: state.to, items: state.basket.map((b) => ({ type: b.type, slug: b.id, pin: b.pin })), interests: [...state.interests], constraints: { pace: state.pace, driver: state.driver, kids: state.kids, homeBy: property.homeBy } });
-  const LABEL = { hard: 'These two clash', soft: 'Worth knowing', info: 'A small note', gap: 'Room to breathe' };
+  plan = api.planItinerary({ origin: HOME, from: state.from, to: state.to, items: state.basket.map((b) => ({ type: b.type, slug: rid(b), pin: b.type === 'place' ? b.pin : undefined })), interests: [...state.interests], constraints: { pace: state.pace, driver: state.driver, kids: state.kids, homeBy: property.homeBy } });
+  const LABEL = { hard: 'These two clash', soft: 'A note', info: 'A small note', gap: 'Room to breathe' };
   const bad = new Set(plan.days.flatMap((d) => d.notes.filter((n) => n.level === 'hard').flatMap((n) => n.keys)));
   for (const d of plan.days) for (const n of d.notes) if (n.level === 'hard') for (const k of n.keys ?? []) clash.set(k, n.text);
   const stop = (s, d) => {
-    const place = s.type === 'place', b = state.basket.find((x) => `${x.type[0]}:${x.id}` === s.key), at = `data-key="${esc(s.key)}" data-date="${d.date}" data-start="${s.start}"`;
-    return `<li class="stop ${bad.has(s.key) ? 'is-bad' : ''}"><span class="when">${clock(s.start)} to ${clock(s.end)}${place && !b.pin ? ' · suggested' : ''}</span><h3>${esc(s.data.title ?? s.data.name)}</h3>${s.data.venueName ? `<p>${esc(s.data.venueName)}</p>` : ''}
-      <p class="stop__tools">${place ? `<button type="button" data-act="lock" ${at} aria-pressed="${!!b.pin}">${b.pin ? 'Locked' : 'Lock this time'}</button><button type="button" data-act="shift" data-by="-30" ${at}>Earlier</button><button type="button" data-act="shift" data-by="30" ${at}>Later</button>${plan.days.length > 1 ? `<button type="button" data-act="day" ${at}>Move to next day</button>` : ''}` : ''}
+    const place = s.type === 'place', b = state.basket.find((x) => bkey(x) === s.key), run = !place && s.data.seriesId && s.data.through, at = `data-key="${esc(s.key)}" data-date="${d.date}" data-start="${s.start}"`;
+    return `<li class="stop ${bad.has(s.key) ? 'is-bad' : ''}"><span class="when">${run ? esc(s.data.seriesLabel ?? 'On every day of your stay') : (s.data.flags ?? []).includes('no start time') ? 'Time TBA' : `${clock(s.start)} to ${clock(s.end)}`}${place && !b.pin ? ' · suggested' : ''}</span><h3>${esc(s.data.title ?? s.data.name)}</h3>${s.data.venueName ? `<p>${esc(s.data.venueName)}</p>` : ''}
+      <p class="stop__tools">${place ? `<button type="button" data-act="lock" ${at} aria-pressed="${!!b.pin}">${b.pin ? 'Locked' : 'Lock this time'}</button><button type="button" data-act="shift" data-by="-30" ${at}>Earlier</button><button type="button" data-act="shift" data-by="30" ${at}>Later</button>${plan.days.length > 1 ? `<button type="button" data-act="day" ${at}>Move to next day</button>` : ''}` : run && plan.days.filter((x) => x.date <= s.data.through).length > 1 ? `<button type="button" data-act="day" ${at}>Move to next day</button>` : ''}
       <button type="button" data-act="remove" data-key="${esc(s.key)}">Remove</button></p></li>`;
   };
   const leg = (l) => `<li class="leg">${l.minutes ? `About ${l.minutes} min drive${l.miles ? ` · ${l.miles} mi` : ''}` : 'Next door'}</li>`;
   $('#plan').innerHTML = plan.days.map((d, i) => `<article class="day" style="--c:${DAYCOLOR[i % DAYCOLOR.length]}"><header class="day__date"><h3>${fmtDay(d.date)}</h3><small>Sunset ${clock(d.sunset)}</small></header>
     ${d.stops.length ? `<ol class="line"><li class="leg" style="opacity:1">Leave the house</li>${d.stops.map((s, k) => leg(d.legs[k]) + stop(s, d)).join('')}${leg(d.legs.at(-1))}<li class="leg" style="opacity:1">Back at the house, about ${clock(d.stops.at(-1).end + d.legs.at(-1).minutes)}</li></ol>` : '<p class="empty">Nothing planned for this day yet.</p>'}
     ${d.notes.length ? `<ul class="notes">${d.notes.map((n) => `<li class="${n.level}"><b>${LABEL[n.level]}</b>${esc(n.text)}${n.suggest?.length ? `<span>${n.suggest.map((id) => `<button type="button" data-add="place" data-id="${esc(id)}">Add ${esc(placeById[id].name)}</button>`).join('')}</span>` : ''}</li>`).join('')}</ul>` : ''}</article>`).join('')
-    + (plan.unplaced.length ? `<ul class="notes">${plan.unplaced.map((u) => `<li class="hard"><b>Not placed</b>${esc(u.item.data.title ?? u.item.data.name)}. ${esc(u.why)} <button type="button" data-act="remove" data-key="${esc(u.item.key)}">Remove</button></li>`).join('')}</ul>` : '');
+    + (plan.unplaced.length ? `<ul class="notes">${plan.unplaced.map((u) => `<li class="hard"><b>Not placed</b>${esc(u.item.data.title ?? u.item.data.name)}. ${esc(u.why)} ${moveTo(u.item)}<button type="button" data-act="remove" data-key="${esc(u.item.key)}">Remove</button></li>`).join('')}</ul>` : '');
 }
 $('#plan').addEventListener('click', (e) => {
   const t = e.target.closest('[data-act]'); if (!t) return;
-  const i = state.basket.findIndex((x) => `${x.type[0]}:${x.id}` === t.dataset.key), b = state.basket[i]; if (!b) return;
+  if (t.dataset.act === 'dates') { state.from = $('#from').value = t.dataset.from; state.to = $('#to').value = t.dataset.to; render(); toast('Dates moved.'); return; }
+  const i = state.basket.findIndex((x) => bkey(x) === t.dataset.key), b = state.basket[i]; if (!b) return;
   const { act, date } = t.dataset, start = +t.dataset.start;
   if (act === 'remove') state.basket.splice(i, 1);
   if (act === 'lock') b.pin ? delete b.pin : (b.pin = { date, start });
   if (act === 'shift') b.pin = { date, start: Math.max(8 * 60, Math.min(21 * 60, start + +t.dataset.by)) };
-  if (act === 'day') { const ds = dayList(state.from, state.to); b.pin = { date: ds[(ds.indexOf(date) + 1) % ds.length], start }; }
+  if (act === 'day') { const ds = dayList(state.from, state.to).filter((d) => b.type === 'place' || runOf(b.id).some((e) => e.start.slice(0, 10) === d)); b.pin = { date: ds[(ds.indexOf(date) + 1) % ds.length], start }; }
   render();
 });
 $('#ics').addEventListener('click', () => {
@@ -411,14 +427,14 @@ function renderBooking() {
   const short = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
   const mine = state.booked && state.booked.from === state.from && state.booked.to === state.to;
   const A = window.AA_AVAIL;   // no booking link starts on a no-check-in day (config/availability-banner.json)
-  $('#avail').href = $('#avail2').href = A ? A.link(state.from, state.to) ?? property.bookingUrl : u.href;
+  { const nights = state.to > state.from ? [state.from, state.to] : window.aaStay ? window.aaStay(state.from) : [state.from, state.to]; $('#avail').href = window.aaBookLink ? window.aaBookLink(nights[0], nights[1]) : u.href; }
   $('#avail-row').classList.toggle('is-booked', !!mine);
   $('#avail-note').textContent = mine ? `Your stay: ${short(state.from)} to ${short(state.to)}. Check-in from ${property.checkIn}, check-out by ${property.checkOut}.` : '';
-  $('#avail2').hidden = !!mine;
+  
   // while the "last call" banner is on: if the house is not open for these dates, the waitlist takes the booking line's place
   const closed = !!A && A.state !== 'off' && !mine && !A.covers(state.from, state.to);
   $('#avail-row').hidden = closed; $('#avail-closed').hidden = !closed; if (A) $('#avail-year').textContent = A.year; $('#avail-wait').hidden = !document.querySelector('[data-waitlist]');
-  if (closed) $('#avail2').hidden = true;
+  
   const card = document.querySelector('#stay3 .avail'); if (card) card.hidden = !closed;
 }
 const wide = matchMedia('(min-width: 1024px)');   // list and map side by side: the map is always there, so it is not a tab

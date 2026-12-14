@@ -4,15 +4,28 @@
 .ex { display: block; padding-bottom: clamp(2.5rem, 6vw, 4rem); }
 .ex__body { display: grid; gap: 1.2rem; } .ex__body > .sh { margin: 1.4rem 0 -.2rem; } .ex__body > p { margin: 0; max-width: var(--w-text); }
 .ex__body .lede { font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.5; color: var(--ink); } .ex__body a { color: var(--brass-deep); text-underline-offset: .22em; }
-.crumbs { margin: 0 0 1rem; font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); word-spacing: .15em; } .crumbs a { color: var(--ink-soft); text-decoration-color: color-mix(in srgb, var(--brass-deep) 45%, transparent); display: inline-block; padding: .4rem 0; } .crumbs a:hover { color: var(--brass-deep); } .crumbs span { color: var(--ink); }
+.crumbs { margin: 0 0 1rem; text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; color: var(--ink-soft); word-spacing: .15em; } .crumbs a { color: var(--ink-soft); text-decoration-color: color-mix(in srgb, var(--brass-deep) 45%, transparent); display: inline-block; padding: .4rem 0; } .crumbs a:hover { color: var(--brass-deep); } .crumbs span { color: var(--ink); }
 .ph .ph__lede a { color: var(--brass-deep); }
 .facts2 { display: grid; margin: .2rem 0 0; background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: .4rem 1.3rem; }
 .facts2 div { display: grid; grid-template-columns: 7rem 1fr; gap: 1.2rem; padding: 1rem 0; border-top: 1px solid var(--line); } .facts2 div:first-child { border-top: 0; }
-.facts2 dt { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); } .facts2 dd { margin: 0; overflow-wrap: anywhere; }
+.facts2 dt { text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; color: var(--ink-soft); } .facts2 dd { margin: 0; overflow-wrap: anywhere; }
 .row { display: flex; flex-wrap: wrap; gap: .7rem 1.3rem; align-items: center; } .row .btn { text-decoration: none; color: var(--ink); }
 .ontrips { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; font-family: var(--serif); font-style: italic; } .ontrips a { display: inline-block; padding: .5rem 0; }
 .planbanner { padding: .7rem 1rem; border-radius: var(--r); background: var(--card); border: 1px solid var(--line); font-size: .9375rem; } .planbanner a { font-weight: 600; white-space: nowrap; display: inline-block; padding: .6rem 0; }
-.near__h, .ex__body h3.grouph { font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--ink-soft); margin: .8rem 0 -.4rem; }
+.near__h, .ex__body h3.grouph { font-family: var(--sans); text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; color: var(--ink-soft); margin: .8rem 0 -.4rem; }
 
 /* the Explore index: months are a line of small links under the two what's-on cards */
 .months { display: flex; flex-wrap: wrap; gap: 0 1.2rem; align-items: baseline; font-size: .9375rem; color: var(--ink-soft); } .months a { display: inline-block; padding: .55rem 0; }
+
+/* round 6. Small labels: real capitals at 12px, not small caps (an accented capital, as in CAFÉ, drew at full height). */
+.tile__k, .kicker, .when, .quiet { font-variant: normal; text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; }
+/* The Places index: typographic tiles. No photographs of the house stand in for wineries, restaurants or trails. */
+.tile[data-type] { background: var(--card); } .tile[data-type] .tile__body { padding: 1.6rem 1.5rem 1.7rem; gap: .5rem; }
+.tile[data-type] h3 { font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.75rem; line-height: 1.12; font-weight: 500; }
+/* Places with nothing written about them yet: dense rows, two columns on a wide screen. */
+.prows { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 2.5rem; border-top: 1px solid var(--line); } @media (min-width: 760px) { .prows { grid-template-columns: 1fr 1fr; } }
+.cards + .prows { margin-top: .4rem; }
+.prows li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: .2rem .9rem; align-items: center; padding: .45rem 0; border-bottom: 1px solid var(--line); min-height: 3.25rem; }
+.prows li a { font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; color: var(--ink); text-decoration: none; } .prows li a:hover { text-decoration: underline; text-decoration-color: var(--brass-deep); }
+.prows li span { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); white-space: nowrap; }
+@media (max-width: 480px) { .prows li { grid-template-columns: minmax(0, 1fr) auto; } .prows li span { grid-column: 1; grid-row: 2; } .prows li .addb { grid-row: 1 / span 2; grid-column: 2; } }

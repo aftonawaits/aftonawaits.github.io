@@ -16,11 +16,11 @@
 .home .proof { margin: .9rem 0 0; font-size: var(--fs-meta); color: var(--muted); }
 /* a line for something timely (the season's moment); one at a time, and never while the availability banner is on */
 .moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
-.moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
+.moment > span { color: var(--cream); } .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
 .hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: var(--r-pill); background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
 /* this weekend around Afton: a linen card of event rows */
 .wk { border-radius: var(--r); padding: var(--pad); background: var(--paper); color: var(--ink); display: grid; gap: var(--s-3); align-content: start; }
-.wk .t-label { margin: 0; color: var(--ink-soft); } .wk h2 { font-size: var(--fs-h3); line-height: var(--lh-h3); color: var(--ink); }
+.wk .t-label { margin: 0; color: var(--ink-soft); } .wk__open { margin: 0; font: 600 var(--fs-meta)/1.4 var(--sans); color: var(--ink); } .wk h2 { font-size: var(--fs-h3); line-height: var(--lh-h3); color: var(--ink); }
 .wk .evs--flat { padding: 0; border: 0; background: none; } .wk .ev h3 { font-size: 1.125rem; }
 .wk__foot { margin: 0; padding-top: var(--s-3); border-top: 1px solid var(--hair-linen); } .wk__foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .3em; }
 .also { margin: 0; font-size: .9375rem; line-height: 1.9; color: var(--muted); } .also a { color: var(--cream); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .25em; display: inline-block; padding: .5rem 0; }

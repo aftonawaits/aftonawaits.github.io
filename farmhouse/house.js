@@ -19,9 +19,8 @@
       if (matchMedia('(max-width: 899px)').matches) (from === 'list' ? wrap.querySelector('.lay__plan') : panel).scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: from === 'list' ? 'start' : 'nearest' });
     };
     svg.querySelectorAll('[data-n]').forEach(function (g) {
-      g.setAttribute('tabindex', g.closest('.nums') ? '0' : '-1'); if (g.closest('.nums')) { g.setAttribute('role', 'button'); g.setAttribute('aria-label', 'Show number ' + g.dataset.n); }
+      g.setAttribute('aria-hidden', 'true');   // the drawing is a picture: the numbered list beside it is the keyboard and screen reader way in
       g.addEventListener('click', function () { pick(g.dataset.n, 'plan'); });
-      g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(g.dataset.n, 'plan'); } });
     });
     buttons.forEach(function (b) { b.addEventListener('click', function () { pick(b.dataset.n, 'list'); }); });
     var full = document.querySelector('[data-full-dialog]'), open = wrap.querySelector('[data-full]');

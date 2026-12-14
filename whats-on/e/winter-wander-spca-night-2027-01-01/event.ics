@@ -4,11 +4,12 @@ PRODID:-//Afton Awaits//Whats on//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-01@aftonawaits.com
-DTSTAMP:20261214T223116Z
+DTSTAMP:20261214T224204Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Winter Wander: SPCA Night (time TBA)
-LOCATION:
+LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
+ 3
 DESCRIPTION:Dogs are welcome on the Winter Wander light trail on SPCA 
  Nights.
 URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-01/

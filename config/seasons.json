@@ -29,8 +29,8 @@
     {
      "icon": "mountain",
      "place": "wintergreen-resort",
-     "lead": "{min} min to Wintergreen.",
-     "text": "Lifts, tubing and lessons for every level, from first-timers to first chair.",
+     "lead": "Wintergreen is {min} minutes away,",
+     "text": "with lifts, tubing and lessons for all levels.",
      "short": "Wintergreen"
     },
     {
@@ -72,8 +72,8 @@
     },
     {
      "icon": "fire",
-     "lead": "And at home:",
-     "text": "the hot tub’s steaming and the fire pit’s lit."
+     "lead": "",
+     "text": "Back at the house there’s the hot tub and the fire pit."
     }
    ],
    "description": "{wintergreenWords} minutes to Wintergreen’s lifts, about ten to the wineries, and great dining close by. Ski as hard as you like, then come home to the hot tub."
@@ -145,6 +145,14 @@
  },
  "moments": [
   {
+   "key": "galentines",
+   "active": true,
+   "from": "12-14",
+   "to": "02-10",
+   "line": "Galentine’s weekend is open, with wine down the road and the hot tub on.",
+   "link": "/trips/girls/"
+  },
+  {
    "key": "open2027",
    "active": true,
    "from": "12-14",
@@ -163,14 +171,6 @@
     "12-21",
     "12-28"
    ]
-  },
-  {
-   "key": "galentines",
-   "active": true,
-   "from": "01-15",
-   "to": "02-10",
-   "line": "Galentine’s weekend is open, with wine down the road and the hot tub on.",
-   "link": "/trips/girls/"
   }
  ]
 }

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events in March 2027 near Afton, Virginia | Afton Awaits</title>
+<meta name="description" content="3 events in March 2027 near Afton, Nelson County and Route 151.">
+<link rel="preload" href="/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/fraunces-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://aftonawaits.com/whats-on/2027-03/">
+<meta name="theme-color" content="#efe6d8">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Afton Awaits"><meta property="og:title" content="Events in March 2027 near Afton, Virginia | Afton Awaits"><meta property="og:description" content="3 events in March 2027 near Afton, Nelson County and Route 151."><meta property="og:url" content="https://aftonawaits.com/whats-on/2027-03/"><meta property="og:image" content="https://aftonawaits.com/img/og/valleyDusk.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var P=new URLSearchParams(location.search),q=P.get('season'),qd=P.get('date'),d=qd?new Date(qd+'T12:00:00'):new Date(),n=(d.getMonth()+1)*100+d.getDate(),s=q==='pool'||q==='summer'?'pool':q==='cool'||q==='winter'||q==='spring'?'cool':(n>=501&&n<=930?'pool':'cool'),w=q==='winter'?'on':q&&!qd?'off':(n>=1015||n<=314?'on':'off'),h=document.documentElement;h.dataset.season=s;h.dataset.snow=w;document.addEventListener('DOMContentLoaded',function(){var t=(w==='on'&&document.querySelector('meta[name="aa:title-snow"]'))||document.querySelector('meta[name="aa:title-'+s+'"]');if(t&&!h.dataset.sells)document.title=t.content;if(q||qd)document.querySelectorAll('a[href^="/"]').forEach(function(a){var u=a.getAttribute('href');if(u.indexOf('season=')<0&&u.indexOf('date=')<0&&u.indexOf('#')!==0)a.href=u.replace(/(\?|#|$)/,function(m){return '?'+(qd?'date='+qd:'season='+q)+(m==='?'?'&':m)})})})})()</script>
+<script>(function(){var K='aa-utm',q=new URLSearchParams(location.search),u={};q.forEach(function(v,k){if(k.indexOf('utm_')===0)u[k]=v});try{if(Object.keys(u).length)sessionStorage.setItem(K,JSON.stringify(u));else u=JSON.parse(sessionStorage.getItem(K)||'{}')}catch(e){}if(!Object.keys(u).length)return;document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="eviivo.com"]').forEach(function(a){try{var h=new URL(a.href);Object.keys(u).forEach(function(k){h.searchParams.set(k,u[k])});a.href=h.href}catch(e){}})})})()</script>
+<script>(function availRuntime(A, B, T) {
+  var P = new URLSearchParams(location.search), qd = P.get('date'), d = qd ? new Date(qd + 'T12:00:00') : new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; }, iso = function (x) { return x.getFullYear() + '-' + pad(x.getMonth() + 1) + '-' + pad(x.getDate()); }, today = iso(d);
+  var next = function (day, n) { var x = new Date(day + 'T12:00:00'); x.setDate(x.getDate() + (n || 1)); return iso(x); };
+  var closedIn = A.noCheckIn || [];
+  // the stays still open; one that can be joined late (Christmas) starts today once its first day has gone by
+  var open = !A.active ? [] : (A.openDates || []).filter(function (o) { return (o.lastArrival || o.from) >= today; }).map(function (o) {
+    var from = o.from > today ? o.from : today; while (closedIn.indexOf(from) >= 0 && from < o.to) from = next(from);
+    return { from: from, to: o.to, label: o.label, christmas: !!o.christmas, note: o.note || '', lastArrival: o.lastArrival || o.from }; }).filter(function (o) { return o.from < o.to && closedIn.indexOf(o.from) < 0; });
+  var state = !A.active ? 'off' : open.length ? 'open' : 'full';
+  var Y = A.nextYear, was = Y - 1, html = document.documentElement; html.dataset.avail = state;
+  // every open night: the nights of each open stay, and the midweek nights while they are open
+  var nights = {}, mark = function (from, last) { for (var x = from; x <= last; x = next(x)) if (x >= today) nights[x] = 1; };
+  open.forEach(function (o) { mark(o.from, next(o.to, -1)); }); if (A.active && A.midweekOpen) (A.midweekNights || []).forEach(function (r) { mark(r[0], r[1]); });
+  var midweek = A.active && A.midweekOpen && (A.midweekNights || []).some(function (r) { return r[1] >= today; });
+  /** Is the house open for a stay from..to? Every night must be open, and arrival must not fall on a no-check-in day. */
+  var covers = function (from, to) { if (!(from < to) || closedIn.indexOf(from) >= 0) return false; for (var x = from; x < to; x = next(x)) if (!nights[x]) return false; return true; };
+  /** The booking page on these dates, or null when the stay would start on a no-check-in day. */
+  var link = function (from, to) { if (closedIn.indexOf(from) >= 0) return null; var u = new URL(B.url), k; u.searchParams.set(B.start, from); u.searchParams.set(B.end, to); for (k in B.extra) u.searchParams.set(k, B.extra[k]); return u.href; };
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); };
+  var opens = A.nextYearOpens ? Y + ' opens ' + new Date(A.nextYearOpens + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + '.' : Y + ' opens soon.';
+  window.AA_AVAIL = { state: state, open: open, link: link, covers: covers, year: Y };
+  if (state === 'off') return;
+  // "Two December weekends and Christmas are all that's left", from the list
+  var WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'], xmas = open.some(function (o) { return o.christmas; }), ends = open.filter(function (o) { return !o.christmas; });
+  var months = ends.map(function (o) { return new Date(o.from + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' }); }), month = months.length && months.every(function (m) { return m === months[0]; }) ? months[0] + ' ' : '';
+  var count = ends.length ? (WORDS[ends.length] || ends.length) + ' ' + month + (ends.length === 1 ? 'weekend' : 'weekends') : '';
+  var left = count && xmas ? count + ' and Christmas are all that’s left' : count ? count + (ends.length === 1 ? ' is all that’s left' : ' are all that’s left') : 'Just Christmas is left';
+  var dateLinks = function () { return open.map(function (o) { return '<a data-avail-date href="' + esc(link(o.from, o.to)) + '" target="_blank" rel="noopener"' + (o.note ? ' title="' + esc(o.note) + '"' : '') + '>' + esc(o.label) + '</a>'; }).join(' · '); };
+  var keep = qd ? '?date=' + qd : '';
+  /** Fills the strip, the date line and the pill. Safe to call more than once: pages call it as soon as each piece has
+   *  been read (so nothing changes size after the first paint), and it runs again when the whole page is ready. */
+  var paint = function () {
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // the top strip
+    document.querySelectorAll('[data-avail-strip]').forEach(function (s) {
+      s.hidden = false; s.classList.add('strip--avail'); s.removeAttribute('target'); s.removeAttribute('rel');
+      if (state === 'open') { s.href = toDates; s.innerHTML = '<b>Last call for ' + was + '.</b> ' + left + ', and ' + Y + ' isn’t open yet. <u>See the dates →</u>'; }
+      else if (T.wait) { s.href = toWait; s.innerHTML = '<b>' + was + ' is full.</b> ' + opens + ' <u>Get first pick →</u>'; }
+      else { s.removeAttribute('href'); s.innerHTML = '<b>' + was + ' is full.</b> ' + opens; }   // no waitlist: the strip only says so
+    });
+    var pin = document.querySelector('.strip--pin'); if (pin) { var size = function () { html.style.setProperty('--avail-h', pin.offsetHeight + 'px'); }; size(); if (!pin.sized) { pin.sized = 1; addEventListener('resize', size); } }
+    // the date line: each date opens the booking page with those dates filled in
+    document.querySelectorAll('[data-avail-dates]').forEach(function (p) {
+      if (open.length) { var x = open.filter(function (o) { return o.christmas; })[0], by = x ? +x.lastArrival.slice(8) : 0, th = by % 10 === 1 && by !== 11 ? 'st' : by % 10 === 2 && by !== 12 ? 'nd' : by % 10 === 3 && by !== 13 ? 'rd' : 'th';
+        var small = [midweek ? 'Midweek nights are open too.' : '', x ? 'Christmas guests: arrive by the ' + by + th + '.' : ''].filter(Boolean).join(' ');
+        p.hidden = false; p.innerHTML = 'The last of ' + was + ' is going fast: ' + dateLinks() + '. After that, the calendar’s closed until ' + Y + '.' + (small ? '<small>' + small + '</small>' : ''); }
+      else if (p.dataset.availDates === 'full') { p.hidden = false; p.innerHTML = was + ' is full. ' + opens + (T.wait ? ' <a href="' + toWait + '">Get first pick →</a>' : ''); }
+    });
+    // on a phone the home page's photo carries a short pointer to that line (the line itself sits below the first screen)
+    document.querySelectorAll('[data-avail-pill]').forEach(function (p) { p.hidden = false; var a = p.firstElementChild; if (state !== 'open' && !T.wait) { p.hidden = true; return; } a.href = state === 'open' ? toDates : toWait; a.textContent = state === 'open' ? 'Last call for ' + was + '. See the dates' : was + ' is full. Get first pick of ' + Y; });
+    document.querySelectorAll('[data-avail-block]').forEach(function (b) { b.hidden = false; });
+  };
+  window.AA_AVAIL.paint = paint;
+  var run = function () {
+    paint();
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // booking buttons never open an empty calendar: they go to the list of open dates, or to the waitlist
+    var base = B.url.split('?')[0];
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.href.indexOf(base) !== 0 || a.hasAttribute('data-avail-date') || a.hasAttribute('data-avail-strip') || a.hasAttribute('data-avail-keep') || a.closest('[data-moment]')) return;
+      if (state === 'full' && !T.wait) return;   // nothing open and no waitlist: booking buttons stay as they are and open the booking page
+      a.removeAttribute('target'); a.removeAttribute('rel'); a.href = state === 'open' ? toDates : toWait;
+      if (state === 'full') { var t = a.children.length === 1 && !a.firstElementChild.children.length ? a.firstElementChild : a, said = t.textContent.trim().replace(/\.$/, '');
+        if ((!a.children.length || t !== a) && (said === T.book || said === T.direct)) t.textContent = a.classList.contains('hd__book') ? Y + ' waitlist' : 'Join the ' + Y + ' waitlist'; }
+    });
+    // a link to the waitlist puts the cursor in the email field
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href$="#waitlist"]'); if (a && form && a.pathname === location.pathname) setTimeout(function () { form.querySelector('input[type=email]').focus({ preventScroll: true }); }, 500); });
+    // the sign-up form
+    document.querySelectorAll('[data-waitlist]').forEach(function (f) {
+      var input = f.querySelector('input[type=email]'), err = f.querySelector('.wl__err'), btn = f.querySelector('button'), done = f.parentNode.querySelector('.wl__done');
+      var fail = function (msg) { err.textContent = msg; err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); };
+      input.addEventListener('input', function () { err.hidden = true; input.removeAttribute('aria-invalid'); });
+      f.addEventListener('submit', function (e) {
+        e.preventDefault(); var v = input.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return fail(v ? 'That doesn’t look like an email address. Please check it.' : 'Please enter your email address.');
+        var body = new URLSearchParams(new FormData(f)); body.set('email', v); body.set('page', location.pathname); btn.disabled = true;
+        fetch(f.getAttribute('action') || '/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
+          .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; })
+          .catch(function () { btn.disabled = false; fail('Sorry, that didn’t go through. Please try again in a moment.'); });
+      });
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})({"active":false,"openDates":[{"from":"2026-12-04","to":"2026-12-06","label":"Dec 4–6"},{"from":"2026-12-18","to":"2026-12-20","label":"Dec 18–20"},{"from":"2026-12-23","to":"2026-12-26","label":"Christmas","christmas":true,"lastArrival":"2026-12-24","note":"Arrive any day through Dec 24, leave by Dec 27. No check-in on Dec 25."}],"midweekOpen":true,"midweekNights":[["2026-12-01","2026-12-10"],["2026-12-13","2026-12-24"],["2026-12-26","2026-12-26"]],"noCheckIn":["2026-12-25"],"nextYear":2027,"nextYearOpens":null},{"url":"https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true","start":"startdate","end":"enddate","extra":{"adults1":"6","children1":"0"}},{"home":"/","book":"Check dates and book","direct":"Book here","wait":false})</script>
+<script>(function(){var h=document.documentElement,c=h.classList;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return}catch(e){return}c.add('mo');setTimeout(function(){if(!c.contains('mo-ok'))c.remove('mo');},3000)})()</script>
+<script src="/motion.js?v=1797289551" defer></script>
+<link rel="stylesheet" href="/shared.css?v=1797289551"><link rel="stylesheet" href="/whats-on/whatson.css?v=1797289551"><script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Events in March 2027 near Afton, Virginia","url":"https://aftonawaits.com/whats-on/2027-03/","isPartOf":{"@id":"https://aftonawaits.com/#site"},"mainEntity":{"@type":"ItemList","name":"What’s on in March 2027","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://aftonawaits.com/whats-on/e/cider-music-bingo-bold-rock-hard-cider-2027-03-04/","name":"Cider Music Bingo at Bold Rock Hard Cider"},{"@type":"ListItem","position":2,"url":"https://aftonawaits.com/whats-on/e/tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05/","name":"TV Trivia: Stranger Things at Bold Rock Hard Cider"},{"@type":"ListItem","position":3,"url":"https://aftonawaits.com/whats-on/e/tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12/","name":"TV Trivia: Golden Girls at Bold Rock Hard Cider"}]}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"What’s on","item":"https://aftonawaits.com/whats-on/"},{"@type":"ListItem","position":2,"name":"March 2027","item":"https://aftonawaits.com/whats-on/2027-03/"}]}</script>
+</head>
+<body data-page="calendar" data-mood="linen">
+<header class="hd" data-mood="evening"><a class="mark" href="/">Afton <em>Awaits</em></a><nav aria-label="Site"><a class="hd__link hd__on" href="/whats-on/">What’s on</a><a class="hd__link hd__nav" href="/explore/">Places</a><a class="hd__link hd__nav" href="https://aftonawaits.com/farmhouse/">The house</a><button type="button" class="hd__tray" id="jump" data-tray-open hidden>My weekend · <b id="count"></b></button><a class="hd__book" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener" data-book>Check dates and book</a><details class="hd__menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><ul><li><a href="/whats-on/">What’s on</a></li><li><a href="/explore/">Places</a></li><li><a href="https://aftonawaits.com/farmhouse/">The house</a></li><li><a class="btn" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener" data-book>Check dates and book</a></li></ul></details></nav></header>
+<script src="/tray.js?v=1797289551" defer></script>
+<main class="wo" id="main" data-today="2026-12-14" data-horizon="2027-02-12" data-fixed="2027-03-01,2027-03-31" data-house="37.94,-78.84">
+<div class="wo__title w-wide"><nav class="crumbs" aria-label="Breadcrumb"><a href="/whats-on/">What’s on</a> › <span>March 2027</span></nav><h1>What’s on in March 2027</h1><p class="t-meta">Everything we have listed for March 2027, within 30 minutes of Afton.</p></div>
+<div class="when" data-when-bar><div class="when__in w-wide">
+<div class="when__scroll">
+<div class="chips2" role="group" aria-label="Kind of event"><button type="button" class="chip2" data-cat="music" aria-pressed="false">Music <span data-n></span></button><button type="button" class="chip2" data-cat="wine" aria-pressed="false">Wine <span data-n></span></button><button type="button" class="chip2" data-cat="beer-cider" aria-pressed="false">Beer &amp; cider <span data-n></span></button><button type="button" class="chip2" data-cat="food" aria-pressed="false">Food <span data-n></span></button><button type="button" class="chip2" data-cat="market" aria-pressed="false">Markets <span data-n></span></button><button type="button" class="chip2" data-cat="outdoors" aria-pressed="false">Outdoors <span data-n></span></button><button type="button" class="chip2" data-cat="family" aria-pressed="false">Family <span data-n></span></button><button type="button" class="chip2" data-cat="class" aria-pressed="false">Classes <span data-n></span></button><button type="button" class="chip2" data-cat="festival" aria-pressed="false">Festivals <span data-n></span></button></div>
+<button type="button" class="chip2" data-more aria-expanded="false" aria-controls="more-panel">More <span data-more-n hidden></span></button></div>
+<div class="more__panel" id="more-panel" role="group" aria-label="More filters" hidden><button type="button" class="chip2" data-flag="free" aria-pressed="false">Free only</button><button type="button" class="chip2" data-flag="near" aria-pressed="false">Within 15 min</button><button type="button" class="chip2" data-flag="kid" aria-pressed="false">Kid-friendly</button><button type="button" class="chip2" data-flag="eve" aria-pressed="false">Evening only</button></div>
+
+<div class="when__foot"><p class="when__count" data-count aria-live="polite"></p><div class="view" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="map" aria-pressed="false">Map</button></div></div>
+</div></div>
+<div class="wo__split w-wide"><div class="wo__list">
+<section class="picks" data-picks hidden aria-labelledby="picks-h"><h2 class="t-label" id="picks-h">Our picks</h2><ul class="fcs"></ul></section>
+
+<section class="ongoing" data-ongoing hidden aria-labelledby="on-h"><h2 class="t-label" id="on-h">Ongoing</h2><ul></ul></section>
+<div class="days" data-days><section class="day" data-day="2027-03-04" aria-labelledby="d-2027-03-04"><h2 class="day__h" id="d-2027-03-04">Thursday, March 4</h2><ul class="evs"><li class="ev" data-id="cider-music-bingo-bold-rock-hard-cider-2027-03-04" data-day="2027-03-04" data-cats="music beer-cider" data-mins="12" data-eve data-ll="37.881,-78.9057">
+<span class="ev__t">6 PM</span>
+<div><h3><a href="/whats-on/e/cider-music-bingo-bold-rock-hard-cider-2027-03-04/">Cider Music Bingo</a></h3><p class="ev__m">Bold Rock Hard Cider · 12 min<span class="cat"><i class="dot dot--music"></i>Music</span><span class="cat"><i class="dot dot--beer-cider"></i>Beer &amp; cider</span></p></div>
+<button type="button" class="addb" data-add="event" data-id="cider-music-bingo-bold-rock-hard-cider-2027-03-04" aria-pressed="false" aria-label="Add Cider Music Bingo to my weekend">+ Add</button></li></ul></section>
+<section class="day" data-day="2027-03-05" aria-labelledby="d-2027-03-05"><h2 class="day__h" id="d-2027-03-05">Friday, March 5</h2><ul class="evs"><li class="ev" data-id="tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05" data-day="2027-03-05" data-cats="beer-cider" data-mins="12" data-eve data-ll="37.881,-78.9057">
+<span class="ev__t">6 PM</span>
+<div><h3><a href="/whats-on/e/tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05/">TV Trivia: Stranger Things</a></h3><p class="ev__m">Bold Rock Hard Cider · 12 min<span class="cat"><i class="dot dot--beer-cider"></i>Beer &amp; cider</span></p></div>
+<button type="button" class="addb" data-add="event" data-id="tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05" aria-pressed="false" aria-label="Add TV Trivia: Stranger Things to my weekend">+ Add</button></li></ul></section>
+<section class="day" data-day="2027-03-12" aria-labelledby="d-2027-03-12"><h2 class="day__h" id="d-2027-03-12">Friday, March 12</h2><ul class="evs"><li class="ev" data-id="tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12" data-day="2027-03-12" data-cats="beer-cider" data-mins="12" data-eve data-ll="37.881,-78.9057">
+<span class="ev__t">6 PM</span>
+<div><h3><a href="/whats-on/e/tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12/">TV Trivia: Golden Girls</a></h3><p class="ev__m">Bold Rock Hard Cider · 12 min<span class="cat"><i class="dot dot--beer-cider"></i>Beer &amp; cider</span></p></div>
+<button type="button" class="addb" data-add="event" data-id="tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12" aria-pressed="false" aria-label="Add TV Trivia: Golden Girls to my weekend">+ Add</button></li></ul></section></div>
+<p class="wo__empty" data-empty="filters" hidden>Nothing matches those filters. <button type="button" data-clear>Clear filters</button>.</p>
+<p class="wo__empty" data-empty="range" hidden>We don’t have anything listed for these dates yet. <a href="/whats-on/">See what’s on now</a>.</p>
+
+</div><div class="wo__map" data-map hidden><div id="wo-map"></div><button type="button" class="wo__maplist" data-view="list">List</button></div></div>
+<div class="w-wide wo__after"><ul class="wo__links">
+<li><a href="https://aftonawaits.com/whats-on/afton.ics" data-ics><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Add this calendar to your phone</a><p class="wo__help">Your calendar app will update it automatically.</p></li>
+
+<li><a href="/whats-on/submit/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Know about an event? Send it to us</a></li></ul><section class="hc" data-mood="evening" aria-labelledby="hc-h"><img src="/img/houseDusk-800.webp?v=4" alt="The front of the house at dusk, with the windows lit." loading="lazy" width="800" height="500"><div class="hc__body">
+<h2 id="hc-h">Staying the weekend?</h2>
+<p>Afton Awaits is a three-bedroom farmhouse for six, minutes from Route 151. <a href="/farmhouse/">See the house and its layout</a>, or what <a href="/trips/trail151/">a Route 151 weekend at the house</a> looks like.</p>
+<p><a class="btn" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true" target="_blank" rel="noopener" data-book data-book-dates>Check these dates</a></p>
+<p class="hc__open" data-open-status hidden></p>
+<p class="proof">5.0 ★ from 52 stays · Guest Favorite (top 5% on Airbnb) · Superhost</p>
+<p class="proof proof--safe">Same house as our Guest Favorite Airbnb listing · Secure booking through eviivo · Jamie usually replies within the hour.</p></div></section>
+<p class="wo__more"><a href="/whats-on/this-weekend/">This weekend</a> · <a href="/whats-on/live-music/">Live music</a> · <a href="/whats-on/wintergreen/">Wintergreen</a> · <a href="/whats-on/route-151/">Route 151</a> · <a href="/whats-on/2026-12/">December 2026</a> · <a href="/whats-on/2027-01/">January 2027</a> · <a href="/whats-on/2027-02/">February 2027</a></p></div>
+</main>
+<footer class="ft" data-mood="evening">
+<p class="mark">Afton <em>Awaits</em></p>
+<p class="ft__where">Afton, Nelson County, Virginia · Hosted by Jamie of Be Still Getaways</p>
+<nav aria-label="Footer"><a href="/whats-on/">What’s on</a><a href="/explore/">Places</a><a href="https://aftonawaits.com/farmhouse/">The house</a><a href="/whats-on/submit/">Submit an event</a><a href="/privacy/">Privacy</a><a class="iglink ft__ig" href="https://www.instagram.com/afton.awaits/" target="_blank" rel="noopener" aria-label="Afton Awaits on Instagram (opens in a new tab)"><svg class="ig" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span>@afton.awaits</span></a></nav>
+<p class="ft__note">Updated December 14 from 13 venues. Times can change; check with the venue.</p>
+</footer>
+<script src="/whats-on/whatson.js?v=1797289551" defer></script>
+</body>
+</html>

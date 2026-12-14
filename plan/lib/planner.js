@@ -117,14 +117,14 @@ export function buildPlan(basket, { origin, from, to, pace = 'steady', places = 
     let run = 0;
     for (const x of s) { run = TASTING.has(kind(x)) && !(x.data.categories ?? []).includes('food') ? run + 1 : 0; if (run === 3) note('soft', 'Three tastings in a row. Put a meal or a walk between them.'); }
     const tastings = s.filter((x) => TASTING.has(kind(x))).length;
-    if (tastings >= 2 && !driver) note('soft', `${tastings} tasting stops today. Decide who is driving, or tick “designated driver”.`);
+    if (tastings >= 2 && !driver) note('soft', `${tastings} tasting stops today, and no designated driver is ticked.`);
     for (const c of corridors) {                                           // a north-south road people tend to zigzag along
       const lat = s.filter((x) => x.data.lat && Math.abs(x.data.lng - c.lng) < c.halfWidth).map((x) => x.data.lat);
       let turns = 0; for (let i = 2; i < lat.length; i++) if (Math.abs(lat[i - 1] - lat[i - 2]) > 0.01 && Math.abs(lat[i] - lat[i - 1]) > 0.01 && Math.sign(lat[i] - lat[i - 1]) !== Math.sign(lat[i - 1] - lat[i - 2])) turns++;
       if (turns) note('soft', `You double back along ${c.name}. Reordering the stops north to south would save driving.`);
     }
     for (const x of s) {
-      if (x.timeUnknown) note('soft', `${x.data.title} has no published time. Check with the venue; we pencilled it in at ${clock(x.start)}.`, [x.key]);
+      if (x.timeUnknown) note('soft', x.data.seriesId && x.data.through ? `${x.data.title} runs ${String(x.data.seriesLabel ?? 'every day').replace(/^[A-Z]/, (c) => c.toLowerCase())}. The venue has not posted hours, so it has no set time here.` : `${x.data.title} has no published time yet. The venue’s own page is the place to check.`, [x.key]);
       if (x.assumedEnd) note('info', `${x.data.title} has no end time listed; we allowed two hours.`, [x.key]);
       if (x.data.scenic && x.data.bestLight === 'sunset' && Math.abs(x.end - d.sunset) > 45) note('soft', `Sunset is at ${clock(d.sunset)}. ${x.data.name} is best in that light.`, [x.key]);
       if (x.data.scenic && x.start > d.sunset) note('soft', `${x.data.name} starts after dark (sunset ${clock(d.sunset)}).`, [x.key]);

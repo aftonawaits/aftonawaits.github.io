@@ -21,9 +21,10 @@
   "startParam": "startdate",
   "endParam": "enddate",
   "extra": {
-   "adults1": "2",
+   "adults1": "6",
    "children1": "0"
-  }
+  },
+  "note": "adults1 is 6 because the house is let whole for up to six and every price on the site is quoted for six. Change it here if eviivo prices by head count and you would rather quote for two."
  },
  "siteUrl": "https://aftonawaits.com",
  "indexable": true,
@@ -31,7 +32,7 @@
   "short": "Book here",
   "long": "Book here and you skip the booking-site service fee."
  },
- "imgVersion": "3",
+ "imgVersion": "4",
  "season": {
   "poolOpen": "05-01",
   "poolClose": "09-30",
@@ -122,5 +123,19 @@
    ]
   },
   "note": "The home page: its headline, the sentence under it, and the name and one line for each kind of weekend. outdoors:snow is used in ski season."
- }
+ },
+ "pricing": {
+  "weekendFrom": null,
+  "minNights": null,
+  "cancellation": null,
+  "policyUrl": null,
+  "note": "Owner to fill in. weekendFrom: the lowest weekend price for the whole house, as a number (the site writes 'Weekends from $X for six'). minNights: a number. cancellation: one plain sentence. policyUrl: a link to the full policy. While weekendFrom is empty no price line shows anywhere."
+ },
+ "contact": {
+  "email": null,
+  "sms": null,
+  "name": "Jamie",
+  "note": "Owner to fill in one or both. Shown as 'Ask Jamie' under the main booking button. Empty means no contact link shows."
+ },
+ "airbnbUrl": null
 }

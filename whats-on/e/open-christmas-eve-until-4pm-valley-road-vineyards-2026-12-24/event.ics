@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:open-christmas-eve-until-4pm-valley-road-vineyards-2026-12-24@aftonawaits.com
+DTSTAMP:20261214T223719Z
+DTSTART:20261224T170000Z
+DTEND:20261224T210000Z
+SUMMARY:Open Christmas Eve until 4pm
+LOCATION:Valley Road Vineyards
+DESCRIPTION:Join us for a glass\, flight\, or bottle — or to purchase 
+ a last minute gift or accompaniment for your Christmas dinner. We will
+  close at 4:00pm to allow our staff to get an early start on their hol
+ iday festivities. Last call for onsite consumption and purchases is 3:
+ 45pm. We’ll re-open with regular hours at 10:30am on…
+URL:https://aftonawaits.com/whats-on/e/open-christmas-eve-until-4pm-valley-road-vineyards-2026-12-24/
+END:VEVENT
+END:VCALENDAR

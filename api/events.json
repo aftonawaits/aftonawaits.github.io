@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:31:16.758Z",
+ "updated": "2026-12-14T22:42:04.493Z",
  "events": [
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-13",
@@ -10,7 +10,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -25,9 +25,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -37,8 +37,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-13",
@@ -49,12 +52,12 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "glass-hollow-studios",
-   "venueName": "Glass Hollow Studio & Gallery",
+   "venueName": "Glass Hollow Studios",
    "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
    "lat": 37.96629,
    "lng": -78.8346,
    "categories": [
-    "market"
+    "class"
    ],
    "price": null,
    "free": null,
@@ -64,9 +67,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Glass Hollow Studio & Gallery",
+     "name": "Glass Hollow Studios",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -74,7 +77,8 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 3
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-13",
@@ -102,7 +106,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -112,85 +116,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
-  },
-  {
-   "id": "santa-sundays-eastwood-farm-winery-2026-12-13",
-   "legacyId": "santa-sundays-forwarded-2026-12-13",
-   "title": "Santa Sundays",
-   "description": "Free Santa visit.",
-   "start": "2026-12-13T12:00:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Eastwood Farm & Winery",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "family",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Eastwood Farm & Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "venue not matched",
-    "no end time"
-   ],
-   "status": "published",
-   "time": null
-  },
-  {
-   "id": "crozet-trolley-north-pole-express-crozet-trolley-2026-12-13",
-   "legacyId": "crozet-trolley-north-pole-express-forwarded-2026-12-13",
-   "title": "Crozet Trolley North Pole Express",
-   "description": "Ticketed event.",
-   "start": "2026-12-13T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Crozet Trolley",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "festival"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Crozet Trolley",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "live-music-jingle-w-jimmy-o-afton-mountain-vineyards-2026-12-13",
@@ -219,19 +150,20 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-jingle-w-jimmy-o/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     },
     {
      "id": "forwarded",
      "name": "Afton Mountain Vineyards",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.95,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 13
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-14",
@@ -242,7 +174,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -257,9 +189,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -269,8 +201,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-14",
@@ -298,7 +233,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -308,8 +243,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-15",
@@ -320,7 +259,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -335,9 +274,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -347,8 +286,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-15",
@@ -376,7 +318,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -386,8 +328,47 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "trivia-night-starr-hill-brewery-2026-12-15",
+   "title": "Trivia Night",
+   "description": "",
+   "start": "2026-12-15T19:00:00-05:00",
+   "end": "2026-12-15T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-pkdk6",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-16",
@@ -398,7 +379,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -413,9 +394,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -425,8 +406,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-16",
@@ -454,7 +438,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -464,8 +448,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-17",
@@ -476,7 +464,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -491,9 +479,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -503,8 +491,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-17",
@@ -532,7 +523,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -542,8 +533,83 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "trail-run-club-starr-hill-brewery-2026-12-17",
+   "title": "Trail Run Club",
+   "description": "",
+   "start": "2026-12-17T18:00:00-05:00",
+   "end": "2026-12-17T19:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "outdoors",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/trail-run-club-3-arzr5-9awbt-sxbml-e7w32-brbnj-hkzxy-ctnly-febp5-ewk57-zx8jt-b9kc2-fkm5h-zyhxc-nmte2",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
+  },
+  {
+   "id": "bold-book-club-it-s-beginning-to-look-a-lot-like-murder-bold-rock-hard-cider-2026-12-17",
+   "title": "Bold Book Club: It’s Beginning to Look a Lot Like Murder",
+   "description": "",
+   "start": "2026-12-17T18:30:00-05:00",
+   "end": "2026-12-17T20:30:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-its-beginning-to-look-a-lot-like-murder",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-18",
@@ -554,7 +620,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -569,9 +635,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -581,8 +647,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-18",
@@ -593,12 +662,12 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "glass-hollow-studios",
-   "venueName": "Glass Hollow Studio & Gallery",
+   "venueName": "Glass Hollow Studios",
    "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
    "lat": 37.96629,
    "lng": -78.8346,
    "categories": [
-    "market"
+    "class"
    ],
    "price": null,
    "free": null,
@@ -608,9 +677,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Glass Hollow Studio & Gallery",
+     "name": "Glass Hollow Studios",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -618,7 +687,8 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 3
   },
   {
    "id": "christmas-carols-pollak-vineyards-2026-12-18",
@@ -646,7 +716,7 @@
      "id": "forwarded",
      "name": "Pollak Vineyards",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -654,7 +724,8 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 15
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-18",
@@ -682,7 +753,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -692,8 +763,83 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "live-music-greg-ward-starr-hill-brewery-2026-12-18",
+   "title": "Live Music: Greg Ward",
+   "description": "",
+   "start": "2026-12-18T17:00:00-05:00",
+   "end": "2026-12-18T19:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/live-music-greg-ward-1-dpj3d",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
+  },
+  {
+   "id": "cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18",
+   "title": "Cider & Christmas Classics Movie Nights - How the Grinch Stole Christmas",
+   "description": "",
+   "start": "2026-12-18T18:00:00-05:00",
+   "end": "2026-12-18T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cider-christmas-classics-movie-nights-home-alone-zdlcb",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
   },
   {
    "id": "christmas-songs-with-waynesboro-choral-society-veritas-vineyard-and-winery-2026-12-18",
@@ -704,7 +850,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Winery",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -719,9 +865,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Winery",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 1,
@@ -729,81 +875,8 @@
     "no end time"
    ],
    "status": "published",
-   "time": null
-  },
-  {
-   "id": "charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-19",
-   "legacyId": "charlottesville-city-holiday-market-forwarded-2026-12-19",
-   "title": "Charlottesville City Holiday Market",
-   "description": "Local vendors, handmade goods and seasonal finds. Held Saturdays from November 28 through December 19.",
-   "start": "2026-12-19T09:00:00-05:00",
-   "end": "2026-12-19T13:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "City Holiday Market on Water Street",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "City Holiday Market on Water Street",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": null
-  },
-  {
-   "id": "forest-lakes-holiday-market-forest-lakes-south-pool-parking-lot-2026-12-19",
-   "legacyId": "forest-lakes-holiday-market-forwarded-2026-12-19",
-   "title": "Forest Lakes Holiday Market",
-   "description": "Holiday market in the Forest Lakes South pool parking lot.",
-   "start": "2026-12-19T10:00:00-05:00",
-   "end": "2026-12-19T13:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Forest Lakes South Pool Parking Lot",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Forest Lakes South Pool Parking Lot",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": null
+   "time": null,
+   "mins": 11
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-19",
@@ -814,7 +887,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -829,9 +902,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -841,8 +914,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-19",
@@ -853,12 +929,12 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "glass-hollow-studios",
-   "venueName": "Glass Hollow Studio & Gallery",
+   "venueName": "Glass Hollow Studios",
    "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
    "lat": 37.96629,
    "lng": -78.8346,
    "categories": [
-    "market"
+    "class"
    ],
    "price": null,
    "free": null,
@@ -868,9 +944,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Glass Hollow Studio & Gallery",
+     "name": "Glass Hollow Studios",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -878,7 +954,8 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 3
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-19",
@@ -906,7 +983,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -916,84 +993,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
-  },
-  {
-   "id": "chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19",
-   "legacyId": "chili-cook-off-fundraiser-forwarded-2026-12-19",
-   "title": "Chili Cook-Off & Fundraiser",
-   "description": "",
-   "start": "2026-12-19T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Woodbrook Farm Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "festival"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Woodbrook Farm Vineyard",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": "TBA"
-  },
-  {
-   "id": "live-holiday-caroling-eastwood-farm-and-winery-2026-12-19",
-   "legacyId": "live-holiday-caroling-forwarded-2026-12-19",
-   "title": "Live Holiday Caroling",
-   "description": "",
-   "start": "2026-12-19T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Eastwood Farm and Winery",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "festival"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Eastwood Farm and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "live-music-shane-click-afton-mountain-vineyards-2026-12-19",
@@ -1022,13 +1027,50 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-shane-click/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.9,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 13
+  },
+  {
+   "id": "live-music-with-john-and-jim-valley-road-vineyards-2026-12-19",
+   "title": "Live Music with John and Jim",
+   "description": "Songs perfect to enjoy with a glass or bottle of wine! Jim Theobald and John Walk will have your toes tapping and fingers snapping.",
+   "start": "2026-12-19T13:00:00-05:00",
+   "end": "2026-12-19T16:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "valley-road-vineyards",
+   "venueName": "Valley Road Vineyards",
+   "address": "9264 Critzer Shop Road Afton, VA, 22920",
+   "lat": 38.0199,
+   "lng": -78.82174,
+   "categories": [
+    "music",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "valley-road",
+     "name": "Valley Road Vineyards",
+     "url": "https://www.valleyroadwines.com/calendar/live-music-with-john-and-jim-s5t9w-ejp48",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 9
   },
   {
    "id": "live-music-sean-stringer-brewing-tree-beer-co-2026-12-19",
@@ -1039,7 +1081,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
+   "venueName": "Brewing Tree Beer Co",
    "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
    "lat": 37.96799,
    "lng": -78.83467,
@@ -1057,13 +1099,14 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 3
   },
   {
    "id": "community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19",
@@ -1093,13 +1136,50 @@
      "id": "forwarded",
      "name": "Blue Mountain Barrel House",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.95,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 28
+  },
+  {
+   "id": "live-music-kurt-crandall-starr-hill-brewery-2026-12-19",
+   "title": "Live Music: Kurt Crandall",
+   "description": "",
+   "start": "2026-12-19T17:00:00-05:00",
+   "end": "2026-12-19T19:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/live-music-kurt-crandall-4lhyt",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
   },
   {
    "id": "holiday-drone-show-king-family-vineyards-2026-12-19",
@@ -1129,19 +1209,20 @@
      "id": "king-family",
      "name": "King Family Vineyards",
      "url": "https://kingfamilyvineyards.com/event/holiday-drone-show/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     },
     {
      "id": "forwarded",
      "name": "King Family Vineyards",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.95,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 21
   },
   {
    "id": "the-nutcracker-performance-with-albemarle-ballet-theatre-veritas-vineyard-and-winery-2026-12-19",
@@ -1152,7 +1233,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Winery",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1167,9 +1248,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Winery",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 1,
@@ -1177,42 +1258,8 @@
     "no end time"
    ],
    "status": "published",
-   "time": null
-  },
-  {
-   "id": "hazy-mountain-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20",
-   "title": "Hazy Mountain Holiday Market",
-   "description": "Holiday market at Hazy Mountain Vineyards in Afton.",
-   "start": "2026-12-20T11:00:00-05:00",
-   "end": "2026-12-20T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "hazy-mountain-vineyards-brewery",
-   "venueName": "Hazy Mountain Vineyards, Afton",
-   "address": "",
-   "lat": 38.0188,
-   "lng": -78.8091,
-   "categories": [
-    "market",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Hazy Mountain Vineyards, Afton",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 1,
-   "flags": [],
-   "status": "published",
-   "time": null
+   "time": null,
+   "mins": 11
   },
   {
    "id": "sunday-brunch-brewing-tree-beer-co-2026-12-20",
@@ -1223,7 +1270,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
+   "venueName": "Brewing Tree Beer Co",
    "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
    "lat": 37.96799,
    "lng": -78.83467,
@@ -1241,13 +1288,50 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 3
+  },
+  {
+   "id": "hazy-mountain-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20",
+   "title": "Hazy Mountain Holiday Market",
+   "description": "Holiday market at Hazy Mountain Vineyards in Afton.",
+   "start": "2026-12-20T11:00:00-05:00",
+   "end": "2026-12-20T16:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "hazy-mountain-vineyards-brewery",
+   "venueName": "Hazy Mountain Vineyards & Brewery",
+   "address": "",
+   "lat": 38.0188,
+   "lng": -78.8091,
+   "categories": [
+    "market",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Hazy Mountain Vineyards & Brewery",
+     "url": null,
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 1,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 11
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-20",
@@ -1258,7 +1342,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1273,9 +1357,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1285,8 +1369,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-20",
@@ -1314,7 +1401,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1324,47 +1411,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
-  },
-  {
-   "id": "santa-sundays-eastwood-farm-and-winery-2026-12-20",
-   "legacyId": "santa-sundays-forwarded-2026-12-20",
-   "title": "Santa Sundays",
-   "description": "Free Santa visit.",
-   "start": "2026-12-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Eastwood Farm and Winery",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "family",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Eastwood Farm and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-21",
@@ -1375,7 +1427,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1390,9 +1442,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1402,19 +1454,22 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21",
    "title": "Winter Wander Holiday Drone Show",
-   "description": "",
+   "description": "A drone show by Airloom Drone Shows during Winter Wander, a holiday light trail now in its sixth season. Parking is free.",
    "start": "2026-12-21T12:00:00-05:00",
    "end": null,
    "allDay": true,
    "recurrence": null,
    "placeId": "boar-s-head-resort",
-   "venueName": "Boars Head Resort",
+   "venueName": "Boar’s Head Resort",
    "address": "200 Ednam Dr, Charlottesville, VA 22903",
    "lat": 38.04883,
    "lng": -78.54242,
@@ -1429,18 +1484,20 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Boars Head Resort",
+     "name": "Boar’s Head Resort",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
-   "confidence": 0.85,
+   "confidence": 0.9,
    "flags": [
     "no start time"
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-21",
@@ -1468,7 +1525,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1478,47 +1535,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
-  },
-  {
-   "id": "winter-wander-airloom-drone-show-2026-12-21",
-   "legacyId": "winter-wander-airloom-drone-show-forwarded-2026-12-21",
-   "title": "Winter Wander: Airloom Drone Show",
-   "description": "A drone show by Airloom Drone Shows during Winter Wander, a holiday light trail now in its sixth season. Parking is free.",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "The venue",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-22",
@@ -1529,7 +1551,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1544,9 +1566,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1556,8 +1578,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-22",
@@ -1585,7 +1610,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1595,8 +1620,47 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "trivia-night-starr-hill-brewery-2026-12-22",
+   "title": "Trivia Night",
+   "description": "",
+   "start": "2026-12-22T19:00:00-05:00",
+   "end": "2026-12-22T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zeze5",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-23",
@@ -1607,7 +1671,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1622,9 +1686,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1634,8 +1698,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-23",
@@ -1663,7 +1730,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1673,8 +1740,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-24",
@@ -1685,7 +1756,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1700,9 +1771,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1712,8 +1783,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-24",
@@ -1741,7 +1815,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1751,8 +1825,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-25",
@@ -1763,7 +1841,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1778,9 +1856,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1790,8 +1868,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-25",
@@ -1819,7 +1900,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1829,8 +1910,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-26",
@@ -1841,7 +1926,7 @@
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
+   "venueName": "Veritas Vineyard and Winery",
    "address": "",
    "lat": 38.01551,
    "lng": -78.83648,
@@ -1856,9 +1941,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Veritas Vineyards, Afton",
+     "name": "Veritas Vineyard and Winery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1868,8 +1953,11 @@
    "status": "published",
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
+   "seriesStart": "2026-11-25",
+   "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 11
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-26",
@@ -1897,7 +1985,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -1907,8 +1995,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "live-music-rob-midnight-afton-mountain-vineyards-2026-12-26",
@@ -1937,13 +2029,14 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-rob-midnight/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.9,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 13
   },
   {
    "id": "live-music-alex-arbaugh-brewing-tree-beer-co-2026-12-26",
@@ -1954,7 +2047,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
+   "venueName": "Brewing Tree Beer Co",
    "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
    "lat": 37.96799,
    "lng": -78.83467,
@@ -1972,13 +2065,49 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 3
+  },
+  {
+   "id": "karaoke-night-starr-hill-brewery-2026-12-26",
+   "title": "Karaoke Night",
+   "description": "",
+   "start": "2026-12-26T19:00:00-05:00",
+   "end": "2026-12-26T22:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/karaoke-night-5-l3pwe-596xk-8ezzm-cfenf",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
   },
   {
    "id": "sunday-brunch-brewing-tree-beer-co-2026-12-27",
@@ -1989,7 +2118,7 @@
    "allDay": false,
    "recurrence": null,
    "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
+   "venueName": "Brewing Tree Beer Co",
    "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
    "lat": 37.96799,
    "lng": -78.83467,
@@ -2007,13 +2136,14 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 3
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-27",
@@ -2041,7 +2171,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2051,8 +2181,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-28",
@@ -2080,7 +2214,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2090,8 +2224,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-29",
@@ -2119,7 +2257,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2129,8 +2267,47 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "trivia-night-starr-hill-brewery-2026-12-29",
+   "title": "Trivia Night",
+   "description": "",
+   "start": "2026-12-29T19:00:00-05:00",
+   "end": "2026-12-29T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "starr-hill-brewery",
+   "venueName": "Starr Hill Brewery",
+   "address": "5391 Three Notch'd Rd Crozet, VA 22932",
+   "lat": 38.06929,
+   "lng": -78.68758,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "starr-hill",
+     "name": "Starr Hill Crozet",
+     "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zah3x",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 25
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-30",
@@ -2158,7 +2335,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2168,8 +2345,53 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31",
+   "title": "New Year's Eve Fireworks at Boar's Head Resort",
+   "description": "A New Year's Eve celebration on the Winter Wander light trail. Hot cocoa and spiked cider are available, and parking is free.",
+   "start": "2026-12-31T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "boar-s-head-resort",
+   "venueName": "Boar’s Head Resort",
+   "address": "200 Ednam Dr, Charlottesville, VA 22903",
+   "lat": 38.04883,
+   "lng": -78.54242,
+   "categories": [
+    "beer-cider",
+    "outdoors",
+    "festival"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Boar’s Head Resort",
+     "url": null,
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "ownerPick": true,
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31",
@@ -2197,7 +2419,7 @@
      "id": "forwarded",
      "name": "Wintergreen Resort",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2205,7 +2427,8 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 27
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-31",
@@ -2233,7 +2456,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2243,49 +2466,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
-  },
-  {
-   "id": "winter-wander-new-year-s-eve-celebration-2026-12-31",
-   "legacyId": "winter-wander-new-year-s-eve-celebration-forwarded-2026-12-31",
-   "title": "Winter Wander: New Year's Eve Celebration",
-   "description": "A New Year's Eve celebration on the Winter Wander light trail. Hot cocoa and spiked cider are available, and parking is free.",
-   "start": "2026-12-31T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "beer-cider",
-    "outdoors",
-    "festival"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "The venue",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
-    }
-   ],
-   "confidence": 0.65,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published",
-   "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2027-01-01",
@@ -2313,7 +2499,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2323,8 +2509,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-spca-night-2027-01-01",
@@ -2335,11 +2525,11 @@
    "end": null,
    "allDay": true,
    "recurrence": null,
-   "placeId": null,
-   "venueName": "",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "placeId": "boar-s-head-resort",
+   "venueName": "Boar’s Head Resort",
+   "address": "200 Ednam Dr, Charlottesville, VA 22903",
+   "lat": 38.04883,
+   "lng": -78.54242,
    "categories": [
     "outdoors"
    ],
@@ -2347,23 +2537,24 @@
    "free": null,
    "ticketUrl": null,
    "familyFriendly": null,
-   "setting": "unknown",
+   "setting": "both",
    "sources": [
     {
      "id": "forwarded",
-     "name": "The venue",
+     "name": "Boar’s Head Resort",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.6,
    "flags": [
-    "no start time",
-    "venue not matched"
+    "no start time"
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2027-01-02",
@@ -2391,7 +2582,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.85,
@@ -2401,8 +2592,12 @@
    "status": "published",
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
+   "seriesStart": "2026-11-13",
+   "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-spca-night-2027-01-02",
@@ -2413,11 +2608,11 @@
    "end": null,
    "allDay": true,
    "recurrence": null,
-   "placeId": null,
-   "venueName": "",
-   "address": "",
-   "lat": null,
-   "lng": null,
+   "placeId": "boar-s-head-resort",
+   "venueName": "Boar’s Head Resort",
+   "address": "200 Ednam Dr, Charlottesville, VA 22903",
+   "lat": 38.04883,
+   "lng": -78.54242,
    "categories": [
     "outdoors"
    ],
@@ -2425,34 +2620,106 @@
    "free": null,
    "ticketUrl": null,
    "familyFriendly": null,
-   "setting": "unknown",
+   "setting": "both",
    "sources": [
     {
      "id": "forwarded",
-     "name": "The venue",
+     "name": "Boar’s Head Resort",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.6,
    "flags": [
-    "no start time",
-    "venue not matched"
+    "no start time"
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA"
+   "time": "TBA",
+   "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "cider-music-bingo-bold-rock-hard-cider-2027-01-07",
+   "title": "Cider Music Bingo",
+   "description": "",
+   "start": "2027-01-07T18:00:00-05:00",
+   "end": "2027-01-07T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rock-trivia-classic-rock-legends-bold-rock-hard-cider-2027-01-08",
+   "title": "Rock Trivia: Classic Rock Legends",
+   "description": "",
+   "start": "2027-01-08T18:00:00-05:00",
+   "end": "2027-01-08T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
   },
   {
    "id": "a-starfall-dinner-hazy-mountain-vineyards-brewery-2027-01-11",
    "title": "A Starfall Dinner",
-   "description": "Featuring Bluebird & Co, Bloom 2 Be You, Happy Little Rectangles, The Bloom Trio and Sealed in the Stars. Held in honor of a midnight release; the rest of that line is cut off in the screenshot.",
+   "description": "Featuring Bluebird & Co, Bloom 2 Be You, Happy Little Rectangles, The Bloom Trio and Sealed in the Stars.",
    "start": "2027-01-11T21:00:00-05:00",
    "end": null,
    "allDay": false,
    "recurrence": null,
    "placeId": "hazy-mountain-vineyards-brewery",
-   "venueName": "Hazy Mountain Vineyards",
+   "venueName": "Hazy Mountain Vineyards & Brewery",
    "address": "",
    "lat": 38.0188,
    "lng": -78.8091,
@@ -2468,9 +2735,9 @@
    "sources": [
     {
      "id": "forwarded",
-     "name": "Hazy Mountain Vineyards",
+     "name": "Hazy Mountain Vineyards & Brewery",
      "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
    "confidence": 0.95,
@@ -2478,44 +2745,606 @@
     "no end time"
    ],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 11
   },
   {
-   "id": "winter-wine-derland-woodbrook-farm-vineyard-2027-01-30",
-   "legacyId": "winter-wine-derland-forwarded-2027-01-30",
-   "title": "Winter Wine-derland",
-   "description": "Ticketed winter wine event with participating wineries including Chestnut Oak, Dogwood & Thistle, Hark, Honah Lee, Horton, Michael Shaps, Revalation, 7 Lady, Veritas and Woodbrook Farm. Tickets must be purchased in advance.",
-   "start": "2027-01-30T12:00:00-05:00",
-   "end": "2027-01-30T17:00:00-05:00",
+   "id": "rock-trivia-one-hit-wonders-bold-rock-hard-cider-2027-01-15",
+   "title": "Rock Trivia: One-Hit Wonders",
+   "description": "",
+   "start": "2027-01-15T18:00:00-05:00",
+   "end": "2027-01-15T20:00:00-05:00",
    "allDay": false,
    "recurrence": null,
-   "placeId": null,
-   "venueName": "Woodbrook Farm Vineyard",
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
    "address": "",
-   "lat": null,
-   "lng": null,
+   "lat": 37.881,
+   "lng": -78.9057,
    "categories": [
-    "wine"
+    "beer-cider"
    ],
    "price": null,
    "free": null,
    "ticketUrl": null,
    "familyFriendly": null,
-   "setting": "unknown",
+   "setting": "both",
    "sources": [
     {
-     "id": "forwarded",
-     "name": "Woodbrook Farm Vineyard",
-     "url": null,
-     "lastSeen": "2026-12-14T22:31:16.758Z"
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
     }
    ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
+   "confidence": 0.85,
+   "flags": [],
    "status": "published",
-   "time": null
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-01-21",
+   "title": "Cabin Fever Game Night at Bold Rock Nellysford",
+   "description": "",
+   "start": "2027-01-21T18:00:00-05:00",
+   "end": "2027-01-21T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rock-trivia-women-who-rock-bold-rock-hard-cider-2027-01-22",
+   "title": "Rock Trivia: Women Who Rock",
+   "description": "",
+   "start": "2027-01-22T18:00:00-05:00",
+   "end": "2027-01-22T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28",
+   "title": "Bold Book Club: A Court of Splintered Harmony",
+   "description": "",
+   "start": "2027-01-28T18:00:00-05:00",
+   "end": "2027-01-28T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rock-trivia-pop-emo-throwbacks-bold-rock-hard-cider-2027-01-29",
+   "title": "Rock Trivia: Pop & Emo Throwbacks",
+   "description": "",
+   "start": "2027-01-29T18:00:00-05:00",
+   "end": "2027-01-29T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx-mjwty",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "nelson-days-bold-rock-hard-cider-2027-01-30",
+   "title": "Nelson Days",
+   "description": "",
+   "start": "2027-01-30T11:00:00-05:00",
+   "end": "2027-01-30T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30",
+   "title": "Live Music: Lama and the Hound",
+   "description": "",
+   "start": "2027-01-30T14:00:00-05:00",
+   "end": "2027-01-30T16:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1-k4846",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "cider-music-bingo-bold-rock-hard-cider-2027-02-04",
+   "title": "Cider Music Bingo",
+   "description": "",
+   "start": "2027-02-04T18:00:00-05:00",
+   "end": "2027-02-04T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rom-com-movie-trivia-pretty-woman-bold-rock-hard-cider-2027-02-05",
+   "title": "Rom-Com Movie Trivia: Pretty Woman",
+   "description": "",
+   "start": "2027-02-05T18:00:00-05:00",
+   "end": "2027-02-05T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rom-com-movie-trivia-when-harry-met-sally-bold-rock-hard-cider-2027-02-12",
+   "title": "Rom-Com Movie Trivia: When Harry Met Sally",
+   "description": "",
+   "start": "2027-02-12T18:00:00-05:00",
+   "end": "2027-02-12T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-02-18",
+   "title": "Cabin Fever Game Night at Bold Rock Nellysford",
+   "description": "",
+   "start": "2027-02-18T18:00:00-05:00",
+   "end": "2027-02-18T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford-aspf7",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rom-com-movie-trivia-10-things-i-hate-about-you-bold-rock-hard-cider-2027-02-19",
+   "title": "Rom-Com Movie Trivia: 10 Things I Hate About You",
+   "description": "",
+   "start": "2027-02-19T18:00:00-05:00",
+   "end": "2027-02-19T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "bold-book-club-dungeon-crawler-bold-rock-hard-cider-2027-02-25",
+   "title": "Bold Book Club: Dungeon Crawler",
+   "description": "",
+   "start": "2027-02-25T18:00:00-05:00",
+   "end": "2027-02-25T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony-m5zmw",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "rom-com-movie-trivia-how-to-lose-a-guy-in-10-days-bold-rock-hard-cider-2027-02-26",
+   "title": "Rom-Com Movie Trivia: How to Lose a Guy in 10 Days",
+   "description": "",
+   "start": "2027-02-26T18:00:00-05:00",
+   "end": "2027-02-26T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a-7j4ln",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "cider-music-bingo-bold-rock-hard-cider-2027-03-04",
+   "title": "Cider Music Bingo",
+   "description": "",
+   "start": "2027-03-04T18:00:00-05:00",
+   "end": "2027-03-04T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py-ewwfb",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05",
+   "title": "TV Trivia: Stranger Things",
+   "description": "",
+   "start": "2027-03-05T18:00:00-05:00",
+   "end": "2027-03-05T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
+  },
+  {
+   "id": "tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12",
+   "title": "TV Trivia: Golden Girls",
+   "description": "",
+   "start": "2027-03-12T18:00:00-05:00",
+   "end": "2027-03-12T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "bold-rock-hard-cider",
+   "venueName": "Bold Rock Hard Cider",
+   "address": "",
+   "lat": 37.881,
+   "lng": -78.9057,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "bold-rock",
+     "name": "Bold Rock Nellysford",
+     "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things-c5bep-lhyb2",
+     "lastSeen": "2026-12-14T22:42:04.493Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [],
+   "status": "published",
+   "time": null,
+   "mins": 12
   }
  ]
 }

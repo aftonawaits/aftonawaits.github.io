@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:live-music-with-john-and-jim-valley-road-vineyards-2026-12-19@aftonawaits.com
+DTSTAMP:20261214T224204Z
+DTSTART:20261219T180000Z
+DTEND:20261219T210000Z
+SUMMARY:Live Music with John and Jim
+LOCATION:Valley Road Vineyards\, 9264 Critzer Shop Road Afton\, VA\, 2
+ 2920
+DESCRIPTION:Songs perfect to enjoy with a glass or bottle of wine! Jim
+  Theobald and John Walk will have your toes tapping and fingers snappi
+ ng.
+URL:https://aftonawaits.com/whats-on/e/live-music-with-john-and-jim-valley-road-vineyards-2026-12-19/
+END:VEVENT
+END:VCALENDAR

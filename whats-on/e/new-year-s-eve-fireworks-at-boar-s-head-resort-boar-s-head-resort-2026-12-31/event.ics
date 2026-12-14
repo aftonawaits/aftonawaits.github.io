@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31@aftonawaits.com
+DTSTAMP:20261214T224204Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:New Year's Eve Fireworks at Boar's Head Resort (time TBA)
+LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
+ 3
+DESCRIPTION:A New Year's Eve celebration on the Winter Wander light tr
+ ail. Hot cocoa and spiked cider are available\, and parking is free.
+URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31/
+END:VEVENT
+END:VCALENDAR

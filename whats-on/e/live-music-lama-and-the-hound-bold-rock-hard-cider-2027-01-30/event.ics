@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30@aftonawaits.com
+DTSTAMP:20261214T224204Z
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+SUMMARY:Live Music: Lama and the Hound
+LOCATION:Bold Rock Hard Cider
+URL:https://aftonawaits.com/whats-on/e/live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30/
+END:VEVENT
+END:VCALENDAR

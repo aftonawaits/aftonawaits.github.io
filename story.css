@@ -26,7 +26,8 @@ main { display: block; }
 .lay__drawing { border-radius: var(--r); overflow: hidden; background: var(--card); box-shadow: var(--shadow); padding: clamp(.4rem, 1.5vw, 1.2rem); touch-action: pan-x pan-y pinch-zoom; }
 .lay__drawing svg, .lay__scroll svg { display: block; width: 100%; height: auto; color: var(--ink); }
 .plan__svg .rooms { letter-spacing: .08em; } .plan__svg .soft { color: #6a5744; } .plan__svg .shrubs { color: #5c5e26; }
-.plan__svg .nums circle { fill: var(--ink); } .plan__svg .nums text { fill: var(--paper); } .plan__svg [data-n] { cursor: pointer; } .plan__svg .nums g:focus-visible circle { stroke: var(--brass-deep); stroke-width: 5; } .plan__svg [data-n]:focus { outline: none; }
+.plan__svg .nums circle { fill: var(--ink); } .plan__svg .nums text { fill: var(--paper); } .plan__svg [data-n] { cursor: pointer; } /* the numbers are at least 24px across at any size */
+.plan__svg .nums g { transform-box: fill-box; transform-origin: center; transform: scale(1.32); } @media (max-width: 899px) { .plan__svg .nums g { transform: scale(1.6); } } @media (max-width: 560px) { .plan__svg .nums g { transform: scale(2.4); } }
 .plan__svg .hs.is-on { color: var(--brass-deep); stroke-width: 4; } .plan__svg .hs.is-on > :first-child { fill: #f2d7a6; } .plan__svg .nums .is-on circle { fill: var(--brass-deep); }
 .lay__tools { margin: .9rem 0 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; align-items: center; font-size: .9375rem; } .lay__tools a, .lay__full { color: var(--brass-deep); text-underline-offset: .22em; padding: .5rem 0; } .lay__full { font: inherit; background: none; border: 0; text-decoration: underline; cursor: pointer; }
 .lay__note { margin: .2rem 0 0; font-size: var(--fs-meta); color: var(--text-soft); }

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afton Awaits//Whats on//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18@aftonawaits.com
+DTSTAMP:20261214T224204Z
+DTSTART:20261218T230000Z
+DTEND:20261219T020000Z
+SUMMARY:Cider & Christmas Classics Movie Nights - How the Grinch Stole
+  Christmas
+LOCATION:Bold Rock Hard Cider
+URL:https://aftonawaits.com/whats-on/e/cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18/
+END:VEVENT
+END:VCALENDAR
