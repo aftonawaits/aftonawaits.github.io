@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "openDates": [
     {
       "from": "2026-12-04",
@@ -40,7 +40,7 @@
   ],
   "nextYear": 2027,
   "nextYearOpens": null,
-  "note": "openDates: the stays still open, kept by the owner. Each drops off the day after its from date (after lastArrival, if it has one). An empty list means waitlist only. midweekNights: the open nights behind 'Midweek nights are open too' (first and last night of each run); the planner uses them to tell whether its dates are open. noCheckIn: no booking link ever starts on these days. Set active to false when the next year opens. signup is null: no email form anywhere. To bring the waitlist back, move signupOff back to signup and choose where the emails are stored.",
+  "note": "Switched off on 2026-12-14: January and February 2027 are open, so the \"last call, 2027 isn't open yet\" wording no longer holds. openDates: the stays still open, kept by the owner. Each drops off the day after its from date (after lastArrival, if it has one). An empty list means waitlist only. midweekNights: the open nights behind 'Midweek nights are open too' (first and last night of each run); the planner uses them to tell whether its dates are open. noCheckIn: no booking link ever starts on these days. Set active to false when the next year opens. signup is null: no email form anywhere. To bring the waitlist back, move signupOff back to signup and choose where the emails are stored.",
   "signupOff": {
     "endpoint": "/",
     "form": "waitlist"

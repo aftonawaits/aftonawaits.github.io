@@ -145,8 +145,16 @@
  },
  "moments": [
   {
-   "key": "christmas",
+   "key": "open2027",
    "active": true,
+   "from": "12-14",
+   "to": "01-14",
+   "line": "January and February 2027 are open for booking.",
+   "link": "booking"
+  },
+  {
+   "key": "christmas",
+   "active": false,
    "from": "10-15",
    "to": "12-15",
    "line": "Christmas week is still open. A fire, a hot tub and nowhere to be.",
@@ -159,7 +167,7 @@
   {
    "key": "galentines",
    "active": true,
-   "from": "12-16",
+   "from": "01-15",
    "to": "02-10",
    "line": "Galentine’s weekend, sorted: wine, the hot tub and nobody in charge.",
    "link": "/trips/girls/"
