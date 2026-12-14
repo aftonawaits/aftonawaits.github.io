@@ -1,4 +1,4 @@
-/* The landing template (the home page): what the place is, how to book it, and the six kinds of weekend as plain links.
+/* The landing template (the home page): what the place is, how to book it, the plan and six photos.
    Built by build-static.mjs, which fills the marked sections; the season only changes the photo, the distances
    and the order of the weekends. */
 .home { width: min(100% - 2 * var(--gutter), var(--w-wide)); margin-inline: auto; padding: 1.1rem 0 3.5rem; display: grid; gap: 2.4rem; }
@@ -18,27 +18,25 @@
 .moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
 .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
 .hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: 99px; background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
-/* the weekends: a plain list, each line a link to its page */
-.pick .kicker, .house .kicker { margin-bottom: .7rem; }
-.choices { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgb(200 149 90 / .35); }
-.choices li { border-bottom: 1px solid rgb(200 149 90 / .35); }
-.choices a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem; min-height: 4.25rem; padding: .7rem .2rem; color: var(--cream); text-decoration: none; transition: background-color 150ms; }
-.choices a:hover { background: rgb(200 149 90 / .1); } .choices a:hover i { color: var(--ember); }
-.choices strong { display: block; font-family: var(--serif); font-weight: 400; font-variation-settings: 'SOFT' 100; font-size: 1.3rem; line-height: 1.2; }
-.choices small { display: block; margin-top: .15rem; font-size: .9375rem; line-height: 1.35; color: var(--muted); } .choices i { font-style: normal; color: var(--brass); }
+/* the house at a glance: the labeled plan as one link, and the facts */
+.glance .kicker, .house .kicker { margin-bottom: .7rem; }
+.glance__plan { display: block; border-radius: 1.2rem; background: var(--paper, #f6efe3); color: #1f1812; padding: .6rem .6rem .2rem; text-decoration: none; transition: box-shadow 150ms; } .glance__plan:hover { box-shadow: 0 0 0 2px var(--brass); }
+.glance__plan svg { display: block; width: 100%; height: auto; color: #1f1812; } .glance__plan .soft { color: #6a5744; } .glance__plan .shrubs { color: #5c5e26; } .glance__plan .rooms { letter-spacing: .08em; }
+.glance__plan span { display: block; padding: .6rem .5rem .7rem; font-weight: 600; font-size: .9375rem; color: #8a5a22; text-decoration: underline; text-underline-offset: .25em; }
+.glance .facts { color: var(--muted); }
+.also { margin: 0; font-size: .9375rem; line-height: 1.9; color: var(--muted); } .also a { color: var(--cream); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .25em; display: inline-block; padding: .5rem 0; }
 /* open dates (only while the availability banner is on) */
 .lastcall { background: none; color: var(--cream); } .lastcall[hidden], html[data-avail='off'] .lastcall, html:not([data-avail]) .lastcall { display: none; }
 .lastcall .avail__dates { font-size: clamp(1.4rem, 2.5vw, 2.1rem); line-height: 1.25; letter-spacing: -.01em; } .lastcall .avail__dates a { font-size: .8em; font-family: var(--serif); font-weight: 400; color: var(--honey); padding: 0; } .lastcall .avail__dates small { margin-top: .6rem; font-size: 1rem; letter-spacing: 0; }
-/* the house: three photos, a line each */
-.house ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } .house figure { margin: 0; }
-.house img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1.1rem; background: var(--hearth); }
-.house figcaption { margin-top: .55rem; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1rem; line-height: 1.35; color: color-mix(in srgb, var(--cream) 88%, transparent); }
-.house__all { margin: 1.2rem 0 0; } .house__all a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; font-size: .9375rem; color: var(--ember); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .3em; }
+/* the house: six photos, a short fact under each */
+.house ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem 1rem; } .house figure { margin: 0; }
+.house img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1.1rem; background: var(--hearth); }
+.house figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.35; color: var(--muted); }
 .quote { margin: 0; } .quote blockquote { margin: 0; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.3; } .quote figcaption { margin-top: .7rem; font-size: .9375rem; color: var(--muted); } .quote figcaption b { color: var(--honey); font-weight: 600; }
-@media (max-width: 600px) { .house ul { grid-template-columns: 1fr 1fr; } .house li:first-child { grid-column: 1 / -1; } .house li:first-child img { aspect-ratio: 3 / 2; } }
+@media (max-width: 600px) { .house ul { grid-template-columns: 1fr 1fr; } }
 /* wide screens: the photo and the words on the left, the weekends beside them */
 @media (min-width: 1024px) {
   .home { grid-template-columns: minmax(0, 1fr) min(38%, 26rem); column-gap: clamp(2rem, 4vw, 4rem); row-gap: 3rem; padding-top: 1.5rem; align-items: start; }
-  .home > * { grid-column: 1; } .home .pick { grid-column: 2; grid-row: 1; padding-top: .3rem; }
+  .home > * { grid-column: 1 / -1; } .home .home__main { grid-column: 1; } .home .glance { grid-column: 2; grid-row: 1; padding-top: .3rem; }
   .hero__pic { height: clamp(16rem, 38vh, 28rem); }   /* short enough that the booking buttons are on the first screen */
 }

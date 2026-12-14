@@ -55,45 +55,33 @@
  "instagramUrl": "https://www.instagram.com/afton.awaits/",
  "homeHouse": {
   "heading": "The house",
-  "link": "See the house",
   "photos": [
    {
-    "img": [
-     "winter-hottub-steam",
-     "hotTub"
-    ],
-    "caption": "Hot tub on all winter, facing the ridge.",
-    "cool": {
-     "img": [
-      "winter-hottub-steam",
-      "living"
-     ],
-     "caption": "The gas fireplace in the living room."
-    }
+    "img": "king",
+    "caption": "King bedroom"
    },
    {
-    "img": [
-     "winter-fire-bluehour",
-     "patioFire"
-    ],
-    "caption": "The fire pit, out on the stone patio.",
-    "cool": {
-     "img": [
-      "winter-fire-bluehour",
-      "patioNight"
-     ],
-     "caption": "The fire pit, out on the stone patio."
-    }
+    "img": "queenIron",
+    "caption": "Queen bedroom with the iron bed"
    },
    {
-    "img": [
-     "kitchenIsland",
-     "kitchen"
-    ],
-    "caption": "The kitchen island seats three."
+    "img": "living",
+    "caption": "Living room with the gas fireplace"
+   },
+   {
+    "img": "kitchenIsland",
+    "caption": "Kitchen island with three stools"
+   },
+   {
+    "img": "hotTub",
+    "caption": "Hot tub, open all year"
+   },
+   {
+    "img": "patioNight",
+    "caption": "Fire pit at dusk"
    }
   ],
-  "note": "Home page. Each photo uses the first name in img that exists in /img. From October to April the \"cool\" photo and caption are used where one is given (evening or interior photos, not summer ones); when a winter photo is added to /img (winter-hottub-steam, winter-fire-bluehour) it takes over, and its caption should be rewritten to match."
+  "note": "Home page: six photos of the house in a 3 by 2 grid, each with a short fact that the photo actually shows."
  },
  "guestQuotes": [],
  "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to.",

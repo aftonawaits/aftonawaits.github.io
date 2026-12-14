@@ -123,7 +123,7 @@
   "season": "any",
   "light": "day"
  },
- "_note": "season: any | summer | winter. light: day | evening. While winter is on (the winter window in seasons.json), landing, story and trip pages show only photos tagged any or winter; a summer photo is swapped for the first photo in its \"winter\" list that is not already on the page (lib/chrome.mjs, seasonPhoto). Tag a new photo here when it is added to img/.",
+ "_note": "season: any | summer | winter. light: day | evening. While winter is on (the winter window in seasons.json), landing, story and trip pages show only photos tagged any or winter; a summer photo is swapped for the first photo in its \"winter\" list that is not already on the page (lib/chrome.mjs, seasonPhoto). Tag a new photo here when it is added to img/. The photo grids of the house itself (the home page six and the galleries on /farmhouse/, marked data-gallery) are the exception: each shows what its caption says, all year.",
  "_winterInstead": {
   "hotTub": [
    "winter-hottub-steam",

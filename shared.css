@@ -207,3 +207,6 @@ html:not([data-avail='off']) [data-moment] { display: none !important; }        
 .hd__trip b { display: inline-grid; place-items: center; min-width: 1.4rem; height: 1.4rem; padding: 0 .3rem; margin-left: .25rem; border-radius: 99px; background: #d6a45e; color: #2a2019; font-weight: 600; text-decoration: none; }
 @media (max-width: 520px) { .hd nav a.hd__trip { display: inline-block; } .hd nav a.hd__trip { font-size: 0; } .hd nav a.hd__trip b { font-size: .75rem; } }
 @media (max-width: 520px) { .hd:has(.hd__trip) .hd__plan { display: none; } }   /* on the planner itself, the phone header keeps the trip count and the book button */
+
+/* the house in a row of facts (the house page hero, the home page) */
+.facts { list-style: none; margin: 1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .3rem 0; font-size: .9375rem; color: var(--text-soft); } .facts li { white-space: nowrap; } .facts li + li::before { content: '·'; margin: 0 .6rem; color: var(--brass); }
