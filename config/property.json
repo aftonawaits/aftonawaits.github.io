@@ -30,7 +30,7 @@
   "short": "Book direct and save",
   "long": "Book direct and save. No booking-site service fees."
  },
- "imgVersion": "2",
+ "imgVersion": "3",
  "season": {
   "poolOpen": "05-01",
   "poolClose": "09-30",
@@ -83,5 +83,41 @@
  },
  "guestQuotes": [],
  "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to.",
- "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap."
+ "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap.",
+ "home": {
+  "headline": "A farmhouse for six in Afton, Virginia",
+  "lede": "Three bedrooms on Route 151 in Nelson County, with a hot tub, a fire pit and a saltwater pool from May to September.",
+  "pickHeading": "What kind of weekend?",
+  "weekends": {
+   "girls": [
+    "Girls’ weekend",
+    "Room for six, and wineries close by"
+   ],
+   "family": [
+    "Family trip",
+    "Room for the kids, and a fenced pool in summer"
+   ],
+   "outdoors": [
+    "Hiking and the Parkway",
+    "Trails and Blue Ridge Parkway overlooks nearby"
+   ],
+   "outdoors:snow": [
+    "Ski and snow",
+    "Wintergreen in the morning, the hot tub after"
+   ],
+   "game-day": [
+    "UVA game day",
+    "About 35 minutes to Charlottesville"
+   ],
+   "trail151": [
+    "Route 151 wine weekend",
+    "Tasting rooms minutes from the drive"
+   ],
+   "plan": [
+    "Not sure yet",
+    "See what’s on around Afton and plan from there"
+   ]
+  },
+  "note": "The home page: its headline, the sentence under it, and the name and one line for each kind of weekend. outdoors:snow is used in ski season."
+ }
 }
