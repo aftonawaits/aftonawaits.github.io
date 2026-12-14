@@ -100,10 +100,10 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })({"active":false,"openDates":[{"from":"2026-12-04","to":"2026-12-06","label":"Dec 4–6"},{"from":"2026-12-18","to":"2026-12-20","label":"Dec 18–20"},{"from":"2026-12-23","to":"2026-12-26","label":"Christmas","christmas":true,"lastArrival":"2026-12-24","note":"Arrive any day through Dec 24, leave by Dec 27. No check-in on Dec 25."}],"midweekOpen":true,"midweekNights":[["2026-12-01","2026-12-10"],["2026-12-13","2026-12-24"],["2026-12-26","2026-12-26"]],"noCheckIn":["2026-12-25"],"nextYear":2027,"nextYearOpens":null},{"url":"https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true","start":"startdate","end":"enddate","extra":{"adults1":"2","children1":"0"}},{"home":"/","book":"Check dates and book","direct":"Book direct and save","wait":false})</script>
 <script>(function(){var h=document.documentElement,c=h.classList;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return}catch(e){return}c.add('mo');try{var n=performance.getEntriesByType('navigation')[0];if(location.pathname==='/'&&(!sessionStorage.getItem('aa-seq')||(n&&n.type==='reload')))c.add('seq')}catch(e){}setTimeout(function(){if(!c.contains('mo-ok'))c.remove('mo');if(!c.contains('seq-run'))c.remove('seq')},3000)})()</script>
-<script src="/motion.js?v=1797266913" defer></script>
+<script src="/motion.js?v=1797267313" defer></script>
 <!--head:end-->
 <!--ld:start--><script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Afton Awaits","url":"https://aftonawaits.com/","image":"https://aftonawaits.com/img/og/aerialDusk.jpg","address":{"@type":"PostalAddress","addressLocality":"Afton","addressRegion":"VA","addressCountry":"US"},"sameAs":["https://www.instagram.com/afton.awaits/"]}</script><!--ld:end-->
-<link rel="stylesheet" href="/shared.css?v=1797266913">
+<link rel="stylesheet" href="/shared.css?v=1797267313">
 <style>
   /* The landing page: a note from the house in the evening. */
   :root { --honey: #d6a45e; }   /* guest replies; ember is kept for small accents only */
@@ -407,12 +407,6 @@ for (const a of occ.querySelectorAll('a')) a.addEventListener('click', async (e)
 
 // desktop: if the screen is too short for the whole conversation, the phone starts scrolled to the weekend card
 if (!document.documentElement.classList.contains('seq') && thread.scrollHeight > thread.clientHeight + 1) thread.scrollTop = thread.scrollHeight;
-// desktop, hot tub season: when the photos of the house scroll into view, the house says one more thing. Once.
-{ const house = document.getElementById('house');
-  if (house && 'IntersectionObserver' in window && matchMedia('(min-width: 1024px)').matches && document.documentElement.dataset.season === 'cool') {
-    const io = new IntersectionObserver((es) => { if (!es.some((e) => e.isIntersecting) || scrollY < 80) return; io.disconnect(); if (picked.length || thread.querySelector('#tub-msg')) return;
-      const p = document.createElement('p'); p.className = 'msg msg--in is-new'; p.id = 'tub-msg'; p.textContent = 'That’s the hot tub. It’s on all winter.'; thread.append(p); thread.scrollTo({ top: thread.scrollHeight, behavior: reduced ? 'auto' : 'smooth' }); }, { threshold: .35 });
-    io.observe(house); addEventListener('scroll', function again() { if (scrollY >= 80) { removeEventListener('scroll', again); io.unobserve(house); io.observe(house); } }, { passive: true }); } }
 // planner links open on the weekend the card shows
 const setPlanLinks = () => { for (const a of document.querySelectorAll('a[data-plan]')) a.href = planUrl(); for (const a of document.querySelectorAll('a[data-plan-i]')) { const u = new URL(a.href); a.href = planUrl((u.searchParams.get('i') ?? '').split(',').filter(Boolean)); } };
 setPlanLinks();
