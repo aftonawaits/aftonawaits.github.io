@@ -24,6 +24,7 @@ const ICON = {
 };
 for (const [k, as] of [['historic', 'town'], ['spa', 'resort'], ['pizza', 'restaurant'], ['bbq', 'restaurant'], ['deli', 'restaurant'], ['bar', 'restaurant'], ['bakery', 'cafe'], ['ice-cream', 'cafe']]) ICON[k] = ICON[as];
 const KEY = 'afton-plan';
+const wx = (d) => (window.aaWx?.(d) ? `<i class="dayhead__wx">${esc(window.aaWx(d))}</i>` : '');
 const fmtDay = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', timeZone: 'UTC' });
 const iso = (d) => d.toISOString().slice(0, 10);
 
@@ -201,7 +202,7 @@ function renderLists() {
     const body = !rows.length ? `<p class="daynote">${total ? `${dname(d, { weekday: 'long' })}’s ${total === 1 ? 'event is' : 'events are'} in my picks above.` : state.interests.size || flags ? 'Nothing this day matches those filters.' : 'Nothing listed yet for this day. Places have no set time.'}</p>`
       : rows.length > 4 ? PARTS.map(([, name, test]) => { const part = rows.filter(test); return part.length ? `<h5 class="partlabel">${name}</h5><ul class="rows">${part.map(eventRow).join('')}</ul>` : ''; }).join('')
       : `<ul class="rows">${rows.map(eventRow).join('')}</ul>`;
-    return `<section class="dayblock" id="day-${d}" data-day="${d}"><h3 class="dayhead"><span>${fmtDay(d)}</span><small>${total} ${total === 1 ? 'event' : 'events'}</small></h3>${body}</section>`; }).join('');
+    return `<section class="dayblock" id="day-${d}" data-day="${d}"><h3 class="dayhead"><span>${fmtDay(d)}${wx(d)}</span><small>${total} ${total === 1 ? 'event' : 'events'}</small></h3>${body}</section>`; }).join('');
   $('#list').innerHTML = `${picks.length ? `<section class="picks"><h4>My picks for your ${days.length > 4 ? 'stay' : 'weekend'}</h4><ul class="cards">${picks.map(eventCard).join('')}</ul></section>` : ''}${strip}${dayHtml}`;
 
   // places: a guide by kind, owners' picks first, then the nearest
@@ -393,7 +394,7 @@ function renderPlan() {
       <button type="button" data-act="remove" data-key="${esc(s.key)}">Remove</button></p></li>`;
   };
   const leg = (l) => `<li class="leg">${l.minutes ? `About ${l.minutes} min drive${l.miles ? ` · ${l.miles} mi` : ''}` : 'Next door'}</li>`;
-  $('#plan').innerHTML = plan.days.map((d, i) => `<article class="day" style="--c:${DAYCOLOR[i % DAYCOLOR.length]}"><header class="day__date"><h3>${fmtDay(d.date)}</h3><small>Sunset ${clock(d.sunset)}</small></header>
+  $('#plan').innerHTML = plan.days.map((d, i) => `<article class="day" style="--c:${DAYCOLOR[i % DAYCOLOR.length]}"><header class="day__date"><h3>${fmtDay(d.date)}</h3><small>${window.aaWx?.(d.date) ? esc(window.aaWx(d.date)) + ' · ' : ''}Sunset ${clock(d.sunset)}</small></header>
     ${d.stops.length ? `<ol class="line"><li class="leg" style="opacity:1">Leave the house</li>${d.stops.map((s, k) => leg(d.legs[k]) + stop(s, d)).join('')}${leg(d.legs.at(-1))}<li class="leg" style="opacity:1">Back at the house, about ${clock(d.stops.at(-1).end + d.legs.at(-1).minutes)}</li></ol>` : '<p class="empty">Nothing planned for this day yet.</p>'}
     ${d.notes.length ? `<ul class="notes">${d.notes.map((n) => `<li class="${n.level}"><b>${LABEL[n.level]}</b>${esc(n.text)}${n.suggest?.length ? `<span>${n.suggest.map((id) => `<button type="button" data-add="place" data-id="${esc(id)}">Add ${esc(placeById[id].name)}</button>`).join('')}</span>` : ''}</li>`).join('')}</ul>` : ''}</article>`).join('')
     + (plan.unplaced.length ? `<ul class="notes">${plan.unplaced.map((u) => `<li class="hard"><b>Not placed</b>${esc(u.item.data.title ?? u.item.data.name)}. ${esc(u.why)} ${moveTo(u.item)}<button type="button" data-act="remove" data-key="${esc(u.item.key)}">Remove</button></li>`).join('')}</ul>` : '');

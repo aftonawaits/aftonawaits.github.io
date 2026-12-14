@@ -286,3 +286,4 @@ body[data-page='plan'] .maplibregl-ctrl-scale { font-size: 12px; }
 body[data-page='plan'] .step--browse .browse__map { position: static; height: auto; padding: 0; width: 100%; max-width: 100%; margin: 0; } body[data-page='plan'] .step--browse .mapbox { height: auto; } body[data-page='plan'] .step--browse #map { height: min(60vh, 26rem); min-height: 0; } body[data-page='plan'] .step--browse .browse { width: 100%; max-width: 100%; margin: 0; padding: 0; }
 body[data-page='plan'] main > .step--browse { box-sizing: border-box; width: min(100% - 2 * var(--gutter), 62rem); max-width: 62rem; margin-inline: auto; padding-inline: 0; }
 body[data-page='plan'] main > .step--browse { align-self: center; width: min(100% - 36px, 62rem); }
+.dayhead__wx { display: block; font: 400 .8125rem/1.4 var(--sans); color: var(--ink-soft); }

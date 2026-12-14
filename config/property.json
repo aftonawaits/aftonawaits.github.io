@@ -137,5 +137,15 @@
   "name": "Jamie",
   "note": "Owner to fill in one or both. Shown as 'Ask Jamie' under the main booking button. Empty means no contact link shows."
  },
- "airbnbUrl": null
+ "airbnbUrl": null,
+ "live": {
+  "userAgent": "aftonawaits.com site build (https://aftonawaits.com)",
+  "ski": {
+   "live": true,
+   "seasonOpen": true,
+   "url": "https://www.wintergreenresort.com/mountain-report-cams/",
+   "note": "live: read Wintergreen's mountain report page once an hour from December to March (their robots.txt allows the page; they publish no terms about reuse). Set it to false and the site shows only a link to their page. seasonOpen: set to false when the ski season is over or has not started, and nothing about skiing shows."
+  },
+  "note": "Weather comes from the National Weather Service (api.weather.gov). userAgent is how the hourly job names itself to them, as they ask; it holds the site address, not a personal email."
+ }
 }

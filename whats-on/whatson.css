@@ -70,3 +70,6 @@
 .ft__note { max-width: 46rem; }
 @media (prefers-reduced-motion: reduce) { .seg button, .chip2, .addb { transition: none; } }
 @media (min-width: 900px) { .is-map .picks { display: none; } }
+
+.day__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 var(--s-4); margin: 0 0 var(--s-2); } .day__top .day__h { margin: 0; } .day__top .wx { min-height: var(--lh-meta); }
+.evp__wx { margin: calc(-1 * var(--s-2)) 0 var(--s-3); color: var(--ink-soft); }

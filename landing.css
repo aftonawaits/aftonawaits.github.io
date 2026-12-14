@@ -43,3 +43,5 @@
   .home .wk { order: 7; margin-top: var(--s-6); } .home .points { order: 8; margin-top: var(--s-5); } .home .lastcall { order: 9; } .home .house { order: 10; margin-top: var(--s-7); } .home .also { order: 11; margin-top: var(--s-6); } .home .quote { order: 12; }
   .hero__pic { aspect-ratio: 3 / 2; } }
 .house .kicker { font-family: var(--serif); font-weight: 400; text-transform: none; font-variant: normal; letter-spacing: -.015em; font-size: var(--fs-h2); line-height: var(--lh-h2); color: var(--cream); margin-bottom: var(--s-5); }
+
+.points__wx b { font-weight: 600; } .points__ski a { color: inherit; text-underline-offset: .22em; } .points li + .points__ski { margin-left: -.7rem; }

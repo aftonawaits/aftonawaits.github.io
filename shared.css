@@ -283,3 +283,12 @@ html:not([data-avail='off']) [data-moment] { display: none !important; }        
 .shr .t-label { color: var(--ink-soft); } .shr__book { display: block; } .shr__more { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); } .shr__more a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .25em; } .shr__more a[hidden] { display: none; }
 .quote { margin: 0; } .quote blockquote { margin: 0; font-family: var(--serif); font-size: clamp(1.25rem, 2vw, 1.625rem); line-height: 1.3; } .quote figcaption { margin-top: var(--s-2); font: 400 var(--fs-meta)/1.4 var(--sans); } .quote figcaption a { color: inherit; text-underline-offset: .25em; }
 .quote--sec { width: min(100% - 2 * var(--gutter), var(--w-text)); margin: var(--sec) auto; } p.openw { margin: var(--s-3) 0 0; }
+
+/* weather and ski report (lib/live.mjs): meta type, existing tokens, hidden by tray.js once the data is too old */
+.wx { display: inline-flex; align-items: center; gap: .4rem; margin: 0; color: var(--ink-soft); } .wx__g { flex: none; color: var(--brass-deep); } [data-at][hidden], [data-else][hidden] { display: none !important; }
+.skiwrap { margin-top: var(--s-5); } .ski { background: var(--linen); border-radius: 16px; padding: 24px; display: grid; gap: var(--s-4) var(--s-6); color: var(--ink); text-align: left; }
+.ski__k { margin: 0 0 var(--s-2); color: var(--ink-soft); } .ski__n { margin: 0; font: 400 var(--fs-h3)/var(--lh-h3) var(--serif); } .ski__s { margin: var(--s-1) 0 0; } .ski__f { margin: var(--s-3) 0 0; color: var(--ink-soft); } .ski a { color: var(--ink); text-underline-offset: .22em; }
+.ski__w h3 { margin: 0 0 var(--s-2); color: var(--ink-soft); } .ski__w ul { list-style: none; margin: 0; padding: 0; font: 400 var(--fs-meta)/var(--lh-meta) var(--sans); } .ski__w li { display: flex; align-items: center; gap: .45rem; padding: .2rem 0; white-space: nowrap; } .ski__w b { font-weight: 600; min-width: 2.2rem; } .ski__w span { color: var(--ink-soft); }
+.ski--link { display: block; background: none; padding: 0; border-radius: 0; margin: 0; } .ski--link span { color: var(--ink-soft); margin-left: .5rem; }
+@media (min-width: 860px) { .ski:not(.ski--link) { grid-template-columns: 1fr auto; align-items: start; } .ski__w { border-left: 1px solid var(--line, rgba(0,0,0,.12)); padding-left: var(--s-6); } }
+.tray__list h3 small { margin-top: 2px; font-weight: 400; text-transform: none; letter-spacing: 0; }
