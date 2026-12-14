@@ -1,0 +1,44 @@
+/* The landing template (the home page): what the place is, how to book it, and the six kinds of weekend as plain links.
+   Built by build-static.mjs, which fills the marked sections; the season only changes the photo, the distances
+   and the order of the weekends. */
+.home { width: min(100% - 2 * var(--gutter), var(--w-wide)); margin-inline: auto; padding: 1.1rem 0 3.5rem; display: grid; gap: 2.4rem; }
+.home > * { min-width: 0; }
+/* the photo */
+.hero__pic { position: relative; height: clamp(13rem, 34vh, 20rem); border-radius: 1.5rem; overflow: hidden; }
+.hero__pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%; }
+.mo .hero__pic img { animation: settle 1.2s var(--ease) both; } @keyframes settle { from { transform: scale(1.04); } }
+/* what it is */
+.home h1 { margin: 1.2rem 0 0; font-size: clamp(2.1rem, 3.6vw, 3.1rem); line-height: 1.05; }   /* smaller than the page hero's, so the booking buttons stay on the first screen beside the photo */ .home h1 em { font-style: italic; color: var(--link); }
+.home .lede { margin: .7rem 0 0; max-width: 38rem; font-size: 1.125rem; line-height: 1.5; color: color-mix(in srgb, var(--cream) 85%, transparent); }
+.points { list-style: none; margin: 1.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-family: var(--sans); font-size: .9375rem; line-height: 1.3; color: var(--muted); }
+.points li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; } .points svg { color: var(--brass); flex: none; } .points b { color: var(--cream); font-weight: 600; } .points[hidden] { display: none; }
+.home .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.4rem 0 0; }
+.home .proof { margin: .9rem 0 0; font-size: .875rem; color: var(--muted); }
+/* a line for something timely (the season's moment); one at a time, and never while the availability banner is on */
+.moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
+.moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
+.hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: 99px; background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
+/* the weekends: a plain list, each line a link to its page */
+.pick .kicker, .house .kicker { margin-bottom: .7rem; color: var(--muted); }
+.choices { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgb(200 149 90 / .35); }
+.choices li { border-bottom: 1px solid rgb(200 149 90 / .35); }
+.choices a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem; min-height: 4.25rem; padding: .7rem .2rem; color: var(--cream); text-decoration: none; transition: background-color 150ms; }
+.choices a:hover { background: rgb(200 149 90 / .1); } .choices a:hover i { color: var(--ember); }
+.choices strong { display: block; font-family: var(--serif); font-weight: 400; font-variation-settings: 'SOFT' 100; font-size: 1.3rem; line-height: 1.2; }
+.choices small { display: block; margin-top: .15rem; font-size: .9375rem; line-height: 1.35; color: var(--muted); } .choices i { font-style: normal; color: var(--brass); }
+/* open dates (only while the availability banner is on) */
+.lastcall { background: none; color: var(--cream); } .lastcall[hidden], html[data-avail='off'] .lastcall, html:not([data-avail]) .lastcall { display: none; }
+.lastcall .avail__dates { font-size: clamp(1.4rem, 2.5vw, 2.1rem); line-height: 1.25; letter-spacing: -.01em; } .lastcall .avail__dates a { font-size: .8em; font-family: var(--serif); font-weight: 400; color: var(--honey); padding: 0; } .lastcall .avail__dates small { margin-top: .6rem; font-size: 1rem; letter-spacing: 0; }
+/* the house: three photos, a line each */
+.house ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; } .house figure { margin: 0; }
+.house img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1.1rem; background: var(--hearth); }
+.house figcaption { margin-top: .55rem; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1rem; line-height: 1.35; color: color-mix(in srgb, var(--cream) 88%, transparent); }
+.house__all { margin: 1.2rem 0 0; } .house__all a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 600; font-size: .9375rem; color: var(--ember); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .3em; }
+.quote { margin: 0; } .quote blockquote { margin: 0; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.3; } .quote figcaption { margin-top: .7rem; font-size: .9375rem; color: var(--muted); } .quote figcaption b { color: var(--honey); font-weight: 600; }
+@media (max-width: 600px) { .house ul { grid-template-columns: 1fr 1fr; } .house li:first-child { grid-column: 1 / -1; } .house li:first-child img { aspect-ratio: 3 / 2; } }
+/* wide screens: the photo and the words on the left, the weekends beside them */
+@media (min-width: 1024px) {
+  .home { grid-template-columns: minmax(0, 1fr) min(38%, 26rem); column-gap: clamp(2rem, 4vw, 4rem); row-gap: 3rem; padding-top: 1.5rem; align-items: start; }
+  .home > * { grid-column: 1; } .home .pick { grid-column: 2; grid-row: 1; padding-top: .3rem; }
+  .hero__pic { height: clamp(16rem, 38vh, 28rem); }   /* short enough that the booking buttons are on the first screen */
+}

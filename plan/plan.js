@@ -362,7 +362,7 @@ function renderDetail() {
 let plan = null, clash = new Map();   // item key -> what it overlaps with
 function renderPlan() {
   clash = new Map();
-  $('#count').textContent = state.basket.length;
+  $('#count').textContent = state.basket.length; $('#jump').hidden = !state.basket.length;   // the header's "Your trip" shows once something is in it
   const n = state.basket.length;
   $('#send').hidden = $('#opts').hidden = !n; $('#tray').hidden = !n; $('#tray-text').textContent = `${n} added`;
   if (n && !hadPlan) once($('#plan'), 'is-fresh', 1500); hadPlan = n > 0;

@@ -1,0 +1,57 @@
+<svg class="plan__svg" viewBox="0 -230 1620 990" role="img" aria-labelledby="plan-t">
+<title id="plan-t">Plan of the whole property from above. On the left, the fenced pool with the pool house and hot tub. On the right, the house: two queen bedrooms and a bath at one end, the living room, kitchen and dining table in the middle, and the king suite at the other end. A covered porch and a round stone patio with a fire pit sit between the house and the pool, and a long front porch runs along the far side.</title>
+<defs>
+<pattern id="water" width="26" height="12" patternUnits="userSpaceOnUse"><path d="M0 6c4-5 9-5 13 0s9 5 13 0" fill="none" stroke="#2f7f84" stroke-width="1.2"/></pattern>
+<pattern id="stone" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 11h9v-11M9 11v11M9 16h13M15 0v16" fill="none" stroke="currentColor" stroke-width=".7" opacity=".45"/></pattern>
+<pattern id="mulch" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="currentColor" opacity=".45"/></pattern>
+</defs>
+<g class="ink" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+<path class="soft" d="M180 556c20 104 150 144 240 134s150-80 180-134Z" fill="url(#mulch)" stroke-dasharray="3 5"/>
+<rect x="151" y="221" width="495" height="302" fill="#fffdf6"/>
+<rect x="249" y="154" width="63" height="67" fill="#fffdf6"/>
+<rect x="551" y="157" width="95" height="64" fill="#fffdf6"/>
+<rect class="fence" x="106" y="134" width="576" height="422" stroke-dasharray="1 9" stroke-width="4"/>
+<rect x="646" y="351" width="197" height="42" fill="#fffdf6"/>
+<g class="hs" data-n="1"><rect x="194" y="287" width="388" height="170" rx="14" fill="#cfe6e4"/><rect x="194" y="287" width="388" height="170" rx="14" fill="url(#water)"/><path d="M366 457a34 34 0 0 0 68 0" fill="#cfe6e4"/><path d="M500 289v166M510 289v166M521 289v166" stroke-width="1"/></g>
+<g class="hs" data-n="3"><rect x="311" y="49" width="208" height="130" fill="#e7dfcb"/><path d="M311 49l62 58h84l62-58M311 179l62-72M519 179l-62-72" stroke-width="1.2"/></g>
+<g class="hs" data-n="2"><path d="M594 146h46a12 12 0 0 1 12 12v42a12 12 0 0 1-12 12h-46a12 12 0 0 1-12-12v-30Z" fill="#cfe6e4"/><circle cx="617" cy="179" r="17" stroke-width="1"/></g>
+<g stroke-width="1.4"><circle cx="513" cy="231" r="9"/><rect x="484" y="222" width="14" height="18" rx="3"/><rect x="528" y="222" width="14" height="18" rx="3"/></g>
+<g class="hs" data-n="4" stroke-width="1.4"><rect x="488" y="496" width="18" height="27" rx="3"/><rect x="527" y="496" width="18" height="27" rx="3"/><rect x="574" y="492" width="18" height="27" rx="3" transform="rotate(-14 583 505)"/><rect x="598" y="494" width="18" height="27" rx="3"/><circle cx="558" cy="520" r="9" fill="#b23a2a" stroke="#b23a2a"/></g>
+<!-- The house, drawn from the builder's plan (simplified, not to scale). Back wall faces the pool. -->
+<g class="hs" data-n="7"><rect x="843" y="14" width="172" height="300" fill="#fffdf6" stroke-dasharray="6 5"/><g stroke-width="1.4"><circle cx="850" cy="22" r="5" fill="currentColor"/><circle cx="850" cy="306" r="5" fill="currentColor"/><rect x="900" y="110" width="20" height="26" rx="4"/><rect x="900" y="150" width="20" height="26" rx="4"/><circle cx="945" cy="143" r="13"/></g></g>
+<g class="hs" data-n="15"><rect x="1457" y="14" width="113" height="473" fill="#fffdf6" stroke-dasharray="6 5"/><g stroke-width="1.4"><rect x="1526" y="50" width="26" height="58" rx="5"/><rect x="1530" y="372" width="22" height="22" rx="5"/><rect x="1530" y="412" width="22" height="22" rx="5"/></g></g>
+<rect class="shell" x="1015" y="-203" width="442" height="855" fill="#fffdf6" stroke-width="5"/>
+<g class="hs" data-n="12"><path d="M1015-203h165v180h-165ZM1292-203h165v180h-165Z" fill="#f3ead6"/><g stroke-width="1.3"><rect x="1050" y="-190" width="96" height="112" rx="6" fill="#fffdf6"/><rect x="1056" y="-184" width="39.0" height="22" rx="5"/><rect x="1101.0" y="-184" width="39.0" height="22" rx="5"/><path d="M1050 -150h96"/><rect x="1326" y="-190" width="96" height="112" rx="6" fill="#fffdf6"/><rect x="1332" y="-184" width="39.0" height="22" rx="5"/><rect x="1377.0" y="-184" width="39.0" height="22" rx="5"/><path d="M1326 -150h96"/><path d="M1015-23h165v37h-165M1292-23h165v37h-165" stroke-dasharray="3 4"/></g></g>
+<g class="hs" data-n="13"><rect x="1180" y="-203" width="112" height="150" fill="#dfeceb"/><g stroke-width="1.3"><rect x="1190" y="-196" width="92" height="40" rx="12" fill="#fffdf6"/><ellipse cx="1205" cy="-128" rx="11" ry="14" fill="#fffdf6"/><rect x="1238" y="-112" width="46" height="24" rx="4" fill="#fffdf6"/></g></g>
+<g class="hs" data-n="8"><rect x="1232" y="14" width="225" height="300" fill="#fbf3e1"/><g stroke-width="1.3"><rect x="1290" y="60" width="110" height="38" rx="9" fill="#fffdf6"/><rect x="1262" y="118" width="38" height="96" rx="9" fill="#fffdf6"/><rect x="1326" y="130" width="56" height="62" rx="6"/><rect x="1300" y="296" width="96" height="14" fill="currentColor" stroke="none"/></g></g>
+<g class="hs" data-n="10"><rect x="1015" y="14" width="217" height="113" fill="#fbf3e1"/><g stroke-width="1.3"><rect x="1078" y="48" width="96" height="44" rx="5" fill="#fffdf6"/><path d="M1086 40h80M1086 100h80"/></g></g>
+<g class="hs" data-n="9"><rect x="1015" y="127" width="217" height="187" fill="#f3ead6"/><g stroke-width="1.3"><path d="M1015 140h30v144h187v30h-217Z" fill="#fffdf6"/><rect x="1088" y="160" width="52" height="92" rx="5" fill="#fffdf6"/><circle cx="1158" cy="180" r="7"/><circle cx="1158" cy="206" r="7"/><circle cx="1158" cy="232" r="7"/></g></g>
+<g class="hs" data-n="11"><path d="M1240 319h217v333h-217Z" fill="#f3ead6"/><g stroke-width="1.3"><rect x="1300" y="350" width="118" height="124" rx="6" fill="#fffdf6"/><rect x="1306" y="356" width="50.0" height="22" rx="5"/><rect x="1362.0" y="356" width="50.0" height="22" rx="5"/><path d="M1300 390h118"/><path d="M1240 532h217"/><rect x="1262" y="538" width="150" height="20" rx="3" fill="#fffdf6"/><ellipse cx="1340" cy="618" rx="46" ry="22" fill="#fffdf6"/><rect x="1412" y="578" width="38" height="66" fill="#fffdf6"/><ellipse cx="1262" cy="612" rx="11" ry="14" fill="#fffdf6"/><path d="M1015 532h225v120" stroke-dasharray="3 4"/></g></g>
+<g class="hs" data-n="14"><rect x="1015" y="319" width="217" height="213" fill="#dfeceb"/><g stroke-width="1.3"><path d="M1015 420h217M1127 319v101M1127 420v112"/><rect x="1150" y="486" width="34" height="38" rx="4" fill="#fffdf6"/><rect x="1190" y="486" width="34" height="38" rx="4" fill="#fffdf6"/><ellipse cx="1050" cy="392" rx="11" ry="14" fill="#fffdf6"/></g></g>
+<g class="walls" stroke-width="3"><path d="M1015 14h217M1292 14h165M1015 314h217v5M1240 319h217M1232 319v333M1240 319v333M1180-203v217M1292-203v217M1015 532h217"/><path d="M1232 14v40M1232 274v40" /></g>
+<g class="doors" stroke="#fffdf6" stroke-width="7"><path d="M1457 140v54"/><path d="M1015 46v40"/><path d="M1015 340v34"/><path d="M1232 420v0"/></g>
+<g class="doors2" stroke-width="1.6"><path d="M1457 140a54 54 0 0 1 30 27M1457 194a54 54 0 0 0 30-27"/><path d="M1015 46a40 40 0 0 0-40 40"/><path d="M1015 374a34 34 0 0 1-34-34"/></g>
+<g class="rooms" font-family="DM Mono, monospace" font-size="15" text-anchor="middle" fill="currentColor" stroke="none"><text x="1345" y="260">LIVING</text><text x="1124" y="272">KITCHEN</text><text x="1348" y="500">KING</text><text x="1098" y="-48">QUEEN</text><text x="1374" y="-48">QUEEN</text><text x="929" y="250">PORCH</text><text x="1513" y="250" transform="rotate(90 1513 250)">FRONT PORCH</text><text x="1124" y="600">CLOSET</text></g>
+<g class="patio"><circle cx="850" cy="511" r="114"/><rect x="843" y="334" width="172" height="200"/><circle cx="850" cy="511" r="113" fill="#fffdf6" stroke="none"/><rect x="844" y="335" width="171" height="198" fill="#fffdf6" stroke="none"/><circle cx="850" cy="511" r="113" fill="url(#stone)" stroke="none"/><rect x="844" y="335" width="171" height="198" fill="url(#stone)" stroke="none"/></g>
+<g class="hs" data-n="6"><rect x="857" y="314" width="96" height="21" fill="#e7dfcb"/><path d="M880 314v21M925 314v21" stroke-width="1"/></g>
+<g class="hs" data-n="5"><circle cx="849" cy="516" r="21" fill="#fffdf6"/><circle cx="849" cy="516" r="8" fill="#b23a2a" stroke="none" opacity=".85"/><g stroke-width="1.4" fill="#fffdf6"><rect x="849" y="456" width="18" height="18" rx="4" transform="rotate(12 858 465)"/><rect x="798" y="474" width="18" height="18" rx="4" transform="rotate(-40 807 483)"/><rect x="888" y="492" width="18" height="18" rx="4" transform="rotate(60 897 501)"/><rect x="806" y="545" width="18" height="18" rx="4" transform="rotate(-130 815 554)"/><rect x="867" y="549" width="18" height="18" rx="4" transform="rotate(150 876 558)"/></g></g>
+<g class="shrubs" stroke-width="1.2"><circle cx="186" cy="120" r="12"/><circle cx="230" cy="112" r="12"/><circle cx="283" cy="102" r="13"/><circle cx="364" cy="30" r="13"/><circle cx="410" cy="14" r="12"/><circle cx="460" cy="14" r="13"/><circle cx="500" cy="34" r="12"/><circle cx="542" cy="80" r="13"/><circle cx="592" cy="104" r="12"/><circle cx="646" cy="124" r="12"/><circle cx="734" cy="440" r="10"/><circle cx="716" cy="484" r="10"/><circle cx="706" cy="528" r="10"/><circle cx="724" cy="600" r="10"/><circle cx="766" cy="632" r="10"/><circle cx="838" cy="652" r="10"/><circle cx="916" cy="640" r="10"/><circle cx="958" cy="594" r="10"/><circle cx="778" cy="410" r="10"/><circle cx="810" cy="344" r="9"/></g>
+</g>
+<g class="nums" font-family="DM Mono, monospace" font-size="24" text-anchor="middle">
+<g data-n="1"><circle cx="388" cy="372" r="24"/><text x="388" y="380">1</text></g>
+<g data-n="2"><circle cx="617" cy="179" r="24"/><text x="617" y="187">2</text></g>
+<g data-n="3"><circle cx="415" cy="140" r="24"/><text x="415" y="148">3</text></g>
+<g data-n="4"><circle cx="545" cy="560" r="24"/><text x="545" y="568">4</text></g>
+<g data-n="5"><circle cx="849" cy="590" r="24"/><text x="849" y="598">5</text></g>
+<g data-n="6"><circle cx="975" cy="324" r="24"/><text x="975" y="332">6</text></g>
+<g data-n="7"><circle cx="929" cy="90" r="24"/><text x="929" y="98">7</text></g>
+<g data-n="8"><circle cx="1345" cy="160" r="24"/><text x="1345" y="168">8</text></g>
+<g data-n="9"><circle cx="1196" cy="160" r="24"/><text x="1196" y="168">9</text></g>
+<g data-n="10"><circle cx="1196" cy="52" r="24"/><text x="1196" y="60">10</text></g>
+<g data-n="11"><circle cx="1359" cy="560" r="24"/><text x="1359" y="568">11</text></g>
+<g data-n="12"><circle cx="1098" cy="-150" r="24"/><text x="1098" y="-142">12</text></g>
+<g data-n="13"><circle cx="1236" cy="-76" r="24"/><text x="1236" y="-68">13</text></g>
+<g data-n="14"><circle cx="1071" cy="470" r="24"/><text x="1071" y="478">14</text></g>
+<g data-n="15"><circle cx="1500" cy="450" r="24"/><text x="1500" y="458">15</text></g>
+</g>
+</svg>

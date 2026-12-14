@@ -1,0 +1,32 @@
+/* The story template (/farmhouse/): one day at the house, part by part, in night and linen sections that alternate.
+   The hero, section headings, cards, closing band and footer are the shared ones in /shared.css; this file only lays
+   out the parts. Colours come only from the tokens in /shared.css. */
+main { display: block; }
+.st { padding: clamp(2.6rem, 6vw, 4.2rem) 0; scroll-margin-top: 3.5rem; }
+.st[data-mood='evening'] { background-image: var(--firelight); }
+.st .kicker { color: var(--text-soft); }
+.st__p { margin: 0; max-width: var(--w-text); font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.125rem; line-height: 1.55; color: var(--text); }
+.st__p--after { margin-top: 1.4rem; font-family: var(--sans); font-size: 1rem; color: var(--text-soft); }
+.st__p + .tiles, .st__p + .st__pair, .st__p + .st__plan, .st__fig + .tiles { margin-top: 1.5rem; }
+.st__fig { margin: 0; } .st__fig img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 1.2rem; background: var(--surface); }
+.st__fig figcaption { margin-top: .5rem; font-family: var(--serif); font-style: italic; font-size: .9375rem; color: var(--text-soft); }
+.st__split, .st__pair, .st__cols { display: grid; gap: 1.4rem; align-items: center; } .st__cols { align-items: start; }
+.st__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.4rem; margin: 1.3rem 0 0; max-width: 26rem; }
+.st__stats div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--rule); }
+.st__stats dt { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--text-soft); } .st__stats dd { margin: 0; font-family: var(--serif); font-size: 1.25rem; }
+.st__h3 { margin: 2rem 0 .8rem; font-size: 1.35rem; } .st__cols .st__h3:first-child { margin-top: 0; }
+/* the house from above: the drawing on its own sheet of paper, the numbered list beside it */
+.st__plan { display: grid; gap: 1.4rem; align-items: start; }
+.st__drawing { border-radius: 1.2rem; overflow: hidden; background: var(--paper); color: var(--ink); padding: .6rem; }
+.st__drawing svg { display: block; width: 100%; height: auto; color: var(--ink); } .st__drawing .rooms { opacity: .6; letter-spacing: .08em; } .st__drawing .soft { color: #6a5744; } .st__drawing .shrubs { color: #5c5e26; }
+.st__drawing .nums circle { fill: var(--ink); } .st__drawing .nums text { fill: var(--paper); }
+.st__key { margin: 0; padding: 0 0 0 1.6rem; display: grid; gap: .45rem; font-size: .9375rem; line-height: 1.45; color: var(--text-soft); } .st__key strong { color: var(--text); font-weight: 600; } .st__key li::marker { color: var(--honey); font-weight: 600; }
+.st__walk { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.st__walk li { display: grid; gap: .3rem; align-content: start; font-size: .875rem; line-height: 1.4; color: var(--text-soft); } .st__walk img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .8rem; margin-bottom: .2rem; } .st__walk strong { color: var(--text); font-family: var(--serif); font-weight: 400; font-size: 1.0625rem; }
+/* the practical part */
+.st__list { margin: 0; padding: 0; list-style: none; display: grid; gap: .1rem; } .st__list li { padding: .5rem 0; border-top: 1px solid var(--line); }
+.st__more { margin-top: 1rem; } .st__more summary, .st__faq summary { cursor: pointer; min-height: 2.75rem; display: flex; align-items: center; font-weight: 600; } .st__more h4 { margin: 1.1rem 0 .2rem; font-family: var(--sans); font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--text-soft); font-weight: 600; }
+.st__notes { margin: 0; display: grid; } .st__notes div { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .6rem 0; border-top: 1px solid var(--line); } .st__notes dt { font-variant: all-small-caps; letter-spacing: .1em; font-size: .9375rem; color: var(--text-soft); } .st__notes dd { margin: 0; }
+.st__faq { display: grid; max-width: var(--w-text); } .st__faq details { border-top: 1px solid var(--line); } .st__faq p { margin: 0 0 1rem; color: var(--text-soft); }
+@media (min-width: 700px) { .st__pair, .st__cols { grid-template-columns: 1fr 1fr; } .st__walk { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .st__split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); column-gap: 3rem; } .st__plan { grid-template-columns: minmax(0, 1.6fr) minmax(16rem, 1fr); column-gap: 2.4rem; } .st__walk { grid-template-columns: repeat(6, minmax(0, 1fr)); } }

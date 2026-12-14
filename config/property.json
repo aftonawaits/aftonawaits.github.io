@@ -55,21 +55,35 @@
  "instagramUrl": "https://www.instagram.com/afton.awaits/",
  "homeHouse": {
   "heading": "The house",
-  "link": "See the whole house",
+  "link": "See the house",
   "photos": [
    {
     "img": [
      "winter-hottub-steam",
      "hotTub"
     ],
-    "caption": "Hot tub on all winter, facing the ridge."
+    "caption": "Hot tub on all winter, facing the ridge.",
+    "cool": {
+     "img": [
+      "winter-hottub-steam",
+      "living"
+     ],
+     "caption": "A gas fire in the living room."
+    }
    },
    {
     "img": [
      "winter-fire-bluehour",
      "patioFire"
     ],
-    "caption": "Relax with a glass of wine by the fire pit."
+    "caption": "Relax with a glass of wine by the fire pit.",
+    "cool": {
+     "img": [
+      "winter-fire-bluehour",
+      "patioNight"
+     ],
+     "caption": "Relax with a glass of wine by the fire pit."
+    }
    },
    {
     "img": [
@@ -79,13 +93,13 @@
     "caption": "Enough room to relax."
    }
   ],
-  "note": "Home page, desktop. Each photo uses the first name in img that exists in /img (so a season photo takes over when it is added)."
+  "note": "Home page. Each photo uses the first name in img that exists in /img. From October to April the \"cool\" photo and caption are used where one is given (evening or interior photos, not summer ones); when a winter photo is added to /img (winter-hottub-steam, winter-fire-bluehour) it takes over, and its caption should be rewritten to match."
  },
  "guestQuotes": [],
  "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to.",
  "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap.",
  "home": {
-  "headline": "A farmhouse for six in Afton, Virginia",
+  "headline": "A farmhouse for six in <em>Afton, Virginia</em>",
   "lede": "Three bedrooms on Route 151 in Nelson County, with a hot tub, a fire pit and a saltwater pool from May to September.",
   "pickHeading": "What kind of weekend?",
   "weekends": {
