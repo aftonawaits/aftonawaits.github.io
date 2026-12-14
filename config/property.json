@@ -27,8 +27,8 @@
  "siteUrl": "https://aftonawaits.com",
  "indexable": true,
  "direct": {
-  "short": "Book direct and save",
-  "long": "Book direct and save. No booking-site service fees."
+  "short": "Book here",
+  "long": "Book here and you skip the booking-site service fee."
  },
  "imgVersion": "3",
  "season": {
@@ -68,7 +68,7 @@
       "winter-hottub-steam",
       "living"
      ],
-     "caption": "A gas fire in the living room."
+     "caption": "The gas fireplace in the living room."
     }
    },
    {
@@ -76,13 +76,13 @@
      "winter-fire-bluehour",
      "patioFire"
     ],
-    "caption": "Relax with a glass of wine by the fire pit.",
+    "caption": "The fire pit, out on the stone patio.",
     "cool": {
      "img": [
       "winter-fire-bluehour",
       "patioNight"
      ],
-     "caption": "Relax with a glass of wine by the fire pit."
+     "caption": "The fire pit, out on the stone patio."
     }
    },
    {
@@ -90,7 +90,7 @@
      "kitchenIsland",
      "kitchen"
     ],
-    "caption": "Enough room to relax."
+    "caption": "The kitchen island seats three."
    }
   ],
   "note": "Home page. Each photo uses the first name in img that exists in /img. From October to April the \"cool\" photo and caption are used where one is given (evening or interior photos, not summer ones); when a winter photo is added to /img (winter-hottub-steam, winter-fire-bluehour) it takes over, and its caption should be rewritten to match."

@@ -46,7 +46,7 @@
      "icon": "beer",
      "place": "brewing-tree-beer-co",
      "lead": "{min} min to a brewery.",
-     "text": "Brewing Tree is practically next door.",
+     "text": "Brewing Tree is the closest.",
      "short": "brewery"
     },
     {
@@ -157,7 +157,7 @@
    "active": false,
    "from": "10-15",
    "to": "12-15",
-   "line": "Christmas week is still open. A fire, a hot tub and nowhere to be.",
+   "line": "Christmas week is still open.",
    "link": "booking",
    "stay": [
     "12-21",
@@ -169,7 +169,7 @@
    "active": true,
    "from": "01-15",
    "to": "02-10",
-   "line": "Galentine’s weekend, sorted: wine, the hot tub and nobody in charge.",
+   "line": "Galentine’s weekend is open, with wine down the road and the hot tub on.",
    "link": "/trips/girls/"
   }
  ]
