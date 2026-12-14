@@ -1,3830 +1,6 @@
 {
- "updated": "2026-11-19T13:11:44.444Z",
+ "updated": "2026-12-10T10:50:37.112Z",
  "events": [
-  {
-   "id": "wine-wednesday-three-notch-d-nellysford-2026-11-18",
-   "title": "Wine Wednesday",
-   "description": "Half off wine bottles every Wednesday.",
-   "start": "2026-11-18T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "three-notch-d-nellysford",
-   "venueName": "Three Notch'd Brewery & Craft Kitchen, Nelson County, VA",
-   "address": "2461 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.88746,
-   "lng": -78.88007,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-18",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-18T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "wine-wednesday-king-family-vineyards-2026-11-18",
-   "title": "Wine Wednesday",
-   "description": "Break up the midweek monotony and join us as we keep the tasting room open until 8:30pm every Wednesday! Unwind with a rotating lineup of local food trucks serving from 4:00–7:30pm, then put your knowledge to the test at trivia in the pavilion starting at 6:00pm – with King Family Vineyards gift cards up for grabs. Our…",
-   "start": "2026-11-18T16:30:00-05:00",
-   "end": "2026-11-18T20:30:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "king-family-vineyards",
-   "venueName": "King Family Vineyards",
-   "address": "6550 Roseland Farm, Crozet, 22932",
-   "lat": 38.06163,
-   "lng": -78.72789,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "king-family",
-     "name": "King Family Vineyards",
-     "url": "https://kingfamilyvineyards.com/event/wine-wednesday/2026-11-18/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.9,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-19",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-19T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-20",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "mcguffey-winter-market-mcguffey-art-center-2026-11-20",
-   "legacyId": "mcguffey-winter-market-forwarded-2026-11-20",
-   "title": "McGuffey Winter Market",
-   "description": "Handmade art and gifts from McGuffey's resident artists, open November 20 through December 27.",
-   "start": "2026-11-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "McGuffey Art Center",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "fallen-tree-fall-market-fallen-tree-vineyard-2026-11-20",
-   "legacyId": "fallen-tree-fall-market-forwarded-2026-11-20",
-   "title": "Fallen Tree Fall Market",
-   "description": "Fall market with 6 vendors and live music, plus savory and sweet s'mores, flatbreads and sandwiches, mulled wine and hot chocolate.",
-   "start": "2026-11-20T16:00:00-05:00",
-   "end": "2026-11-20T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Fallen Tree Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "music",
-    "wine",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-dara-james-brewing-tree-beer-co-2026-11-20",
-   "title": "Live Music: Dara James",
-   "description": "",
-   "start": "2026-11-20T17:30:00-05:00",
-   "end": "2026-11-20T20:30:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "millennial-cartoon-trivia-night-bold-rock-hard-cider-2026-11-20",
-   "title": "Millennial Cartoon Trivia Night",
-   "description": "Millennial cartoon-themed trivia night. Bring your friends.",
-   "start": "2026-11-20T18:00:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "bold-rock-hard-cider",
-   "venueName": "Bold Rock (Nellysford)",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "karaoke-night-devils-backbone-basecamp-brewpub-2026-11-20",
-   "title": "Karaoke Night",
-   "description": "Part of the Karaoke Night series at Devils Backbone Brewing Company.",
-   "start": "2026-11-20T18:00:00-05:00",
-   "end": "2026-11-20T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "devils-backbone-basecamp-brewpub",
-   "venueName": "Devils Backbone Basecamp and Meadows",
-   "address": "200 Mosbys Run, Roseland, VA 22967",
-   "lat": 37.87133,
-   "lng": -78.91993,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "christmas-trees-arriving-at-rockfish-valley-community-center-rockfish-valley-community-center-20",
-   "title": "Christmas Trees Arriving at Rockfish Valley Community Center",
-   "description": "",
-   "start": "2026-11-21T09:00:00-05:00",
-   "end": "2026-11-21T14:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "rockfish-valley-community-center",
-   "venueName": "Rockfish Valley Community Center",
-   "address": "190 Rockfish School Ln, Afton, VA 22920",
-   "lat": 37.92229,
-   "lng": -78.84227,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-craft-show-at-rockfish-valley-volunteer-fire-departm-rockfish-valley-volunteer-fire-resc",
-   "title": "Holiday Craft Show at Rockfish Valley Volunteer Fire Department",
-   "description": "",
-   "start": "2026-11-21T09:00:00-05:00",
-   "end": "2026-11-21T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "rockfish-valley-volunteer-fire-rescue",
-   "venueName": "Rockfish Valley Volunteer Fire & Rescue",
-   "address": "11000 Rockfish Valley Hwy, Afton, VA 22920",
-   "lat": 37.99273,
-   "lng": -78.83546,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "annual-community-wreath-display-at-rockfish-valley-community-rockfish-valley-community-center-20",
-   "title": "Annual Community Wreath Display at Rockfish Valley Community Center",
-   "description": "",
-   "start": "2026-11-21T09:00:00-05:00",
-   "end": "2026-11-21T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "rockfish-valley-community-center",
-   "venueName": "Rockfish Valley Community Center",
-   "address": "190 Rockfish School Ln, Afton, VA 22920",
-   "lat": 37.92229,
-   "lng": -78.84227,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "farmers-market-at-ix-ix-art-park-2026-11-21",
-   "legacyId": "farmers-market-at-ix-forwarded-2026-11-21",
-   "title": "Farmers Market at IX",
-   "description": "Winter market with produce, pantry goods and makers under cover, running all season.",
-   "start": "2026-11-21T09:00:00-05:00",
-   "end": "2026-11-21T13:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "IX Art Park",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "craft-sublime-artisan-fair-basic-city-beer-co-2026-11-21",
-   "title": "Craft Sublime Artisan Fair",
-   "description": "Free, family-friendly holiday market of local artisans selling handmade jewelry, pottery, textiles, woodwork, original art, prints, photography and gourmet treats. Vendor inquiries: craftsublimearts@basiccitybeer.com.",
-   "start": "2026-11-21T11:00:00-05:00",
-   "end": "2026-11-21T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "basic-city-beer-co",
-   "venueName": "The Foundry at Basic City Beer Co",
-   "address": "",
-   "lat": 38.06364,
-   "lng": -78.87324,
-   "categories": [
-    "family",
-    "festival",
-    "market",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "three-notch-d-brewery-distillery-craft-kitchen-nelson-county-three-notch-d-nellysford-2026-11-21",
-   "title": "Three Notch'd Brewery, Distillery, & Craft Kitchen - Nelson County",
-   "description": "",
-   "start": "2026-11-21T11:00:00-05:00",
-   "end": "2026-11-21T14:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "three-notch-d-nellysford",
-   "venueName": "Three Notch'd Brewery, Distillery & Craft Kitchen - Nelson County",
-   "address": "2461 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.88746,
-   "lng": -78.88007,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "beer-and-grilled-cheese-pairing-at-wildman-dan-brewery-wildmandan-brewery-2026-11-21",
-   "title": "Beer and Grilled Cheese Pairing at Wildman Dan Brewery",
-   "description": "",
-   "start": "2026-11-21T11:30:00-05:00",
-   "end": "2026-11-21T22:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "wildmandan-brewery",
-   "venueName": "WildManDan Brewery",
-   "address": "279 Avon Rd, Afton, VA 22920",
-   "lat": 37.98598,
-   "lng": -78.83759,
-   "categories": [
-    "beer-cider",
-    "food"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-tastings-weekend-chiles-peach-orchard-2026-11-21",
-   "title": "Holiday Tastings Weekend",
-   "description": "Sample desserts, treats and jarred goods, and pick up holiday gift baskets. Thanksgiving apple pie and bakery orders can be reserved until the 11/23 deadline.",
-   "start": "2026-11-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "chiles-peach-orchard",
-   "venueName": "Chiles Peach Orchard",
-   "address": "",
-   "lat": 38.06704,
-   "lng": -78.74595,
-   "categories": [
-    "family"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "outdoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-21",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "charlottesville-holiday-market-water-street-2026-11-21",
-   "legacyId": "charlottesville-holiday-market-forwarded-2026-11-21",
-   "title": "Charlottesville Holiday Market",
-   "description": "More than 100 makers downtown with gifts, food and local finds every Saturday through the holidays.",
-   "start": "2026-11-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Water Street",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "brims-vino-hat-workshop-at-hazy-mountain-hazy-mountain-vineyards-brewery-2026-11-21",
-   "title": "Brims & Vino Hat Workshop at Hazy Mountain",
-   "description": "",
-   "start": "2026-11-21T13:00:00-05:00",
-   "end": "2026-11-21T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "hazy-mountain-vineyards-brewery",
-   "venueName": "Hazy Mountain Vineyards",
-   "address": "",
-   "lat": 38.0188,
-   "lng": -78.8091,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-at-afton-mountain-vineyards-afton-mountain-vineyards-2026-11-21",
-   "title": "Live Music at Afton Mountain Vineyards",
-   "description": "",
-   "start": "2026-11-21T13:00:00-05:00",
-   "end": "2026-11-21T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "afton-mountain-vineyards",
-   "venueName": "Afton Mountain Vineyards",
-   "address": "234 Vineyard Ln, Afton, VA 22920",
-   "lat": 38.00966,
-   "lng": -78.85512,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-michael-bergamo-afton-mountain-vineyards-2026-11-21",
-   "title": "Live Music: Michael Bergamo",
-   "description": "Tasting Room Open 11-6PM",
-   "start": "2026-11-21T13:00:00-05:00",
-   "end": "2026-11-21T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "afton-mountain-vineyards",
-   "venueName": "Afton Mountain Vineyards",
-   "address": "234 Vineyard Lane, Afton, VA, 22920",
-   "lat": 38.00966,
-   "lng": -78.85512,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "afton-mountain",
-     "name": "Afton Mountain Vineyards",
-     "url": "https://www.aftonmountainvineyards.com/event/live-music-michael-bergamo-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.9,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "genealogy-with-ai-learn-to-research-your-family-tree-the-nelson-center-2026-11-21",
-   "legacyId": "genealogy-with-ai-learn-to-research-your-family-tree-forwarded-2026-11-21",
-   "title": "Genealogy With AI - Learn to Research Your Family Tree",
-   "description": "",
-   "start": "2026-11-21T13:00:00-05:00",
-   "end": "2026-11-21T14:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "The Nelson Center",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "family"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-at-brewing-tree-beer-company-brewing-tree-beer-co-2026-11-21",
-   "title": "Live Music at Brewing Tree Beer Company",
-   "description": "",
-   "start": "2026-11-21T14:00:00-05:00",
-   "end": "2026-11-21T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-jon-spear-brewing-tree-beer-co-2026-11-21",
-   "title": "Live Music: Jon Spear",
-   "description": "",
-   "start": "2026-11-21T14:00:00-05:00",
-   "end": "2026-11-21T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "christmas-at-the-park-rockfish-valley-ruritan-park-2026-11-21",
-   "legacyId": "christmas-at-the-park-forwarded-2026-11-21",
-   "title": "Christmas at the Park",
-   "description": "",
-   "start": "2026-11-21T14:00:00-05:00",
-   "end": "2026-11-21T18:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Rockfish Valley Ruritan Park",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-kurt-crandall-starr-hill-brewery-2026-11-21",
-   "title": "Live music: Kurt Crandall",
-   "description": "Part of Starr Hill Brewery Crozet's November live music lineup.",
-   "start": "2026-11-21T17:00:00-05:00",
-   "end": "2026-11-21T19:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "starr-hill-brewery",
-   "venueName": "Starr Hill Brewery",
-   "address": "5391 Three Notched Rd, Crozet, VA 22932",
-   "lat": 38.06929,
-   "lng": -78.68758,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-joel-streeter-chad-page-glass-house-winery-brewery-2026-11-21",
-   "legacyId": "live-music-joel-streeter-chad-page-forwarded-2026-11-21",
-   "title": "Live music: Joel Streeter & Chad Page",
-   "description": "Joel Streeter and Chad Page of Boxed Lunch play live. TJJ Island Catering food truck on site.",
-   "start": "2026-11-21T17:00:00-05:00",
-   "end": "2026-11-21T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Glass House Winery & Brewery",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "music",
-    "food"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "dinner-and-live-music-at-basic-necessities-basic-necessities-2026-11-21",
-   "title": "Dinner and Live Music at Basic Necessities",
-   "description": "",
-   "start": "2026-11-21T17:30:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "basic-necessities",
-   "venueName": "Basic Necessities",
-   "address": "2226 Rockfish Valley Highway Nellysford, VA 22958",
-   "lat": 37.88692,
-   "lng": -78.88358,
-   "categories": [
-    "music",
-    "food"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-at-wood-ridge-farm-brewery-wood-ridge-farm-brewery-2026-11-21",
-   "title": "Live Music at Wood Ridge Farm Brewery",
-   "description": "",
-   "start": "2026-11-21T19:00:00-05:00",
-   "end": "2026-11-21T22:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "wood-ridge-farm-brewery",
-   "venueName": "Wood Ridge Farm Brewery",
-   "address": "",
-   "lat": 37.84028,
-   "lng": -78.82369,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "three-notch-d-brewery-distillery-craft-kitchen-nelson-county-three-notch-d-nellysford-2026-11-22",
-   "title": "Three Notch'd Brewery, Distillery, & Craft Kitchen - Nelson County",
-   "description": "",
-   "start": "2026-11-22T11:00:00-05:00",
-   "end": "2026-11-22T14:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "three-notch-d-nellysford",
-   "venueName": "Three Notch'd Brewery, Distillery & Craft Kitchen - Nelson County",
-   "address": "2461 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.88746,
-   "lng": -78.88007,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-brunch-at-blue-mountain-barrel-house-blue-mountain-barrel-house-2026-11-22",
-   "title": "Sunday Brunch at Blue Mountain Barrel House",
-   "description": "",
-   "start": "2026-11-22T11:00:00-05:00",
-   "end": "2026-11-22T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "blue-mountain-barrel-house",
-   "venueName": "Blue Mountain Barrel House",
-   "address": "",
-   "lat": 37.71026,
-   "lng": -78.94369,
-   "categories": [
-    "food",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "giving-thanks-market-at-hazy-mountain-hazy-mountain-vineyards-brewery-2026-11-22",
-   "title": "Giving Thanks Market at Hazy Mountain",
-   "description": "",
-   "start": "2026-11-22T11:00:00-05:00",
-   "end": "2026-11-22T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "hazy-mountain-vineyards-brewery",
-   "venueName": "Hazy Mountain Vineyards",
-   "address": "",
-   "lat": 38.0188,
-   "lng": -78.8091,
-   "categories": [
-    "market",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-brunch-brewing-tree-beer-co-2026-11-22",
-   "title": "Sunday Brunch",
-   "description": "Brunch every Sunday from 11 to 3: a Bloody Mary bar, mimosas, avocado toast with a poached egg, egg sandwiches and fresh baked goods from the Scratch Kitchen.",
-   "start": "2026-11-22T11:00:00-05:00",
-   "end": "2026-11-22T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "food",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "crafts-and-cider-sundays-bryant-s-cider-brewery-2026-11-22",
-   "title": "Crafts and Cider Sundays",
-   "description": "",
-   "start": "2026-11-22T12:00:00-05:00",
-   "end": "2026-11-22T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "bryant-s-cider-brewery",
-   "venueName": "Bryant's Small Batch",
-   "address": "3224 East Branch Loop, Roseland, VA 22967",
-   "lat": 37.79604,
-   "lng": -78.94227,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-fun-day-at-wood-ridge-farm-wood-ridge-farm-brewery-2026-11-22",
-   "title": "Sunday Fun Day at Wood Ridge Farm",
-   "description": "",
-   "start": "2026-11-22T12:00:00-05:00",
-   "end": "2026-11-22T21:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "wood-ridge-farm-brewery",
-   "venueName": "Wood Ridge Farm Brewery",
-   "address": "",
-   "lat": 37.84028,
-   "lng": -78.82369,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-tastings-weekend-chiles-peach-orchard-2026-11-22",
-   "title": "Holiday Tastings Weekend",
-   "description": "Sample desserts, treats and jarred goods, and pick up holiday gift baskets. Thanksgiving apple pie and bakery orders can be reserved until the 11/23 deadline.",
-   "start": "2026-11-22T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "chiles-peach-orchard",
-   "venueName": "Chiles Peach Orchard",
-   "address": "",
-   "lat": 38.06704,
-   "lng": -78.74595,
-   "categories": [
-    "family"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "outdoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-22",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-22T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "open-mic-unplugged-in-the-round-outback-brewhouse-2026-11-22",
-   "title": "Open Mic - Unplugged - In the Round",
-   "description": "",
-   "start": "2026-11-22T14:00:00-05:00",
-   "end": "2026-11-22T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "outback-brewhouse",
-   "venueName": "Outback Brewhouse",
-   "address": "7995 Thomas Nelson Hwy, Lovingston, VA 22949",
-   "lat": 37.74536,
-   "lng": -78.88498,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-silverstone-pro-re-nata-brewery-2026-11-22",
-   "title": "Live music: Silverstone",
-   "description": "Silverstone plays live at Pro Re Nata. The post also says \"SPLAT opens at 3 PM.\"",
-   "start": "2026-11-22T16:00:00-05:00",
-   "end": "2026-11-22T18:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "pro-re-nata-brewery",
-   "venueName": "Pro Re Nata Brewpub & Music Hall",
-   "address": "",
-   "lat": 38.04873,
-   "lng": -78.71421,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-afternoon-jazz-with-the-maddy-curtis-trio-and-will-ev-the-batesville-market-2026-11-22",
-   "legacyId": "sunday-afternoon-jazz-with-the-maddy-curtis-trio-and-will-ev-forwarded-2026-11-22",
-   "title": "Sunday Afternoon Jazz with The Maddy Curtis Trio and Will Evans",
-   "description": "Live jazz from The Maddy Curtis Trio and Will Evans. Tickets can be preordered on the Batesville Market website.",
-   "start": "2026-11-22T16:00:00-05:00",
-   "end": "2026-11-22T18:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "The Batesville Market",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "music",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-23",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-23T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-24",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-24T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-25",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-25T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-25",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-25T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "wine-wednesday-king-family-vineyards-2026-11-25",
-   "title": "Wine Wednesday",
-   "description": "Break up the midweek monotony and join us as we keep the tasting room open until 8:30pm every Wednesday! Unwind with a rotating lineup of local food trucks serving from 4:00–7:30pm, then put your knowledge to the test at trivia in the pavilion starting at 6:00pm – with King Family Vineyards gift cards up for grabs. Our…",
-   "start": "2026-11-25T16:30:00-05:00",
-   "end": "2026-11-25T20:30:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "king-family-vineyards",
-   "venueName": "King Family Vineyards",
-   "address": "6550 Roseland Farm, Crozet, 22932",
-   "lat": 38.06163,
-   "lng": -78.72789,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "king-family",
-     "name": "King Family Vineyards",
-     "url": "https://kingfamilyvineyards.com/event/wine-wednesday/2026-11-25/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.9,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-26",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-26T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-26",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-26T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "wintergreen-ski-patrol-winter-sale-pro-re-nata-brewery-2026-11-27",
-   "title": "Wintergreen Ski Patrol Winter Sale",
-   "description": "Wintergreen Ski Patrol's annual consignment sale (formerly the ski swap). Buy or sell new and used skis, snowboards, bindings, boots and winter apparel.",
-   "start": "2026-11-27T10:00:00-05:00",
-   "end": "2026-11-27T13:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "pro-re-nata-brewery",
-   "venueName": "Pro Re Nata Brewery",
-   "address": "",
-   "lat": 38.04873,
-   "lng": -78.71421,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "soft-opening-thanksgiving-weekend-at-the-roost-the-roost-farm-shop-2026-11-27",
-   "title": "Soft Opening Thanksgiving Weekend at The Roost",
-   "description": "Soft opening with Virginia and international wines from self-serve wine taps, holiday gifts from local makers, a gourmet market, prepared food, and creekside picnic tables.",
-   "start": "2026-11-27T10:00:00-05:00",
-   "end": "2026-11-27T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "the-roost-farm-shop",
-   "venueName": "The Roost",
-   "address": "4202 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.90442,
-   "lng": -78.8546,
-   "categories": [
-    "wine",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-27",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-27T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-27",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-27T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "black-friday-at-brewing-tree-brewing-tree-beer-co-2026-11-27",
-   "title": "Black Friday at Brewing Tree",
-   "description": "Oyster Catcher Sea Farms is here from 12 to 5 PM, or until the oysters sell out. The Loya Brothers play the beer garden from 2 to 5 PM. The Friday Singer Songwriter Showcase opens at 5:30 PM and runs to close. And the Christmas lights switch on.",
-   "start": "2026-11-27T12:00:00-05:00",
-   "end": "2026-11-27T21:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "warren-miller-movie-days-off-pro-re-nata-brewery-2026-11-27",
-   "title": "Warren Miller Movie: Days Off",
-   "description": "Screening of Warren Miller's 77th annual ski film as part of Wintergreen Ski Patrol's Kickoff Party. Each movie ticket includes a raffle ticket for prizes such as skis, snowboards, tune-ups and gift cards.",
-   "start": "2026-11-27T14:00:00-05:00",
-   "end": "2026-11-27T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "pro-re-nata-brewery",
-   "venueName": "Pro Re Nata Brewery",
-   "address": "",
-   "lat": 38.04873,
-   "lng": -78.71421,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-the-loya-brothers-brewing-tree-beer-co-2026-11-27",
-   "title": "Live Music: The Loya Brothers",
-   "description": "",
-   "start": "2026-11-27T14:00:00-05:00",
-   "end": "2026-11-27T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-kickoff-party-santa-is-coming-to-belties-belties-2026-11-27",
-   "title": "Holiday Kickoff Party: Santa Is Coming to Belties",
-   "description": "Bring the kids to meet Santa and Mrs. Claus for photos. The evening also has new holiday drinks, live music and a tree lighting.",
-   "start": "2026-11-27T17:00:00-05:00",
-   "end": "2026-11-27T19:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "belties",
-   "venueName": "Belties Farm Cafe",
-   "address": "2884 Rockfish Valley Highway Nellysford, VA 22958",
-   "lat": 37.89012,
-   "lng": -78.87334,
-   "categories": [
-    "music",
-    "family"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "soft-opening-thanksgiving-weekend-at-the-roost-the-roost-farm-shop-2026-11-28",
-   "title": "Soft Opening Thanksgiving Weekend at The Roost",
-   "description": "Soft opening with Virginia and international wines from self-serve wine taps, holiday gifts from local makers, a gourmet market, prepared food, and creekside picnic tables.",
-   "start": "2026-11-28T10:00:00-05:00",
-   "end": "2026-11-28T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "the-roost-farm-shop",
-   "venueName": "The Roost",
-   "address": "4202 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.90442,
-   "lng": -78.8546,
-   "categories": [
-    "wine",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "the-toader-race-for-the-underachiever-blue-toad-hard-cider-2026-11-28",
-   "legacyId": "the-toader-race-for-the-underachiever-forwarded-2026-11-28",
-   "title": "The Toader: Race for the Underachiever",
-   "description": "A not-so-challenging 1.51 km Small Business Saturday race with pitstops for Into the Orchard Hard Cider, an apple cider donut and Off the Griddle bacon. Tickets at https://aftontickets.com/Toader include a custom Toader T-shirt, sweatbands, a pint of cider, a donut and bacon.",
-   "start": "2026-11-28T10:00:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Blue Toad Hard Cider",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "beer-cider",
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.7,
-   "flags": [
-    "venue not matched",
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "friends-of-greenwood-artisan-market-greenwood-grocery-2026-11-28",
-   "title": "Friends of Greenwood Artisan Market",
-   "description": "Local makers selling textiles, pottery, jewelry, art, woodwork, weavings, kitchen tools and beeswax candles, with sandwiches available. The line-up of artists may change from day to day.",
-   "start": "2026-11-28T11:00:00-05:00",
-   "end": "2026-11-28T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "greenwood-grocery",
-   "venueName": "Greenwood Grocery",
-   "address": "",
-   "lat": 38.04132,
-   "lng": -78.73237,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-28",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-28T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-28",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-28T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "barracks-road-holiday-parade-barracks-road-shopping-center-2026-11-28",
-   "legacyId": "barracks-road-holiday-parade-forwarded-2026-11-28",
-   "title": "Barracks Road Holiday Parade",
-   "description": "The shopping center's annual holiday parade through the shops, kicking off the holiday weekend.",
-   "start": "2026-11-28T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Barracks Road Shopping Center",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "festival"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-nicholas-darden-afton-mountain-vineyards-2026-11-28",
-   "title": "Live Music: Nicholas Darden",
-   "description": "Tasting Room Open 11-6PM",
-   "start": "2026-11-28T13:00:00-05:00",
-   "end": "2026-11-28T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "afton-mountain-vineyards",
-   "venueName": "Afton Mountain Vineyards",
-   "address": "234 Vineyard Lane, Afton, VA, 22920",
-   "lat": 38.00966,
-   "lng": -78.85512,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "afton-mountain",
-     "name": "Afton Mountain Vineyards",
-     "url": "https://www.aftonmountainvineyards.com/event/live-music-nicholas-darden-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.9,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-bryan-horowitz-brewing-tree-beer-co-2026-11-28",
-   "title": "Live Music: Bryan Horowitz",
-   "description": "",
-   "start": "2026-11-28T14:00:00-05:00",
-   "end": "2026-11-28T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "meet-the-nutcracker-characters-with-shenandoah-civic-dance-c-veritas-vineyard-and-winery-2026-11",
-   "title": "Meet the Nutcracker Characters with Shenandoah Civic Dance Company",
-   "description": "A chance to meet characters from The Nutcracker, presented with Shenandoah Civic Dance Company.",
-   "start": "2026-11-28T18:30:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "karaoke-night-starr-hill-brewery-2026-11-28",
-   "title": "Karaoke Night",
-   "description": "Part of Starr Hill Brewery Crozet's November live music lineup.",
-   "start": "2026-11-28T19:00:00-05:00",
-   "end": "2026-11-28T22:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "starr-hill-brewery",
-   "venueName": "Starr Hill Brewery",
-   "address": "5391 Three Notched Rd, Crozet, VA 22932",
-   "lat": 38.06929,
-   "lng": -78.68758,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "soft-opening-thanksgiving-weekend-at-the-roost-the-roost-farm-shop-2026-11-29",
-   "title": "Soft Opening Thanksgiving Weekend at The Roost",
-   "description": "Soft opening with Virginia and international wines from self-serve wine taps, holiday gifts from local makers, a gourmet market, prepared food, and creekside picnic tables.",
-   "start": "2026-11-29T11:00:00-05:00",
-   "end": "2026-11-29T18:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "the-roost-farm-shop",
-   "venueName": "The Roost",
-   "address": "4202 Rockfish Valley Hwy, Nellysford, VA 22958",
-   "lat": 37.90442,
-   "lng": -78.8546,
-   "categories": [
-    "wine",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "friends-of-greenwood-artisan-market-greenwood-grocery-2026-11-29",
-   "title": "Friends of Greenwood Artisan Market",
-   "description": "Local makers selling textiles, pottery, jewelry, art, woodwork, weavings, kitchen tools and beeswax candles, with sandwiches available. The line-up of artists may change from day to day.",
-   "start": "2026-11-29T11:00:00-05:00",
-   "end": "2026-11-29T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "greenwood-grocery",
-   "venueName": "Greenwood Grocery",
-   "address": "",
-   "lat": 38.04132,
-   "lng": -78.73237,
-   "categories": [
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-brunch-brewing-tree-beer-co-2026-11-29",
-   "title": "Sunday Brunch",
-   "description": "Brunch every Sunday from 11 to 3: a Bloody Mary bar, mimosas, avocado toast with a poached egg, egg sandwiches and fresh baked goods from the Scratch Kitchen.",
-   "start": "2026-11-29T11:00:00-05:00",
-   "end": "2026-11-29T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "food",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-29",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-29T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-29",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-29T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-11-30",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-11-30T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-11-30",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-11-30T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-01",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-01",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-01T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-02",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-02T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-02",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-02T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "steal-the-ornament-ugly-sweater-party-blue-mountain-brewery-2026-12-03",
-   "title": "Steal the Ornament & Ugly Sweater Party",
-   "description": "The first 500 guests get a free die-cast metal Blue Mountain sweater ornament with any draft purchase, limit one per customer. Guests wearing an ugly sweater appear to be entered into a drawing for Blue Mountain gift cards.",
-   "start": "2026-12-03T11:00:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "blue-mountain-brewery",
-   "venueName": "Blue Mountain Brewery",
-   "address": "9519 Critzers Shop Rd, Afton, VA 22920",
-   "lat": 38.0161,
-   "lng": -78.82247,
-   "categories": [
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-03",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-03T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-03",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-03T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "meritage-vertical-tasting-king-family-vineyards-2026-12-03",
-   "title": "Meritage Vertical Tasting",
-   "description": "A guided vertical tasting of the Governor's Cup-winning Meritage (2009, 2013, 2017 and 2023 vintages) plus a preview of the unreleased 2024, led by winemaker Matthieu Finot. Spots are limited and tickets must be purchased.",
-   "start": "2026-12-03T18:00:00-05:00",
-   "end": "2026-12-03T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "king-family-vineyards",
-   "venueName": "King Family Vineyards",
-   "address": "6550 Roseland Farm, Crozet, VA 22932",
-   "lat": 38.06163,
-   "lng": -78.72789,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    },
-    {
-     "id": "king-family",
-     "name": "King Family Vineyards",
-     "url": "https://kingfamilyvineyards.com/event/meritage-vertical-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 1,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-04",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-04T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-04",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-04T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "celebrate-the-season-holiday-gathering-at-glass-hollow-studi-glass-hollow-studios-2026-12-04",
-   "title": "Celebrate the Season: Holiday Gathering at Glass Hollow Studios",
-   "description": "An intimate holiday gathering with wine from Septenary Winery, live music from Annie Savage, and glassblowing demonstrations.",
-   "start": "2026-12-04T17:00:00-05:00",
-   "end": "2026-12-04T20:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "glass-hollow-studios",
-   "venueName": "Glass Hollow Studios",
-   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
-   "lat": 37.96629,
-   "lng": -78.8346,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-carols-with-schola-cantorum-of-waynesboro-veritas-vineyard-and-winery-2026-12-04",
-   "title": "Holiday Carols with Schola Cantorum of Waynesboro",
-   "description": "Part of Veritas's Illuminated nights holiday series.",
-   "start": "2026-12-04T18:00:00-05:00",
-   "end": null,
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [
-    "no end time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-shiny-metal-boxes-the-music-of-the-police-sting-pro-re-nata-brewery-2026-12-04",
-   "title": "Live music: Shiny Metal Boxes – The Music of The Police & Sting",
-   "description": "A tribute to The Police and Sting. $10 door cover, with PRN beer and food available; come early for a good seat.",
-   "start": "2026-12-04T19:00:00-05:00",
-   "end": "2026-12-04T22:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "pro-re-nata-brewery",
-   "venueName": "Pro Re Nata Brew Pub & Music Hall, Crozet, VA",
-   "address": "",
-   "lat": 38.04873,
-   "lng": -78.71421,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "holiday-open-house-rockfish-gap-country-store-2026-12-05",
-   "title": "Holiday Open House",
-   "description": "",
-   "start": "2026-12-05T10:00:00-05:00",
-   "end": "2026-12-05T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "rockfish-gap-country-store",
-   "venueName": "Rockfish Gap Country Store",
-   "address": "",
-   "lat": 38.03059,
-   "lng": -78.80841,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "wreath-making-workshop-i-king-family-vineyards-2026-12-05",
-   "title": "Wreath-Making Workshop I",
-   "description": "A hands-on holiday wreath workshop with Holly Clouse, using fresh greenery and grapevines from the vineyard. Supplies and a glass of wine are included; tickets are required.",
-   "start": "2026-12-05T10:30:00-05:00",
-   "end": "2026-12-05T12:30:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "king-family-vineyards",
-   "venueName": "King Family Vineyards",
-   "address": "6550 Roseland Farm, Crozet, VA 22932",
-   "lat": 38.06163,
-   "lng": -78.72789,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    },
-    {
-     "id": "king-family",
-     "name": "King Family Vineyards",
-     "url": "https://kingfamilyvineyards.com/event/wreath-making-workshop/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 1,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "crozet-winter-brews-booze-festival-crozet-park-2026-12-05",
-   "title": "Crozet Winter Brews & Booze Festival",
-   "description": "Food court features The Batesville Market, Blue Ridge Fizz, Mr Dawg, Mama Jackie's, Canelo's Burritos and Twisted Provisions. Details at www.crozetbeerfest.com.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": "2026-12-05T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "crozet-park",
-   "venueName": "Crozet Park",
-   "address": "Crozet, VA",
-   "lat": 38.06435,
-   "lng": -78.69413,
-   "categories": [
-    "beer-cider",
-    "festival",
-    "market",
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-05",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "grand-illumination-charlottesville-downtown-mall-2026-12-05",
-   "title": "Grand Illumination",
-   "description": "The downtown tree lighting on East Main Street, with music and cocoa.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "charlottesville-downtown-mall",
-   "venueName": "Downtown Mall",
-   "address": "",
-   "lat": 38.03033,
-   "lng": -78.48001,
-   "categories": [
-    "music"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-05",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "holiday-market-knight-s-gambit-vineyard-2026-12-05",
-   "legacyId": "holiday-market-forwarded-2026-12-05",
-   "title": "Holiday Market",
-   "description": "Kids crafts, vendors, live music and more. Food from the Hog and Hooch food truck and Nothing Bundt Cakes.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": "2026-12-05T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "music",
-    "food",
-    "family",
-    "market"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.75,
-   "flags": [
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-05",
-   "legacyId": "the-north-pole-express-forwarded-2026-12-05",
-   "title": "The North Pole Express",
-   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "lighting-of-the-lawn-uva-lawn-2026-12-05",
-   "legacyId": "lighting-of-the-lawn-forwarded-2026-12-05",
-   "title": "Lighting of the Lawn",
-   "description": "UVA's tradition of filling the Lawn with lights and music.",
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "UVA Lawn",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [
-    "music"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "live-music-moon-glow-afton-mountain-vineyards-2026-12-05",
-   "title": "Live Music: Moon Glow",
-   "description": "Tasting Room Open 11-6PM",
-   "start": "2026-12-05T13:00:00-05:00",
-   "end": "2026-12-05T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "afton-mountain-vineyards",
-   "venueName": "Afton Mountain Vineyards",
-   "address": "234 Vineyard Lane, Afton, VA, 22920",
-   "lat": 38.00966,
-   "lng": -78.85512,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "afton-mountain",
-     "name": "Afton Mountain Vineyards",
-     "url": "https://www.aftonmountainvineyards.com/event/live-music-moon-glow-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.9,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "live-music-dara-james-brewing-tree-beer-co-2026-12-05",
-   "title": "Live Music: Dara James",
-   "description": "",
-   "start": "2026-12-05T14:00:00-05:00",
-   "end": "2026-12-05T17:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "music",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "carriage-house-christmas-king-family-vineyards-2026-12-06",
-   "title": "Carriage House Christmas",
-   "description": "An annual holiday market in the Carriage House with over fifty Virginia vendors, local food trucks, carolers and a visit from the North Pole for kids.",
-   "start": "2026-12-06T10:00:00-05:00",
-   "end": "2026-12-06T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "king-family-vineyards",
-   "venueName": "King Family Vineyards",
-   "address": "6550 Roseland Farm, Crozet, VA 22932",
-   "lat": 38.06163,
-   "lng": -78.72789,
-   "categories": [
-    "family",
-    "market",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    },
-    {
-     "id": "king-family",
-     "name": "King Family Vineyards",
-     "url": "https://kingfamilyvineyards.com/event/carriage-house-christmas/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 1,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "sunday-brunch-brewing-tree-beer-co-2026-12-06",
-   "title": "Sunday Brunch",
-   "description": "Brunch every Sunday from 11 to 3: a Bloody Mary bar, mimosas, avocado toast with a poached egg, egg sandwiches and fresh baked goods from the Scratch Kitchen.",
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "brewing-tree-beer-co",
-   "venueName": "Brewing Tree Beer Company",
-   "address": "9278 Rockfish Valley Hwy, Afton, VA, 22920",
-   "lat": 37.96799,
-   "lng": -78.83467,
-   "categories": [
-    "food",
-    "beer-cider"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "brewing-tree",
-     "name": "Brewing Tree Beer Co",
-     "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.8,
-   "flags": [],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-06",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-06",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-06",
-   "legacyId": "the-north-pole-express-forwarded-2026-12-06",
-   "title": "The North Pole Express",
-   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-07",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-07T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-07",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-07T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-08",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyards, Afton",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "ownerPick": true
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-08",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-08T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "ownerPick": true
-  },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-09",
    "title": "Veritas Illuminated",
@@ -3851,7 +27,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -3889,7 +65,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -3927,7 +103,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -3938,6 +114,39 @@
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
    "ownerPick": true
+  },
+  {
+   "id": "a-christmas-carol-live-arts-2026-12-10",
+   "title": "A Christmas Carol",
+   "description": "Runs December 10th through 20th.",
+   "start": "2026-12-10T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "live-arts",
+   "venueName": "Live Arts",
+   "address": "123 Water Street East, Charlottesville, VA 22902",
+   "lat": 38.02993,
+   "lng": -78.48118,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-10",
@@ -3965,7 +174,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4003,7 +212,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4014,6 +223,75 @@
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
    "ownerPick": true
+  },
+  {
+   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-11",
+   "title": "Make a Glass Ornament class",
+   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
+   "start": "2026-12-11T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "glass-hollow-studios",
+   "venueName": "Glass Hollow Studio & Gallery",
+   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
+   "lat": 37.96629,
+   "lng": -78.8346,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "seafood-night-wood-ridge-farm-brewery-2026-12-11",
+   "title": "Seafood Night",
+   "description": "Five-course candlelit dinner with smoked trout dip, Caesar salad, crab linguini, wood-grilled salmon and lemon cake. Seats are limited; RSVP by emailing matt@woodridgefarmva.com.",
+   "start": "2026-12-11T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wood-ridge-farm-brewery",
+   "venueName": "Wood Ridge Farm Winery",
+   "address": "",
+   "lat": 37.84028,
+   "lng": -78.82369,
+   "categories": [
+    "food",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-11",
@@ -4041,7 +319,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4052,6 +330,79 @@
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
    "ownerPick": true
+  },
+  {
+   "id": "holiday-open-house-and-winter-market-james-madison-s-montpelier-2026-12-11",
+   "legacyId": "holiday-open-house-and-winter-market-forwarded-2026-12-11",
+   "title": "Holiday Open House and Winter Market",
+   "description": "",
+   "start": "2026-12-11T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "James Madison's Montpelier",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "categories": [
+    "market"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.6,
+   "flags": [
+    "no start time",
+    "venue not matched"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-12",
+   "legacyId": "charlottesville-city-holiday-market-forwarded-2026-12-12",
+   "title": "Charlottesville City Holiday Market",
+   "description": "Local vendors, handmade goods and seasonal finds. Held Saturdays from November 28 through December 19.",
+   "start": "2026-12-12T09:00:00-05:00",
+   "end": "2026-12-12T13:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "City Holiday Market on Water Street",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "categories": [
+    "market"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.7,
+   "flags": [
+    "venue not matched"
+   ],
+   "status": "published"
   },
   {
    "id": "wreath-making-workshop-ii-king-family-vineyards-2026-12-12",
@@ -4079,17 +430,52 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     },
     {
      "id": "king-family",
      "name": "King Family Vineyards",
      "url": "https://kingfamilyvineyards.com/event/wreath-making-workshop-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 1,
    "flags": [],
+   "status": "published"
+  },
+  {
+   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-12",
+   "title": "The North Pole Express",
+   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
+   "start": "2026-12-12T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "knight-s-gambit-vineyard",
+   "venueName": "Knight's Gambit Vineyard",
+   "address": "218 Knole Farm Lane, Charlottesville, VA 22901",
+   "lat": 38.09547,
+   "lng": -78.61931,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
    "status": "published"
   },
   {
@@ -4118,7 +504,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4158,7 +544,73 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-12",
+   "title": "Make a Glass Ornament class",
+   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
+   "start": "2026-12-12T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "glass-hollow-studios",
+   "venueName": "Glass Hollow Studio & Gallery",
+   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
+   "lat": 37.96629,
+   "lng": -78.8346,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "michie-tavern-s-42nd-annual-yuletide-dinners-michie-tavern-2026-12-12",
+   "title": "Michie Tavern's 42nd Annual Yuletide Dinners",
+   "description": "",
+   "start": "2026-12-12T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "michie-tavern",
+   "venueName": "Michie Tavern",
+   "address": "",
+   "lat": 38.00867,
+   "lng": -78.46378,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4193,7 +645,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4206,16 +658,16 @@
    "ownerPick": true
   },
   {
-   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-12",
-   "legacyId": "the-north-pole-express-forwarded-2026-12-12",
-   "title": "The North Pole Express",
-   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
+   "id": "holiday-open-house-the-nature-foundation-at-wintergreen-2026-12-12",
+   "legacyId": "holiday-open-house-forwarded-2026-12-12",
+   "title": "Holiday Open House",
+   "description": "A seasonal open house with shopping, art, gifts and refreshments.",
    "start": "2026-12-12T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
+   "end": "2026-12-12T15:00:00-05:00",
+   "allDay": false,
    "recurrence": null,
    "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
+   "venueName": "The Nature Foundation at Wintergreen",
    "address": "",
    "lat": null,
    "lng": null,
@@ -4230,12 +682,11 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
-   "confidence": 0.6,
+   "confidence": 0.7,
    "flags": [
-    "no start time",
     "venue not matched"
    ],
    "status": "published"
@@ -4267,7 +718,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-porch-dogs-2/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.9,
@@ -4301,7 +752,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
@@ -4335,7 +786,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
@@ -4368,7 +819,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4379,6 +830,110 @@
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
    "ownerPick": true
+  },
+  {
+   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-13",
+   "title": "Make a Glass Ornament class",
+   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
+   "start": "2026-12-13T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "glass-hollow-studios",
+   "venueName": "Glass Hollow Studio & Gallery",
+   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
+   "lat": 37.96629,
+   "lng": -78.8346,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "live-music-jimmy-o-afton-mountain-vineyards-2026-12-13",
+   "title": "Live music: Jimmy O",
+   "description": "",
+   "start": "2026-12-13T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "afton-mountain-vineyards",
+   "venueName": "Afton Mountain Vineyards",
+   "address": "234 Vineyard Ln, Afton, VA 22920",
+   "lat": 38.00966,
+   "lng": -78.85512,
+   "categories": [
+    "music",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "early-mountain-holiday-party-early-mountain-2026-12-13",
+   "title": "Early Mountain Holiday Party",
+   "description": "",
+   "start": "2026-12-13T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "early-mountain",
+   "venueName": "Early Mountain",
+   "address": "Wolftown-Hood Road, Wolftown, VA 22748",
+   "lat": 38.35147,
+   "lng": -78.31389,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-13",
@@ -4406,7 +961,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4445,7 +1000,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-jingle-w-jimmy-o/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.9,
@@ -4478,7 +1033,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4516,7 +1071,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4554,7 +1109,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4592,7 +1147,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4630,7 +1185,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4668,7 +1223,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4709,7 +1264,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.95,
@@ -4742,7 +1297,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4780,7 +1335,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4818,7 +1373,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4829,6 +1384,74 @@
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
    "ownerPick": true
+  },
+  {
+   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-18",
+   "title": "Make a Glass Ornament class",
+   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
+   "start": "2026-12-18T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "glass-hollow-studios",
+   "venueName": "Glass Hollow Studio & Gallery",
+   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
+   "lat": 37.96629,
+   "lng": -78.8346,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "christmas-carols-pollak-vineyards-2026-12-18",
+   "title": "Christmas Carols",
+   "description": "",
+   "start": "2026-12-18T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "pollak-vineyards",
+   "venueName": "Pollak Vineyards",
+   "address": "330 Newtown Rd, Greenwood, VA 22943",
+   "lat": 38.03722,
+   "lng": -78.79149,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-18",
@@ -4856,7 +1479,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4894,12 +1517,83 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.95,
    "flags": [
     "no end time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-19",
+   "legacyId": "charlottesville-city-holiday-market-forwarded-2026-12-19",
+   "title": "Charlottesville City Holiday Market",
+   "description": "Local vendors, handmade goods and seasonal finds. Held Saturdays from November 28 through December 19.",
+   "start": "2026-12-19T09:00:00-05:00",
+   "end": "2026-12-19T13:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "City Holiday Market on Water Street",
+   "address": "",
+   "lat": null,
+   "lng": null,
+   "categories": [
+    "market"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.7,
+   "flags": [
+    "venue not matched"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-19",
+   "title": "The North Pole Express",
+   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
+   "start": "2026-12-19T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "knight-s-gambit-vineyard",
+   "venueName": "Knight's Gambit Vineyard",
+   "address": "218 Knole Farm Lane, Charlottesville, VA 22901",
+   "lat": 38.09547,
+   "lng": -78.61931,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
    ],
    "status": "published"
   },
@@ -4929,7 +1623,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -4968,7 +1662,40 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-19",
+   "title": "Make a Glass Ornament class",
+   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
+   "start": "2026-12-19T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "glass-hollow-studios",
+   "venueName": "Glass Hollow Studio & Gallery",
+   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
+   "lat": 37.96629,
+   "lng": -78.8346,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "indoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5003,7 +1730,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5016,16 +1743,16 @@
    "ownerPick": true
   },
   {
-   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-19",
-   "legacyId": "the-north-pole-express-forwarded-2026-12-19",
-   "title": "The North Pole Express",
-   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
+   "id": "chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19",
+   "legacyId": "chili-cook-off-fundraiser-forwarded-2026-12-19",
+   "title": "Chili Cook-Off & Fundraiser",
+   "description": "",
    "start": "2026-12-19T12:00:00-05:00",
    "end": null,
    "allDay": true,
    "recurrence": null,
    "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
+   "venueName": "Woodbrook Farm Vineyard",
    "address": "",
    "lat": null,
    "lng": null,
@@ -5040,7 +1767,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.6,
@@ -5077,7 +1804,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-shane-click/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.9,
@@ -5111,10 +1838,80 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
+   "flags": [],
+   "status": "published"
+  },
+  {
+   "id": "community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19",
+   "title": "Community Christmas Party with 3 Dudes Pickin'",
+   "description": "Santa visits 3-5pm, then live music from 3 Dudes Pickin' 5-8pm. Also a tacky sweater competition, hot chocolate bar and kids activities.",
+   "start": "2026-12-19T14:00:00-05:00",
+   "end": "2026-12-19T20:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "blue-mountain-barrel-house",
+   "venueName": "Blue Mountain Barrel House",
+   "address": "",
+   "lat": 37.71026,
+   "lng": -78.94369,
+   "categories": [
+    "music",
+    "family",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [],
+   "status": "published"
+  },
+  {
+   "id": "holiday-drone-show-king-family-vineyards-2026-12-19",
+   "title": "Holiday Drone Show",
+   "description": "Join us Saturday, December 19th, for Dig the Season, a holiday celebration hosted by Virginia 811 at King Family Vineyards! Purchase Tickets by Vehicle Here Bring the family and enjoy an evening of holiday fun featuring a drone light show at 6:00PM, food trucks, your favorite pours. This is a great opportunity to…",
+   "start": "2026-12-19T17:30:00-05:00",
+   "end": "2026-12-19T20:30:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "king-family-vineyards",
+   "venueName": "King Family Vineyards",
+   "address": "6550 Roseland Farm, Crozet, 22932",
+   "lat": 38.06163,
+   "lng": -78.72789,
+   "categories": [
+    "family",
+    "festival",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": true,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "king-family",
+     "name": "King Family Vineyards",
+     "url": "https://kingfamilyvineyards.com/event/holiday-drone-show/",
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.9,
    "flags": [],
    "status": "published"
   },
@@ -5144,7 +1941,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.95,
@@ -5180,11 +1977,46 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
+   "status": "published"
+  },
+  {
+   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-20",
+   "title": "The North Pole Express",
+   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
+   "start": "2026-12-20T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "knight-s-gambit-vineyard",
+   "venueName": "Knight's Gambit Vineyard",
+   "address": "218 Knole Farm Lane, Charlottesville, VA 22901",
+   "lat": 38.09547,
+   "lng": -78.61931,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
    "status": "published"
   },
   {
@@ -5213,7 +2045,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5224,6 +2056,42 @@
    "through": "2026-12-26",
    "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
    "ownerPick": true
+  },
+  {
+   "id": "heart-of-virginia-artisans-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20",
+   "title": "Heart of Virginia Artisans Holiday Market",
+   "description": "Holiday artisan market with the Heart of Virginia Artisans.",
+   "start": "2026-12-20T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "hazy-mountain-vineyards-brewery",
+   "venueName": "Hazy Mountain",
+   "address": "",
+   "lat": 38.0188,
+   "lng": -78.8091,
+   "categories": [
+    "market",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-20",
@@ -5251,7 +2119,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5262,41 +2130,6 @@
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
    "ownerPick": true
-  },
-  {
-   "id": "the-north-pole-express-knight-s-gambit-vineyard-2026-12-20",
-   "legacyId": "the-north-pole-express-forwarded-2026-12-20",
-   "title": "The North Pole Express",
-   "description": "A holiday Polar Express-themed event at Knight's Gambit; the image shows a Crozet Trolley.",
-   "start": "2026-12-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": null,
-   "venueName": "Knight's Gambit Vineyard",
-   "address": "",
-   "lat": null,
-   "lng": null,
-   "categories": [],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "unknown",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Sent in by the owners",
-     "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
-    }
-   ],
-   "confidence": 0.6,
-   "flags": [
-    "no start time",
-    "venue not matched"
-   ],
-   "status": "published"
   },
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-21",
@@ -5324,7 +2157,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5362,7 +2195,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5401,7 +2234,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.6,
@@ -5438,7 +2271,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5476,7 +2309,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5514,7 +2347,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5552,7 +2385,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5590,7 +2423,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5628,7 +2461,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5666,7 +2499,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5704,7 +2537,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5742,7 +2575,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5780,7 +2613,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5819,7 +2652,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-rob-midnight/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.9,
@@ -5853,7 +2686,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
@@ -5887,7 +2720,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.8,
@@ -5920,7 +2753,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5958,7 +2791,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -5996,7 +2829,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -6034,7 +2867,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -6045,6 +2878,72 @@
    "through": "2027-01-02",
    "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
    "ownerPick": true
+  },
+  {
+   "id": "new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31",
+   "title": "New Year's Eve Fireworks at Boar's Head Resort",
+   "description": "",
+   "start": "2026-12-31T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "boar-s-head-resort",
+   "venueName": "Boar's Head Resort",
+   "address": "200 Ednam Dr, Charlottesville, VA 22903",
+   "lat": 38.04883,
+   "lng": -78.54242,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
+  },
+  {
+   "id": "new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31",
+   "title": "New Year's Eve Fireworks at Wintergreen Resort",
+   "description": "",
+   "start": "2026-12-31T12:00:00-05:00",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wintergreen-resort",
+   "venueName": "Wintergreen Resort",
+   "address": "",
+   "lat": 37.91761,
+   "lng": -78.93953,
+   "categories": [],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "outdoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Sent in by the owners",
+     "url": null,
+     "lastSeen": "2026-12-10T10:50:37.112Z"
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published"
   },
   {
    "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-31",
@@ -6072,7 +2971,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -6113,7 +3012,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.6,
@@ -6150,7 +3049,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -6189,7 +3088,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.6,
@@ -6226,7 +3125,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.85,
@@ -6265,7 +3164,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.6,
@@ -6303,7 +3202,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.95,
@@ -6339,7 +3238,7 @@
      "id": "forwarded",
      "name": "Sent in by the owners",
      "url": null,
-     "lastSeen": "2026-11-19T13:11:44.444Z"
+     "lastSeen": "2026-12-10T10:50:37.112Z"
     }
    ],
    "confidence": 0.95,
