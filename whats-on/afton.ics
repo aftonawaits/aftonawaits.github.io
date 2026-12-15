@@ -3,6 +3,7 @@ VERSION:2.0
 PRODID:-//Afton Awaits//Whats on//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Things to do around Afton
+X-WR-CALDESC:Plan your weekend at aftonawaits.com/whats-on/
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
