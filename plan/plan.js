@@ -9,13 +9,16 @@
 
   // ---- a shared link ----
   var parse = function (s) { return (s || '').split(',').map(function (x) { var m = x.match(/^([ep])~(.+?)(?:~(\d+))?$/); return m ? { type: m[1] === 'e' ? 'event' : 'place', id: decodeURIComponent(m[2]), k: m[3] } : null; }).filter(Boolean); };
-  var shared = (function () { var q = new URLSearchParams(location.search), b = parse(q.get('b')); if (!b.length) return null;
+  var example = /[?&]example=1/.test(location.search) && !!root.dataset.example;
+  var shared = (function () { var q = new URLSearchParams(example ? root.dataset.example : location.search), b = parse(q.get('b')); if (!b.length) return null;
     var f = q.get('from'), z = q.get('to'), ok = A.okDay(f) && A.okDay(z) && f < z;
     b.forEach(function (x) { if (x.k != null && ok) x.on = next(f, +x.k); delete x.k; }); return { basket: b, from: ok ? f : '', to: ok ? z : '' }; })();
   var looking = false, ro = function () { return !!shared; };
   var cur = function () { return shared ? shared.basket : A.basket(); };
   var range = function (it) { if (shared) return shared.from ? [shared.from, shared.to] : A.auto(it); return A.dates(it); };
 
+  var want = '', steps = false;   // want: the day the tray is showing things for; steps: the finished guide is open again
+  var guideLink = function (a, z) { return '/whats-on/?when=dates&from=' + a + '&to=' + z; };
   var D = null, drive = null, viewed = false, mapDay = '', V = null;   // V: what is on the page now (days, placed, loose)
   var short = function (d) { return fmt(d, { weekday: 'short' }); }, long = function (d) { return fmt(d, { weekday: 'long' }); };
   var span = function (a, z) { var m = function (d) { return fmt(d, { month: 'short' }); }; return a.slice(0, 7) === z.slice(0, 7) ? m(a) + ' ' + +a.slice(8) + ' to ' + +z.slice(8) : m(a) + ' ' + +a.slice(8) + ' to ' + m(z) + ' ' + +z.slice(8); };
@@ -40,14 +43,20 @@
     if (!opts) return '';
     return '<span class="mv"><button type="button" class="mv__b" aria-haspopup="menu" aria-expanded="false" aria-label="Move ' + esc(i.name) + ' to another day">Move to…</button><ul class="mv__m" role="menu" hidden>' + opts + '</ul></span>'; };
   var item = function (i, v, time, note) { var m = D.M[i.place], meta = [i.e ? i.e.venueName : '', m != null ? m + ' min from the house' : '', note || ''].filter(Boolean).join(' · ');
-    var chips = !ro() && movable(i) && !(i.b.on && v.by[i.b.on]) && v.days.length && v.days.length <= 5 ? '<span class="pi__chips" role="group" aria-label="Put ' + esc(i.name) + ' on a day">' + v.days.filter(function (d) { return runsOn(i, d); }).map(function (d) { return '<button type="button" class="chip" data-move="' + d + '">' + esc(short(d)) + '</button>'; }).join('') + '</span>' : '';
+    var chips = !ro() && movable(i) && !(i.b.on && v.by[i.b.on]) && v.days.length && v.days.length <= 7 ? '<span class="pi__chips" role="group" aria-label="Put ' + esc(i.name) + ' on a day">' + v.days.filter(function (d) { return runsOn(i, d); }).map(function (d) { return '<button type="button" class="chip' + (d === want ? ' is-want' : '') + '" data-move="' + d + '">' + esc(short(d)) + '</button>'; }).join('') + '</span>' : '';
     return '<li class="pi" data-type="' + i.b.type + '" data-id="' + esc(i.b.id) + '"' + (!ro() && movable(i) ? ' draggable="true"' : '') + '><span class="pi__t">' + (i.n ? '<b class="pi__n" aria-hidden="true">' + i.n + '</b>' : '') + esc(time || '') + '</span><span class="pi__b"><a href="' + esc(i.url) + '">' + esc(i.name) + '</a>' + (meta ? '<small>' + esc(meta) + '</small>' : '') + chips + '</span><span class="pi__c">' + moveMenu(i, v) + (ro() ? '' : '<button type="button" class="pi__rm" data-drop aria-label="Remove ' + esc(i.name) + '">Remove</button>') + '</span></li>'; };
 
   var draw = window.aaPlanDraw = function () { if (!D) return; var v = V = layout(), r = v.r, h = '';
     $('[data-empty]', root).hidden = !!v.n || ro(); $('[data-body]', root).hidden = !v.n;
     // the shared banner
-    var sb = $('[data-shared]', root); sb.hidden = !shared; if (shared) { $('[data-shared-gone]', sb).hidden = !v.it.gone; $('[data-shared-btns]', sb).hidden = looking || !v.n; if (!v.n) $('[data-shared-msg]', sb).textContent = 'Nothing on this shared weekend is still coming up.'; }
+    var sb = $('[data-shared]', root); sb.hidden = !shared; if (shared) { $('[data-shared-gone]', sb).hidden = example || !v.it.gone; $('[data-shared-btns]', sb).hidden = example || looking || !v.n; var xb = $('[data-example-btns]', sb); xb.hidden = !example; if (example && !xb.firstChild) xb.innerHTML = '<a class="btn" href="/whats-on/">Start your own</a>'; if (example) $('[data-shared-msg]', sb).textContent = 'This is an example.'; if (!v.n && !example) $('[data-shared-msg]', sb).textContent = 'Nothing on this shared weekend is still coming up.'; }
     if (!v.n) return;
+    // the three steps, and the way back to the guide with the dates kept
+    var S = A.read(), gd = $('[data-guide]', root), ad = $('[data-add-more]', root); gd.hidden = ro(); ad.parentNode.hidden = ro(); ad.href = r ? guideLink(r[0], r[1]) : '/whats-on/';
+    if (!ro()) { var done = [!!S.dates, !v.loose.length, !!S.sent], all = done[0] && done[1] && done[2];
+      gd.innerHTML = (all ? '<p>Plan complete. <button type="button" data-steps aria-expanded="' + steps + '">' + (steps ? 'Hide steps' : 'Show steps') + '</button></p>' : '') + (all && !steps ? '' : '<ol aria-label="Three steps">' + ['Set your dates', 'Put places on a day', 'Share it with your group'].map(function (t, k) { return '<li' + (done[k] ? ' class="is-done"' : '') + '>' + t + (done[k] ? '<span class="vh"> (done)</span>' : '') + '</li>'; }).join('') + '</ol>'); }
+    var dh = $('[data-draghint]', root); dh.hidden = ro() || S.dragOff || v.n < 2;
+    if (want && (v.days.indexOf(want) < 0 || !v.loose.some(function (i) { return movable(i) && runsOn(i, want); }))) want = '';
     // dates
     var f = $('[data-from]', root), z = $('[data-to]', root); if (doc.activeElement !== f && doc.activeElement !== z) { f.value = r ? r[0] : ''; z.value = r ? r[1] : ''; } f.min = today; f.disabled = z.disabled = ro();
     var o = $('[data-out]', root); o.hidden = !v.out; if (v.out) o.innerHTML = esc(A.things(v.out) + (v.out === 1 ? ' is' : ' are') + ' outside these dates.') + ' <button type="button" data-show-out>Show ' + (v.out === 1 ? 'it' : 'them') + '</button>';
@@ -55,14 +64,17 @@
     v.days.forEach(function (d) { var g = v.by[d], w = A.wx(d), rows = '', prev = null;
       g.all.forEach(function (i) { var hop = prev && between(prev, i); if (hop != null) rows += '<li class="pi__drive">' + hop + ' min drive</li>';
         rows += item(i, v, g.timed.indexOf(i) >= 0 ? A.clock(i.e) : '', i.e && A.isRun(i.e) ? A.runLabel(i.e) : g.rest.indexOf(i) >= 0 ? 'Time not listed' : ''); prev = i; });
-      h += '<section class="pd" data-drop-day="' + d + '" aria-labelledby="pd-' + d + '"><h2 id="pd-' + d + '">' + esc(A.dayName(d)) + '</h2>' + (w ? '<p class="pd__wx">' + esc(w) + '</p>' : '') + (rows ? '<ul>' + rows + '</ul>' : '<p class="pd__none">Nothing on this day yet.</p>') + '</section>'; });
+      h += '<section class="pd" data-drop-day="' + d + '" aria-labelledby="pd-' + d + '"><h2 id="pd-' + d + '">' + esc(A.dayName(d)) + '</h2>' + (w ? '<p class="pd__wx">' + esc(w) + '</p>' : '') + (rows ? '<ul>' + rows + '</ul>' : '<p class="pd__none"><span>Nothing on ' + esc(long(d)) + ' yet.</span>' + (ro() ? '' : (v.loose.some(function (i) { return movable(i) && runsOn(i, d); }) ? ' <button type="button" data-from-saved="' + d + '">Add from your saved places</button>' : '') + ' <a href="' + guideLink(d, d) + '">Find something for ' + esc(long(d)) + '</a>') + '</p>') + '</section>'; });
     $('[data-days]', root).innerHTML = h;
-    var tray = $('[data-tray]', root); tray.hidden = !v.loose.length; $('ul', tray).innerHTML = v.loose.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e))) : ''); }).join('');
+    var tray = $('[data-tray]', root), shown = want ? v.loose.filter(function (i) { return movable(i) && runsOn(i, want); }) : v.loose; tray.hidden = !v.loose.length && ro();
+    $('[data-tray-line]', tray).innerHTML = !v.loose.length ? 'Everything has a day.' : want ? 'Saved places that can go on ' + esc(long(want)) + '. <button type="button" data-from-saved="">Show all ' + v.loose.length + '</button>' : ro() ? 'Saved places and events outside these dates.' : 'Saved places and events outside your dates. Choose a day for each.';
+    $('ul', tray).innerHTML = shown.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e))) : ''); }).join('');
     $('[data-acts]', root).hidden = ro();
     // where to stay: one line
     var st = $('[data-stay]', root), first = null; v.days.some(function (d) { return (first = v.by[d].all[0]); }); first = first || v.loose[0];
     st.hidden = !r; if (r) { var open = A.isOpen(r[0], r[1]), m = first && D.M[first.place];
-      st.innerHTML = open === false ? 'Afton Awaits is booked those dates.' : 'Need somewhere to stay those nights? ' + (m != null ? 'Afton Awaits is ' + m + (m === 1 ? ' minute' : ' minutes') + ' from your first stop. ' : '') + '<a data-book data-place="plan" target="_blank" rel="noopener" href="' + esc(A.bookLink(r[0], r[1])) + '">Check ' + esc(span(r[0], r[1])) + ' <span aria-hidden="true">→</span><span class="vh"> (opens in a new tab)</span></a>'; A.dress(); }
+      // a dated link only when the owners' calendar says every night is open; booked says so; unknown asks without dates
+      st.innerHTML = open === false ? 'Afton Awaits is booked those dates.' : 'Need somewhere to stay those nights? ' + (m != null ? 'Afton Awaits is ' + m + (m === 1 ? ' minute' : ' minutes') + ' from your first stop. ' : '') + '<a data-book data-place="plan" target="_blank" rel="noopener" href="' + esc(open ? A.bookLink(r[0], r[1]) : A.bookLink()) + '">' + (open ? 'Check ' + esc(span(r[0], r[1])) : 'Check dates at Afton Awaits') + ' <span aria-hidden="true">→</span><span class="vh"> (opens in a new tab)</span></a>'; A.dress(); }
     // the map's day chips
     var mc = $('[data-mapdays]', root); if (mapDay && v.days.indexOf(mapDay) < 0) mapDay = '';
     mc.innerHTML = v.days.length > 1 ? ['<button type="button" class="chip" data-mapday="" aria-pressed="' + !mapDay + '">All days</button>'].concat(v.days.map(function (d) { return '<button type="button" class="chip" data-mapday="' + d + '" aria-pressed="' + (mapDay === d) + '">' + esc(short(d)) + '</button>'; })).join('') : '';
@@ -106,7 +118,7 @@
   var toast = function (t) { var el = $('[data-toast]', root); el.textContent = t; el.hidden = false; say(t); setTimeout(function () { el.hidden = true; }, 2400); };
 
   // ---- a shared weekend: copy it into this browser's own, or just look ----
-  var copy = function () { var s = A.read(), b = s.basket || []; shared.basket.forEach(function (x) { if (find(b, x.type, x.id) < 0) b.push(x.on ? { type: x.type, id: x.id, on: x.on } : { type: x.type, id: x.id }); });
+  var copy = function () { if (example) return; var s = A.read(), b = s.basket || []; shared.basket.forEach(function (x) { if (find(b, x.type, x.id) < 0) b.push(x.on ? { type: x.type, id: x.id, on: x.on } : { type: x.type, id: x.id }); });
     s.basket = b; if (!s.dates && shared.from) s.dates = { from: shared.from, to: shared.to }; A.write(s); track('plan_copy', { items: shared.basket.length }); shared = null; history.replaceState(null, '', '/plan/'); A.paint(); say('Copied. ' + A.things(A.count()) + ' in your weekend.'); };
 
   root.addEventListener('click', function (e) { var t = e.target, li = t.closest('.pi'), b;
@@ -114,6 +126,9 @@
     if ((b = t.closest('[data-move]')) && li) return move(li.dataset.type, li.dataset.id, b.dataset.move);
     if ((b = t.closest('[data-nudge]')) && li) return nudge(li.dataset.type, li.dataset.id, +b.dataset.nudge);
     if (t.closest('[data-drop]') && li) { var name = $('a', li).textContent; A.toggle(li.dataset.type, li.dataset.id); return void say('Removed ' + name + '.'); }
+    if ((b = t.closest('[data-from-saved]'))) { want = b.dataset.fromSaved; draw(); var th = $('#tray-h', root); th.setAttribute('tabindex', '-1'); th.focus(); if (want) th.scrollIntoView({ block: 'start', behavior: 'smooth' }); return void say(want ? 'Showing saved places that can go on ' + long(want) + '.' : 'Showing everything not on a day yet.'); }
+    if (t.closest('[data-steps]')) { steps = !steps; draw(); return void $('[data-steps]', root).focus(); }
+    if (t.closest('[data-draghint-x]')) { var s1 = A.read(); s1.dragOff = 1; A.write(s1); return draw(); }
     if (t.closest('[data-show-out]')) { var h = $('#tray-h', root); h.setAttribute('tabindex', '-1'); h.focus(); return h.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
     if ((b = t.closest('[data-mapday]'))) { mapDay = b.dataset.mapday; $$('[data-mapday]', root).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); return drawMap(); }
     if ((b = t.closest('[role=tab]'))) return tab(b.dataset.tab, true);
@@ -123,6 +138,7 @@
     if (t.closest('[data-copy-no]')) { $('[data-shared-ask]', root).hidden = true; $('[data-shared-btns]', root).hidden = false; return $('[data-copy]', root).focus(); }
     if (t.closest('a[data-place="plan"]')) return track('plan_book_click', {});
     var a = t.closest('[data-act]'); if (!a || !V) return; var act = a.dataset.act;
+    if (act === 'share' || act === 'mail') { var s2 = A.read(); if (!s2.sent && !ro()) { s2.sent = 1; A.write(s2); setTimeout(draw, 0); } }
     if (act === 'share') { track('plan_share', { items: V.n }); var u = shareUrl(V); if (navigator.share && !wide.matches) navigator.share({ title: 'Our weekend around Afton', url: u }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast('Link copied.'); }, function () { prompt('Copy this link', u); }); else prompt('Copy this link', u); }
     if (act === 'mail') { track('email_weekend', {}); location.href = 'mailto:?subject=' + encodeURIComponent('Our weekend around Afton') + '&body=' + encodeURIComponent(text(V)); }
     if (act === 'ics') { track('add_to_calendar', {}); var l = doc.createElement('a'); l.href = URL.createObjectURL(new Blob([ics(V)], { type: 'text/calendar' })); l.download = 'our-weekend-afton.ics'; l.click(); }
@@ -145,7 +161,7 @@
   root.addEventListener('dragend', function () { drag = null; $$('.is-drag, .is-over', root).forEach(function (x) { x.classList.remove('is-drag', 'is-over'); }); });
   root.addEventListener('dragover', function (e) { var z = drag && e.target.closest('[data-drop-day]'); if (!z) return; e.preventDefault(); e.dataTransfer.dropEffect = 'move'; $$('.is-over', root).forEach(function (x) { if (x !== z) x.classList.remove('is-over'); }); z.classList.add('is-over'); });
   root.addEventListener('drop', function (e) { var z = drag && e.target.closest('[data-drop-day]'); if (!z) return; e.preventDefault(); var d = z.dataset.dropDay, it = V && ordered(V).filter(function (i) { return i.b.type === drag[0] && i.b.id === drag[1]; })[0]; if (!it || (d && !runsOn(it, d))) return;
-    var over = e.target.closest('.pi[draggable]'), before = over && !(over.dataset.type === drag[0] && over.dataset.id === drag[1]) ? [over.dataset.type, over.dataset.id] : null; move(drag[0], drag[1], d, before); });
+    var over = e.target.closest('.pi[draggable]'), before = over && !(over.dataset.type === drag[0] && over.dataset.id === drag[1]) ? [over.dataset.type, over.dataset.id] : null; var s3 = A.read(); if (!s3.dragOff) { s3.dragOff = 1; A.write(s3); } move(drag[0], drag[1], d, before); });
 
   // Plan | Map on a phone: two tabs, two panels
   var tab = function (to, focus) { root.dataset.tab = to; $$('[role=tab]', root).forEach(function (b) { var on = b.dataset.tab === to; b.setAttribute('aria-selected', String(on)); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); }); if (to === 'map') drawMap(); };
