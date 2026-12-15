@@ -154,6 +154,9 @@
   },
   "note": "The home page: its headline, the sentence under it, and the name and one line for each kind of weekend. outdoors:snow is used in ski season."
  },
+ "analytics": {
+  "ga4": "G-F885PWW7GC"
+ },
  "pricing": {
   "show": false,
   "hideAfter": "2027-03-31",
