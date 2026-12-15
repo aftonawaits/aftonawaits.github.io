@@ -69,7 +69,7 @@
     var tray = $('[data-tray]', root), shown = want ? v.loose.filter(function (i) { return movable(i) && runsOn(i, want); }) : v.loose; tray.hidden = !v.loose.length && ro();
     $('[data-tray-line]', tray).innerHTML = !v.loose.length ? 'Everything has a day.' : want ? 'Saved places that can go on ' + esc(long(want)) + '. <button type="button" data-from-saved="">Show all ' + v.loose.length + '</button>' : ro() ? 'Saved places and events outside these dates.' : 'Saved places and events outside your dates. Choose a day for each.';
     $('ul', tray).innerHTML = shown.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e))) : ''); }).join('');
-    $('[data-acts]', root).hidden = ro();
+    $('[data-acts]', root).hidden = ro(); $('[data-acts-note]', root).hidden = ro();
     // where to stay: one line
     var st = $('[data-stay]', root), first = null; v.days.some(function (d) { return (first = v.by[d].all[0]); }); first = first || v.loose[0];
     st.hidden = !r; if (r) { var open = A.isOpen(r[0], r[1]), m = first && D.M[first.place];

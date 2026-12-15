@@ -346,3 +346,8 @@ html { scroll-padding-top: 72px; }
 .pp__btns .btn { gap: .35em; }
 .savetip--l::after { right: auto; left: 28px; }
 .pp__mini .btn { gap: .35em; }
+/* v1.3: the steps lead with their verb; the example shows the Share button; the free line */
+.pp__steps li { align-items: flex-start; } .pp__steps svg { margin-top: 2px; } .pp__steps b { font-weight: 600; } .pp__free { margin-top: var(--s-2) !important; font: 400 var(--fs-meta)/var(--lh-meta) var(--sans); color: var(--ink-soft); }
+.pp__share { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px !important; font: 400 var(--fs-label)/1.3 var(--sans); color: var(--ink-soft); } .pp__share span:not(.pp__sharebtn) { text-decoration: underline; text-underline-offset: .25em; }
+.pp__sharebtn { display: inline-flex; align-items: center; min-height: 30px; padding: 0 14px; border-radius: var(--r-pill); background: var(--brass); color: var(--ink); font-weight: 600; box-shadow: 0 0 0 3px color-mix(in srgb, var(--brass) 30%, transparent); }
+.pphoto { margin: var(--s-4) 0; max-width: 720px; } .pphoto img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); } .pphoto figcaption { margin-top: 6px; font: 400 var(--fs-label)/1.4 var(--sans); color: var(--ink-soft); } .pphoto a { color: inherit; }

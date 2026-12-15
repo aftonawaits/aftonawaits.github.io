@@ -14,7 +14,7 @@
   var range = function () { if (fixed) return [fixed[0] < today ? today : fixed[0], fixed[1]]; if (S.when === 'next') return weekend(1); if (S.when === '30') return [today, add(today, 30)]; if (S.when === 'dates') return [S.from < today ? today : S.from, S.to]; return weekend(0); };
   var pane = { events: $('[data-pane="events"]'), places: $('[data-pane="places"]') };
   var rows = pane.events ? $$('.days .ev', pane.events) : [], dayEls = pane.events ? $$('.day', pane.events) : [], subs = $$('[data-sub]'), runs = $$('.ongoing li'), cards = $$('.fc');
-  var prow = pane.places ? $$('.ev', pane.places) : [], groups = pane.places ? $$('.pgroup', pane.places) : [];
+  var prow = pane.places ? $$('.pc', pane.places) : [], secs = pane.places ? $$('.psec', pane.places) : [], jumps = $$('[data-jump]'), jumpNav = $('[data-jumps]'), catChips = $('[data-catchips]');
   var chips = $$('[data-cat]'), flags = $$('[data-flag]');
   var okFlags = function (el) { var d = el.dataset; if (S.flags.has('free') && !('free' in d)) return false; if (S.flags.has('near') && !(+d.mins <= 15)) return false; if (S.flags.has('kid') && !('kid' in d)) return false; if (S.flags.has('eve') && !('eve' in d)) return false; return true; };
   var okPlace = function (el) { var d = el.dataset; if (S.flags.has('near') && !(+d.mins <= 15)) return false; if (S.flags.has('kid') && !('kid' in d)) return false; return true; };
@@ -39,10 +39,16 @@
       $('[data-count]', pane.events).textContent = n + (n === 1 ? ' event' : ' events') + (fixed ? '' : ' · ' + span(r[0], r[1]));
       $('[data-empty="filters"]').hidden = !(n === 0 && any > 0); $('[data-empty="range"]').hidden = !(n === 0 && any === 0);
     } else {
-      prow.forEach(function (el) { var f = okPlace(el); if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match; if (match) n++; });
-      groups.forEach(function (g) { g.hidden = !$$('.ev', g).some(function (el) { return !el.hidden; }); });
-      $('[data-count]', pane.places).textContent = n + (n === 1 ? ' place' : ' places') + ', nearest first'; $('[data-empty="places"]').hidden = n > 0;
+      // each section: what matches the filters, the first six of it (none for a section that opens closed), and its "Show all"
+      var left = {};
+      secs.forEach(function (sec) { var k = 0, open = sec.classList.contains('is-open'), lim = sec.dataset.limit === undefined ? 1e9 : +sec.dataset.limit;
+        $$('.pc', sec).forEach(function (el) { var f = okPlace(el); if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match; if (match) { k++; n++; } el.classList.toggle('is-over', match && !open && k > lim); });
+        sec.hidden = !k; left[sec.dataset.sec] = k; $('[data-sec-n]', sec).textContent = k + (k === 1 ? ' place' : ' places');
+        var more = $('.psec__more', sec), mb = $('[data-more]', more); more.hidden = k <= lim; mb.setAttribute('aria-expanded', open ? 'true' : 'false'); mb.textContent = open ? 'Show fewer' : 'Show all ' + k + ' ' + sec.dataset.many; });
+      jumps.forEach(function (a) { var k = left[a.dataset.jump] || 0; $('[data-n]', a).textContent = k; if (k) a.removeAttribute('aria-disabled'); else a.setAttribute('aria-disabled', 'true'); });
+      $('[data-count]', pane.places).textContent = n + (n === 1 ? ' place' : ' places') + ', nearest first in each section'; $('[data-empty="places"]').hidden = n > 0;
     }
+    if (jumpNav) { jumpNav.hidden = ev; if (catChips) catChips.hidden = !ev; }
     chips.forEach(function (c) { var k2 = per[c.dataset.cat] || 0, on = S.cats.has(c.dataset.cat); $('[data-n]', c).textContent = k2; c.setAttribute('aria-pressed', on ? 'true' : 'false'); c.hidden = !k2 && !on; });
     flags.forEach(function (c) { c.setAttribute('aria-pressed', S.flags.has(c.dataset.flag) ? 'true' : 'false'); c.hidden = !ev && (c.dataset.flag === 'free' || c.dataset.flag === 'eve'); });
     var fn = $('[data-filters-n]'); if (fn) { fn.hidden = !S.flags.size; fn.textContent = ' ' + S.flags.size; }
@@ -50,14 +56,16 @@
     $$('[data-when]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.when === S.when ? 'true' : 'false'); });
     $$('.mapt [data-map]').forEach(function (b) { b.setAttribute('aria-pressed', (b.dataset.map === '1') === S.map ? 'true' : 'false'); });
     if (push !== false && !shared) { var p = new URLSearchParams(); if (both && S.view === 'places') p.set('view', 'places'); if (ev && !fixed && S.when !== 'weekend') p.set('when', S.when); if (ev && S.when === 'dates') { p.set('from', S.from); p.set('to', S.to); }
-      var base = root.dataset.cat || '', cs = Array.from(S.cats).join(','); if (cs !== base) p.set('cat', cs); if (S.flags.size) p.set('f', Array.from(S.flags).join(',')); if (S.map) p.set('map', '1'); var s = p.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
+      var base = root.dataset.cat || '', cs = Array.from(S.cats).join(','); if (cs !== base) p.set('cat', cs); if (S.flags.size) p.set('f', Array.from(S.flags).join(',')); if (S.map) p.set('map', '1'); var s = p.toString(), u = location.pathname + (s ? '?' + s : ''); if (push === 'step') history.pushState(null, '', u); else history.replaceState(null, '', u + (location.hash && !ev ? location.hash : '')); }
     size(); if (S.map) drawPins(); };
-  var bar = $('[data-bar]'), size = function () { doc.documentElement.style.setProperty('--bar-h', bar.offsetHeight + 'px'); }; addEventListener('resize', size);
+  var bar = $('[data-bar]'), swb = $('[data-swb]'), size = function () { var st = doc.documentElement.style, sw = swb ? swb.offsetHeight : 0, stuck = getComputedStyle(bar).position === 'sticky'; st.setProperty('--sw-h', sw + 'px'); st.setProperty('--bar-h', (sw + (stuck ? bar.offsetHeight : 0)) + 'px'); }; addEventListener('resize', size);
+  addEventListener('popstate', function () { if (!both) return; var v = new URLSearchParams(location.search).get('view') === 'places' ? 'places' : 'events'; if (v !== S.view) { S.view = v; S.cats.clear(); apply(false); } });
 
   var filters = $('#filters'), fbtn = $('[data-filters]'), closeFilters = function (focus) { if (filters.hidden) return; filters.hidden = true; fbtn.setAttribute('aria-expanded', 'false'); if (focus) fbtn.focus(); };
   var whenD = doc.getElementById('when-d'), err = whenD && $('[data-err]', whenD);
   root.addEventListener('click', function (e) { var a = e.target.closest('.seg a[data-view]');
-    if (a && both) { e.preventDefault(); if (S.view !== a.dataset.view) { S.view = a.dataset.view; S.cats.clear(); if (window.aaTrack) window.aaTrack('view_switch', { view: S.view }); apply(); } return; }
+    if (a && both) { e.preventDefault(); if (S.view !== a.dataset.view) { S.view = a.dataset.view; S.cats.clear(); if (window.aaTrack) window.aaTrack('view_switch', { view: S.view }); apply('step'); } return; }
+    var j = e.target.closest('[data-jump]'); if (j) { if (j.getAttribute('aria-disabled')) e.preventDefault(); else if (window.aaTrack) window.aaTrack('places_jump', { section: j.dataset.jump }); return; }
     var t = e.target.closest('button'); if (!t) return;
     if ('whenOpen' in t.dataset) { if (err) err.hidden = true; $('[data-from]', whenD).value = S.when === 'dates' ? S.from : ''; $('[data-to]', whenD).value = S.when === 'dates' ? S.to : ''; return whenD.showModal(); }
     if ('popClose' in t.dataset) return t.closest('dialog').close();
@@ -65,6 +73,7 @@
     if (t.dataset.cat) { if (S.cats.has(t.dataset.cat)) S.cats.delete(t.dataset.cat); else { S.cats.add(t.dataset.cat); if (window.aaTrack) window.aaTrack('filter_category', { category: t.dataset.cat, view: S.view }); } return apply(); }
     if (t.dataset.flag) { if (S.flags.has(t.dataset.flag)) S.flags.delete(t.dataset.flag); else S.flags.add(t.dataset.flag); return apply(); }
     if ('filters' in t.dataset) { filters.hidden = !filters.hidden; t.setAttribute('aria-expanded', filters.hidden ? 'false' : 'true'); return; }
+    if ('more' in t.dataset) { var sc = t.closest('.psec'), was = sc.classList.toggle('is-open'); apply(false); if (!was) sc.scrollIntoView({ block: 'start' }); else { var nx = $$('.pc', sc).filter(function (el) { return !el.hidden; })[+sc.dataset.limit]; if (nx) $('a', nx).focus({ preventScroll: true }); } if (window.aaTrack && was) window.aaTrack('places_show_all', { section: sc.dataset.sec }); return; }
     if ('clear' in t.dataset) { S.cats.clear(); S.flags.clear(); return apply(); }
     if (t.dataset.go) { S.when = t.dataset.go; S.cats.clear(); S.flags.clear(); return apply(); }
     if (t.dataset.map) { S.map = t.dataset.map === '1'; setMap(); return apply(); } });
@@ -103,7 +112,9 @@
       el.setAttribute('aria-label', name + (S.view === 'events' ? ', ' + by[ll].length + (by[ll].length === 1 ? ' event' : ' events') : ''));
       el.addEventListener('click', function () { pins.forEach(function (p) { p.el.classList.toggle('is-hot', p.el === el); }); showCard(by[ll]); });
       pins.push({ ll: ll, el: el, m: new maplibregl.Marker({ element: el }).setLngLat([+c[1], +c[0]]).addTo(map) }); }); };
-  root.addEventListener('mouseover', function (e) { var r = e.target.closest('.ev'); if (!pins.length) return; pins.forEach(function (p) { p.el.classList.toggle('is-hot', !!r && r.dataset.ll === p.ll); }); });
+  root.addEventListener('mouseover', function (e) { var r = e.target.closest('.ev, .pc'); if (!pins.length) return; pins.forEach(function (p) { p.el.classList.toggle('is-hot', !!r && r.dataset.ll === p.ll); }); });
 
   setMap(); apply(false); addEventListener('load', size);
+  // a link straight to a section (/whats-on/?view=places#sec-wineries) lands on it once the sections have settled
+  if (S.view === 'places' && /^#sec-/.test(location.hash)) { var tg = doc.getElementById(location.hash.slice(1)); if (tg) setTimeout(function () { tg.scrollIntoView({ block: 'start' }); }, 60); }
 })();

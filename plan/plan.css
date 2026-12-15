@@ -42,3 +42,4 @@
 .pl__empty .pp { margin-top: var(--s-2); }
 @media print { .pl__guide, .pl__add, .pl__draghint, .pd__none a, .pd__none button { display: none !important; } }
 .pi__t { white-space: nowrap; }
+.pl__actsnote { margin: var(--s-2) 0 0; max-width: 40rem; font: 400 var(--fs-meta)/var(--lh-meta) var(--sans); color: var(--ink-soft); } @media print { .pl__actsnote { display: none; } }
