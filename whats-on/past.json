@@ -306,5 +306,479 @@
   "day": "2027-03-12",
   "venue": "Bold Rock Hard Cider",
   "placeId": "bold-rock-hard-cider"
+ },
+ "santa-sundays-eastwood-farm-and-winery-2026-12-20": {
+  "title": "Santa Sundays",
+  "day": "2026-12-20",
+  "venue": "Eastwood Farm and Winery",
+  "placeId": null
+ },
+ "winter-wander-new-year-s-eve-celebration-2026-12-31": {
+  "title": "Winter Wander: New Year's Eve Celebration",
+  "day": "2026-12-31",
+  "venue": "",
+  "placeId": null
+ },
+ "forest-lakes-holiday-market-forest-lakes-south-pool-parking-lot-2026-12-19": {
+  "title": "Forest Lakes Holiday Market",
+  "day": "2026-12-19",
+  "venue": "Forest Lakes South Pool Parking Lot",
+  "placeId": null
+ },
+ "winter-wander-airloom-drone-show-2026-12-21": {
+  "title": "Winter Wander: Airloom Drone Show",
+  "day": "2026-12-21",
+  "venue": "",
+  "placeId": null
+ },
+ "chili-cook-off-fundraiser-woodbrook-farm-vineyard-2026-12-19": {
+  "title": "Chili Cook-Off & Fundraiser",
+  "day": "2026-12-19",
+  "venue": "Woodbrook Farm Vineyard",
+  "placeId": null
+ },
+ "winter-wine-derland-woodbrook-farm-vineyard-2027-01-30": {
+  "title": "Winter Wine-derland",
+  "day": "2027-01-30",
+  "venue": "Woodbrook Farm Vineyard",
+  "placeId": null
+ },
+ "live-holiday-caroling-eastwood-farm-and-winery-2026-12-19": {
+  "title": "Live Holiday Caroling",
+  "day": "2026-12-19",
+  "venue": "Eastwood Farm and Winery",
+  "placeId": null
+ },
+ "charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-19": {
+  "title": "Charlottesville City Holiday Market",
+  "day": "2026-12-19",
+  "venue": "City Holiday Market on Water Street",
+  "placeId": null
+ },
+ "a-christmas-carol-live-arts-2026-12-10": {
+  "title": "A Christmas Carol",
+  "day": "2026-12-10",
+  "venue": "Live Arts",
+  "placeId": "live-arts"
+ },
+ "live-music-jimmy-o-afton-mountain-vineyards-2026-12-13": {
+  "title": "Live music: Jimmy O",
+  "day": "2026-12-13",
+  "venue": "Afton Mountain Vineyards",
+  "placeId": "afton-mountain-vineyards"
+ },
+ "live-music-porch-dogs-afton-mountain-vineyards-2026-12-12": {
+  "title": "Live Music: Porch Dogs",
+  "day": "2026-12-12",
+  "venue": "Afton Mountain Vineyards",
+  "placeId": "afton-mountain-vineyards"
+ },
+ "live-music-jingle-w-jimmy-o-afton-mountain-vineyards-2026-12-13": {
+  "title": "Live Music: Jingle w/ Jimmy O",
+  "day": "2026-12-13",
+  "venue": "Afton Mountain Vineyards",
+  "placeId": "afton-mountain-vineyards"
+ },
+ "grand-opening-at-the-roost-the-roost-farm-shop-2026-12-12": {
+  "title": "Grand Opening at The Roost",
+  "day": "2026-12-12",
+  "venue": "The Roost",
+  "placeId": "the-roost-farm-shop"
+ },
+ "heart-of-virginia-artisans-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20": {
+  "title": "Heart of Virginia Artisans Holiday Market",
+  "day": "2026-12-20",
+  "venue": "Hazy Mountain",
+  "placeId": "hazy-mountain-vineyards-brewery"
+ },
+ "wreath-making-workshop-ii-king-family-vineyards-2026-12-12": {
+  "title": "Wreath-Making Workshop II",
+  "day": "2026-12-12",
+  "venue": "King Family Vineyards",
+  "placeId": "king-family-vineyards"
+ },
+ "live-music-jon-spear-brewing-tree-beer-co-2026-12-12": {
+  "title": "Live Music: Jon Spear",
+  "day": "2026-12-12",
+  "venue": "Brewing Tree Beer Company",
+  "placeId": "brewing-tree-beer-co"
+ },
+ "michie-tavern-s-42nd-annual-yuletide-dinners-michie-tavern-2026-12-12": {
+  "title": "Michie Tavern's 42nd Annual Yuletide Dinners",
+  "day": "2026-12-12",
+  "venue": "Michie Tavern",
+  "placeId": "michie-tavern"
+ },
+ "make-a-glass-ornament-class-glass-hollow-studios-2026-12-11": {
+  "title": "Make a Glass Ornament class",
+  "day": "2026-12-11",
+  "venue": "Glass Hollow Studio & Gallery",
+  "placeId": "glass-hollow-studios"
+ },
+ "sunday-brunch-brewing-tree-beer-co-2026-12-13": {
+  "title": "Sunday Brunch",
+  "day": "2026-12-13",
+  "venue": "Brewing Tree Beer Company",
+  "placeId": "brewing-tree-beer-co"
+ },
+ "the-north-pole-express-knight-s-gambit-vineyard-2026-12-12": {
+  "title": "The North Pole Express",
+  "day": "2026-12-12",
+  "venue": "Knight's Gambit Vineyard",
+  "placeId": "knight-s-gambit-vineyard"
+ },
+ "early-mountain-holiday-party-early-mountain-2026-12-13": {
+  "title": "Early Mountain Holiday Party",
+  "day": "2026-12-13",
+  "venue": "Early Mountain",
+  "placeId": "early-mountain"
+ },
+ "holiday-open-house-the-nature-foundation-at-wintergreen-2026-12-12": {
+  "title": "Holiday Open House",
+  "day": "2026-12-12",
+  "venue": "The Nature Foundation at Wintergreen",
+  "placeId": null
+ },
+ "seafood-night-wood-ridge-farm-brewery-2026-12-11": {
+  "title": "Seafood Night",
+  "day": "2026-12-11",
+  "venue": "Wood Ridge Farm Winery",
+  "placeId": "wood-ridge-farm-brewery"
+ },
+ "make-a-glass-ornament-class-glass-hollow-studios-2026-12-12": {
+  "title": "Make a Glass Ornament class",
+  "day": "2026-12-12",
+  "venue": "Glass Hollow Studio & Gallery",
+  "placeId": "glass-hollow-studios"
+ },
+ "holiday-open-house-and-winter-market-james-madison-s-montpelier-2026-12-11": {
+  "title": "Holiday Open House and Winter Market",
+  "day": "2026-12-11",
+  "venue": "James Madison's Montpelier",
+  "placeId": null
+ },
+ "charlottesville-city-holiday-market-city-holiday-market-on-water-street-2026-12-12": {
+  "title": "Charlottesville City Holiday Market",
+  "day": "2026-12-12",
+  "venue": "City Holiday Market on Water Street",
+  "placeId": null
+ },
+ "make-a-glass-ornament-class-glass-hollow-studios-2026-12-13": {
+  "title": "Make a Glass Ornament class",
+  "day": "2026-12-13",
+  "venue": "Glass Hollow Studio & Gallery",
+  "placeId": "glass-hollow-studios"
+ },
+ "uva-women-s-basketball-vs-stony-brook-john-paul-jones-arena-2026-12-22": {
+  "title": "UVA women’s basketball vs. Stony Brook",
+  "day": "2026-12-22",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-norfolk-state-john-paul-jones-arena-2026-12-28": {
+  "title": "UVA women’s basketball vs. Norfolk State",
+  "day": "2026-12-28",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-duke-john-paul-jones-arena-2026-12-31": {
+  "title": "UVA women’s basketball vs. Duke",
+  "day": "2026-12-31",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-basketball-vs-smu-john-paul-jones-arena-2027-01-02": {
+  "title": "UVA men’s basketball vs. SMU",
+  "day": "2027-01-02",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-03": {
+  "title": "UVA women’s basketball vs. Georgia Tech",
+  "day": "2027-01-03",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-10": {
+  "title": "UVA women’s basketball vs. Virginia Tech",
+  "day": "2027-01-10",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-basketball-vs-boston-college-john-paul-jones-arena-2027-01-13": {
+  "title": "UVA men’s basketball vs. Boston College",
+  "day": "2027-01-13",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-wake-forest-john-paul-jones-arena-2027-01-21": {
+  "title": "UVA women’s basketball vs. Wake Forest",
+  "day": "2027-01-21",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-27": {
+  "title": "UVA men’s basketball vs. Georgia Tech",
+  "day": "2027-01-27",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-cal-john-paul-jones-arena-2027-01-28": {
+  "title": "UVA women’s basketball vs. Cal",
+  "day": "2027-01-28",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-30": {
+  "title": "UVA men’s basketball vs. Virginia Tech",
+  "day": "2027-01-30",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-basketball-vs-duke-john-paul-jones-arena-2027-02-06": {
+  "title": "UVA men’s basketball vs. Duke",
+  "day": "2027-02-06",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-07": {
+  "title": "UVA women’s basketball vs. Louisville",
+  "day": "2027-02-07",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-lacrosse-vs-vmi-klo-ckner-stadium-2027-02-10": {
+  "title": "UVA men’s lacrosse vs. VMI",
+  "day": "2027-02-10",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-men-s-basketball-vs-notre-dame-john-paul-jones-arena-2027-02-13": {
+  "title": "UVA men’s basketball vs. Notre Dame",
+  "day": "2027-02-13",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-lacrosse-vs-fairfield-klo-ckner-stadium-2027-02-14": {
+  "title": "UVA men’s lacrosse vs. Fairfield",
+  "day": "2027-02-14",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-men-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-15": {
+  "title": "UVA men’s basketball vs. Louisville",
+  "day": "2027-02-15",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-women-s-basketball-vs-florida-state-john-paul-jones-arena-2027-02-18": {
+  "title": "UVA women’s basketball vs. Florida State",
+  "day": "2027-02-18",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-men-s-lacrosse-vs-marist-klo-ckner-stadium-2027-02-20": {
+  "title": "UVA men’s lacrosse vs. Marist",
+  "day": "2027-02-20",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-women-s-basketball-vs-stanford-john-paul-jones-arena-2027-02-21": {
+  "title": "UVA women’s basketball vs. Stanford",
+  "day": "2027-02-21",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-softball-vs-hampton-palmer-park-2027-02-23": {
+  "title": "UVA softball vs. Hampton",
+  "day": "2027-02-23",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-vmi-disharoon-park-2027-02-23": {
+  "title": "UVA baseball vs. VMI",
+  "day": "2027-02-23",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-penn-state-palmer-park-2027-02-26": {
+  "title": "UVA softball vs. Penn State",
+  "day": "2027-02-26",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-cornell-disharoon-park-2027-02-26": {
+  "title": "UVA baseball vs. Cornell",
+  "day": "2027-02-26",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-delaware-palmer-park-2027-02-26": {
+  "title": "UVA softball vs. Delaware",
+  "day": "2027-02-26",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-cornell-disharoon-park-2027-02-27": {
+  "title": "UVA baseball vs. Cornell",
+  "day": "2027-02-27",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-penn-state-palmer-park-2027-02-27": {
+  "title": "UVA softball vs. Penn State",
+  "day": "2027-02-27",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-men-s-basketball-vs-florida-state-john-paul-jones-arena-2027-02-27": {
+  "title": "UVA men’s basketball vs. Florida State",
+  "day": "2027-02-27",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-softball-vs-princeton-palmer-park-2027-02-27": {
+  "title": "UVA softball vs. Princeton",
+  "day": "2027-02-27",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-softball-vs-delaware-palmer-park-2027-02-28": {
+  "title": "UVA softball vs. Delaware",
+  "day": "2027-02-28",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-cornell-disharoon-park-2027-02-28": {
+  "title": "UVA baseball vs. Cornell",
+  "day": "2027-02-28",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-longwood-palmer-park-2027-03-02": {
+  "title": "UVA softball vs. Longwood",
+  "day": "2027-03-02",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-women-s-lacrosse-vs-notre-dame-klo-ckner-stadium-2027-03-04": {
+  "title": "UVA women’s lacrosse vs. Notre Dame",
+  "day": "2027-03-04",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-softball-vs-appalachian-state-palmer-park-2027-03-05": {
+  "title": "UVA softball vs. Appalachian State",
+  "day": "2027-03-05",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-bucknell-disharoon-park-2027-03-05": {
+  "title": "UVA baseball vs. Bucknell",
+  "day": "2027-03-05",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-rutgers-palmer-park-2027-03-05": {
+  "title": "UVA softball vs. Rutgers",
+  "day": "2027-03-05",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-men-s-lacrosse-vs-richmond-klo-ckner-stadium-2027-03-05": {
+  "title": "UVA men’s lacrosse vs. Richmond",
+  "day": "2027-03-05",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-men-s-basketball-vs-nc-state-john-paul-jones-arena-2027-03-06": {
+  "title": "UVA men’s basketball vs. NC State",
+  "day": "2027-03-06",
+  "venue": "John Paul Jones Arena",
+  "placeId": "john-paul-jones-arena"
+ },
+ "uva-softball-vs-appalachian-state-palmer-park-2027-03-06": {
+  "title": "UVA softball vs. Appalachian State",
+  "day": "2027-03-06",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-bucknell-disharoon-park-2027-03-06": {
+  "title": "UVA baseball vs. Bucknell",
+  "day": "2027-03-06",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-softball-vs-brown-palmer-park-2027-03-06": {
+  "title": "UVA softball vs. Brown",
+  "day": "2027-03-06",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-women-s-lacrosse-vs-penn-klo-ckner-stadium-2027-03-07": {
+  "title": "UVA women’s lacrosse vs. Penn",
+  "day": "2027-03-07",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-softball-vs-rutgers-palmer-park-2027-03-07": {
+  "title": "UVA softball vs. Rutgers",
+  "day": "2027-03-07",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-bucknell-disharoon-park-2027-03-07": {
+  "title": "UVA baseball vs. Bucknell",
+  "day": "2027-03-07",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-men-s-lacrosse-vs-high-point-klo-ckner-stadium-2027-03-08": {
+  "title": "UVA men’s lacrosse vs. High Point",
+  "day": "2027-03-08",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-women-s-lacrosse-vs-marist-klo-ckner-stadium-2027-03-17": {
+  "title": "UVA women’s lacrosse vs. Marist",
+  "day": "2027-03-17",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-baseball-vs-james-madison-disharoon-park-2027-03-17": {
+  "title": "UVA baseball vs. James Madison",
+  "day": "2027-03-17",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "karaoke-night-devils-backbone-basecamp-brewpub-2027-01-01": {
+  "title": "Karaoke Night",
+  "day": "2027-01-01",
+  "venue": "Devils Backbone Basecamp Brewpub",
+  "placeId": "devils-backbone-basecamp-brewpub"
+ },
+ "karaoke-wood-ridge-farm-brewery-2027-01-01": {
+  "title": "Karaoke",
+  "day": "2027-01-01",
+  "venue": "Wood Ridge Farm Brewery",
+  "placeId": "wood-ridge-farm-brewery"
+ },
+ "live-music-jon-spear-afton-mountain-vineyards-2027-01-02": {
+  "title": "Live music: Jon Spear",
+  "day": "2027-01-02",
+  "venue": "Afton Mountain Vineyards",
+  "placeId": "afton-mountain-vineyards"
+ },
+ "homecoming-weekend-wintergreen-resort-2027-01-08": {
+  "title": "Homecoming Weekend",
+  "day": "2027-01-08",
+  "venue": "Wintergreen Resort",
+  "placeId": "wintergreen-resort"
+ },
+ "line-dancing-basic-city-beer-co-2027-01-14": {
+  "title": "Line Dancing",
+  "day": "2027-01-14",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
  }
 }

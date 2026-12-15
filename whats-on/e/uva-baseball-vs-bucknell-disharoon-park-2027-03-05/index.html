@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UVA baseball vs. Bucknell at Disharoon Park · Fri Mar 5</title>
+<meta name="description" content="UVA baseball vs. Bucknell at Disharoon Park, Friday, March 5, 3 PM. Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F885PWW7GC"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-F885PWW7GC');</script>
+<link rel="preload" href="/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/fraunces-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://aftonawaits.com/whats-on/e/uva-baseball-vs-bucknell-disharoon-park-2027-03-05/">
+<meta name="theme-color" content="#efe6d8">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Afton Awaits"><meta property="og:title" content="UVA baseball vs. Bucknell at Disharoon Park · Fri Mar 5"><meta property="og:description" content="UVA baseball vs. Bucknell at Disharoon Park, Friday, March 5, 3 PM. Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville."><meta property="og:url" content="https://aftonawaits.com/whats-on/e/uva-baseball-vs-bucknell-disharoon-park-2027-03-05/"><meta property="og:image" content="https://aftonawaits.com/img/og/valleyDusk.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var P=new URLSearchParams(location.search),q=P.get('season'),qd=P.get('date'),d=qd?new Date(qd+'T12:00:00'):new Date(),n=(d.getMonth()+1)*100+d.getDate(),s=q==='pool'||q==='summer'?'pool':q==='cool'||q==='winter'||q==='spring'?'cool':(n>=501&&n<=930?'pool':'cool'),w=q==='winter'?'on':q&&!qd?'off':(n>=1015||n<=314?'on':'off'),h=document.documentElement;h.dataset.season=s;h.dataset.snow=w;document.addEventListener('DOMContentLoaded',function(){var t=(w==='on'&&document.querySelector('meta[name="aa:title-snow"]'))||document.querySelector('meta[name="aa:title-'+s+'"]');if(t&&!h.dataset.sells)document.title=t.content;if(q||qd)document.querySelectorAll('a[href^="/"]').forEach(function(a){var u=a.getAttribute('href');if(u.indexOf('season=')<0&&u.indexOf('date=')<0&&u.indexOf('#')!==0)a.href=u.replace(/(\?|#|$)/,function(m){return '?'+(qd?'date='+qd:'season='+q)+(m==='?'?'&':m)})})})})()</script>
+<script>(function(){var K='aa-utm',q=new URLSearchParams(location.search),u={};q.forEach(function(v,k){if(k.indexOf('utm_')===0)u[k]=v});try{if(Object.keys(u).length)sessionStorage.setItem(K,JSON.stringify(u));else u=JSON.parse(sessionStorage.getItem(K)||'{}')}catch(e){}if(!Object.keys(u).length)return;document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href*="eviivo.com"]').forEach(function(a){try{var h=new URL(a.href);Object.keys(u).forEach(function(k){h.searchParams.set(k,u[k])});a.href=h.href}catch(e){}})})})()</script>
+<script>(function availRuntime(A, B, T) {
+  var P = new URLSearchParams(location.search), qd = P.get('date'), d = qd ? new Date(qd + 'T12:00:00') : new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; }, iso = function (x) { return x.getFullYear() + '-' + pad(x.getMonth() + 1) + '-' + pad(x.getDate()); }, today = iso(d);
+  var next = function (day, n) { var x = new Date(day + 'T12:00:00'); x.setDate(x.getDate() + (n || 1)); return iso(x); };
+  var closedIn = A.noCheckIn || [];
+  // the stays still open; one that can be joined late (Christmas) starts today once its first day has gone by
+  var open = !A.active ? [] : (A.openDates || []).filter(function (o) { return (o.lastArrival || o.from) >= today; }).map(function (o) {
+    var from = o.from > today ? o.from : today; while (closedIn.indexOf(from) >= 0 && from < o.to) from = next(from);
+    return { from: from, to: o.to, label: o.label, christmas: !!o.christmas, note: o.note || '', lastArrival: o.lastArrival || o.from }; }).filter(function (o) { return o.from < o.to && closedIn.indexOf(o.from) < 0; });
+  var state = !A.active ? 'off' : open.length ? 'open' : 'full';
+  var Y = A.nextYear, was = Y - 1, html = document.documentElement; html.dataset.avail = state;
+  // every open night: the nights of each open stay, and the midweek nights while they are open
+  var nights = {}, mark = function (from, last) { for (var x = from; x <= last; x = next(x)) if (x >= today) nights[x] = 1; };
+  open.forEach(function (o) { mark(o.from, next(o.to, -1)); }); if (A.active && A.midweekOpen) (A.midweekNights || []).forEach(function (r) { mark(r[0], r[1]); });
+  var midweek = A.active && A.midweekOpen && (A.midweekNights || []).some(function (r) { return r[1] >= today; });
+  /** Is the house open for a stay from..to? Every night must be open, and arrival must not fall on a no-check-in day. */
+  var covers = function (from, to) { if (!(from < to) || closedIn.indexOf(from) >= 0) return false; for (var x = from; x < to; x = next(x)) if (!nights[x]) return false; return true; };
+  /** The booking page on these dates, or null when the stay would start on a no-check-in day. */
+  var link = function (from, to) { if (closedIn.indexOf(from) >= 0) return null; var u = new URL(B.url), k; u.searchParams.set(B.start, from); u.searchParams.set(B.end, to); for (k in B.extra) u.searchParams.set(k, B.extra[k]); return u.href; };
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;'); };
+  var opens = A.nextYearOpens ? Y + ' opens ' + new Date(A.nextYearOpens + 'T12:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' }) + '.' : Y + ' opens soon.';
+  window.AA_AVAIL = { state: state, open: open, link: link, covers: covers, year: Y };
+  if (state === 'off') return;
+  // "Two December weekends and Christmas are all that's left", from the list
+  var WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six'], xmas = open.some(function (o) { return o.christmas; }), ends = open.filter(function (o) { return !o.christmas; });
+  var months = ends.map(function (o) { return new Date(o.from + 'T12:00:00').toLocaleDateString('en-US', { month: 'long' }); }), month = months.length && months.every(function (m) { return m === months[0]; }) ? months[0] + ' ' : '';
+  var count = ends.length ? (WORDS[ends.length] || ends.length) + ' ' + month + (ends.length === 1 ? 'weekend' : 'weekends') : '';
+  var left = count && xmas ? count + ' and Christmas are all that’s left' : count ? count + (ends.length === 1 ? ' is all that’s left' : ' are all that’s left') : 'Just Christmas is left';
+  var dateLinks = function () { return open.map(function (o) { return '<a data-avail-date href="' + esc(link(o.from, o.to)) + '" target="_blank" rel="noopener"' + (o.note ? ' title="' + esc(o.note) + '"' : '') + '>' + esc(o.label) + '</a>'; }).join(' · '); };
+  var keep = qd ? '?date=' + qd : '';
+  /** Fills the strip, the date line and the pill. Safe to call more than once: pages call it as soon as each piece has
+   *  been read (so nothing changes size after the first paint), and it runs again when the whole page is ready. */
+  var paint = function () {
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // the top strip
+    document.querySelectorAll('[data-avail-strip]').forEach(function (s) {
+      s.hidden = false; s.classList.add('strip--avail'); s.removeAttribute('target'); s.removeAttribute('rel');
+      if (state === 'open') { s.href = toDates; s.innerHTML = '<b>Last call for ' + was + '.</b> ' + left + ', and ' + Y + ' isn’t open yet. <u>See the dates →</u>'; }
+      else if (T.wait) { s.href = toWait; s.innerHTML = '<b>' + was + ' is full.</b> ' + opens + ' <u>Get first pick →</u>'; }
+      else { s.removeAttribute('href'); s.innerHTML = '<b>' + was + ' is full.</b> ' + opens; }   // no waitlist: the strip only says so
+    });
+    var pin = document.querySelector('.strip--pin'); if (pin) { var size = function () { html.style.setProperty('--avail-h', pin.offsetHeight + 'px'); }; size(); if (!pin.sized) { pin.sized = 1; addEventListener('resize', size); } }
+    // the date line: each date opens the booking page with those dates filled in
+    document.querySelectorAll('[data-avail-dates]').forEach(function (p) {
+      if (open.length) { var x = open.filter(function (o) { return o.christmas; })[0], by = x ? +x.lastArrival.slice(8) : 0, th = by % 10 === 1 && by !== 11 ? 'st' : by % 10 === 2 && by !== 12 ? 'nd' : by % 10 === 3 && by !== 13 ? 'rd' : 'th';
+        var small = [midweek ? 'Midweek nights are open too.' : '', x ? 'Christmas guests: arrive by the ' + by + th + '.' : ''].filter(Boolean).join(' ');
+        p.hidden = false; p.innerHTML = 'The last of ' + was + ' is going fast: ' + dateLinks() + '. After that, the calendar’s closed until ' + Y + '.' + (small ? '<small>' + small + '</small>' : ''); }
+      else if (p.dataset.availDates === 'full') { p.hidden = false; p.innerHTML = was + ' is full. ' + opens + (T.wait ? ' <a href="' + toWait + '">Get first pick →</a>' : ''); }
+    });
+    // on a phone the home page's photo carries a short pointer to that line (the line itself sits below the first screen)
+    document.querySelectorAll('[data-avail-pill]').forEach(function (p) { p.hidden = false; var a = p.firstElementChild; if (state !== 'open' && !T.wait) { p.hidden = true; return; } a.href = state === 'open' ? toDates : toWait; a.textContent = state === 'open' ? 'Last call for ' + was + '. See the dates' : was + ' is full. Get first pick of ' + Y; });
+    document.querySelectorAll('[data-avail-block]').forEach(function (b) { b.hidden = false; });
+  };
+  window.AA_AVAIL.paint = paint;
+  var run = function () {
+    paint();
+    var form = document.querySelector('[data-waitlist]'), line = document.querySelector('[data-avail-dates]');
+    var toWait = form ? '#' + form.id : T.home + keep + '#waitlist', toDates = line ? '#dates' : T.home + keep + '#dates';
+    // booking buttons never open an empty calendar: they go to the list of open dates, or to the waitlist
+    var base = B.url.split('?')[0];
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (a.href.indexOf(base) !== 0 || a.hasAttribute('data-avail-date') || a.hasAttribute('data-avail-strip') || a.hasAttribute('data-avail-keep') || a.closest('[data-moment]')) return;
+      if (state === 'full' && !T.wait) return;   // nothing open and no waitlist: booking buttons stay as they are and open the booking page
+      a.removeAttribute('target'); a.removeAttribute('rel'); a.href = state === 'open' ? toDates : toWait;
+      if (state === 'full') { var t = a.children.length === 1 && !a.firstElementChild.children.length ? a.firstElementChild : a, said = t.textContent.trim().replace(/\.$/, '');
+        if ((!a.children.length || t !== a) && (said === T.book || said === T.direct)) t.textContent = a.classList.contains('hd__book') ? Y + ' waitlist' : 'Join the ' + Y + ' waitlist'; }
+    });
+    // a link to the waitlist puts the cursor in the email field
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href$="#waitlist"]'); if (a && form && a.pathname === location.pathname) setTimeout(function () { form.querySelector('input[type=email]').focus({ preventScroll: true }); }, 500); });
+    // the sign-up form
+    document.querySelectorAll('[data-waitlist]').forEach(function (f) {
+      var input = f.querySelector('input[type=email]'), err = f.querySelector('.wl__err'), btn = f.querySelector('button'), done = f.parentNode.querySelector('.wl__done');
+      var fail = function (msg) { err.textContent = msg; err.hidden = false; input.setAttribute('aria-invalid', 'true'); input.focus(); };
+      input.addEventListener('input', function () { err.hidden = true; input.removeAttribute('aria-invalid'); });
+      f.addEventListener('submit', function (e) {
+        e.preventDefault(); var v = input.value.trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return fail(v ? 'That doesn’t look like an email address. Please check it.' : 'Please enter your email address.');
+        var body = new URLSearchParams(new FormData(f)); body.set('email', v); body.set('page', location.pathname); btn.disabled = true;
+        fetch(f.getAttribute('action') || '/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: body.toString() })
+          .then(function (r) { if (!r.ok) throw 0; f.hidden = true; done.hidden = false; })
+          .catch(function () { btn.disabled = false; fail('Sorry, that didn’t go through. Please try again in a moment.'); });
+      });
+    });
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})({"active":false,"openDates":[{"from":"2026-12-18","to":"2026-12-20","label":"Dec 18 to 20"},{"from":"2026-12-23","to":"2026-12-26","label":"Christmas","christmas":true,"lastArrival":"2026-12-24","note":"No check-in on Dec 25. Checkout date not shown until the owner confirms Dec 26 or 27."},{"from":"2027-01-15","to":"2027-01-17","label":"Jan 15 to 17"},{"from":"2027-02-12","to":"2027-02-14","label":"Feb 12 to 14"}],"midweekOpen":true,"midweekNights":[["2026-12-01","2026-12-10"],["2026-12-13","2026-12-24"],["2026-12-26","2026-12-26"]],"noCheckIn":["2026-12-25"],"nextYear":2027,"nextYearOpens":null},{"url":"https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true","start":"startdate","end":"enddate","extra":{"adults1":"6","children1":"0"}},{"home":"/","book":"Check dates and book","direct":"","wait":false})</script>
+<script>(function(){var h=document.documentElement,c=h.classList;try{if(matchMedia('(prefers-reduced-motion: reduce)').matches)return}catch(e){return}c.add('mo');setTimeout(function(){if(!c.contains('mo-ok'))c.remove('mo');},3000)})()</script>
+<script src="/motion.js?v=1797377616" defer></script>
+<link rel="stylesheet" href="/shared.css?v=1797377616"><link rel="stylesheet" href="/whats-on/whatson.css?v=1797377616"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Event","name":"UVA baseball vs. Bucknell","url":"https://aftonawaits.com/whats-on/e/uva-baseball-vs-bucknell-disharoon-park-2027-03-05/","startDate":"2027-03-05T15:00:00-05:00","endDate":"2027-03-05","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.","location":{"@type":"Place","name":"Disharoon Park","address":{"@type":"PostalAddress","streetAddress":"Old Ivy Rd","addressLocality":"Charlottesville","addressRegion":"VA","postalCode":"22903","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":38.04552,"longitude":-78.51423}},"organizer":{"@type":"Organization","name":"Disharoon Park"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Weekend planner","item":"https://aftonawaits.com/whats-on/"},{"@type":"ListItem","position":2,"name":"March 2027","item":"https://aftonawaits.com/whats-on/2027-03/"},{"@type":"ListItem","position":3,"name":"UVA baseball vs. Bucknell","item":"https://aftonawaits.com/whats-on/e/uva-baseball-vs-bucknell-disharoon-park-2027-03-05/"}]}</script>
+</head>
+<body data-page="event" data-mood="linen">
+<a class="skip" href="#main">Skip to the page</a>
+<header class="hd" data-mood="evening"><a class="mark" href="/" aria-label="Afton Awaits, home"><picture><source media="(max-width: 374px)" srcset="/img/logo/afton-symbol-dark-v1.svg" width="40" height="40"><source media="(max-width: 520px)" srcset="/img/logo/afton-logo-dark-v1.svg" width="168" height="30"><img src="/img/logo/afton-logo-dark-v1.svg" width="224" height="40" alt=""></picture></a><nav aria-label="Site"><a class="hd__link hd__phone" href="/whats-on/">Weekend planner</a><a class="hd__link hd__nav" href="/farmhouse/">The house</a><a class="hd__tray" id="jump" href="/plan/" data-plan-link="header" hidden>Your weekend · <b id="count"></b></a><a class="hd__book" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true&amp;adults1=6&amp;children1=0" target="_blank" rel="noopener" data-book>Check dates and book<span class="vh"> (opens in a new tab)</span></a><details class="hd__menu"><summary aria-label="Menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><ul><li><a href="/farmhouse/">The house</a></li><li><a class="btn" href="https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true&amp;adults1=6&amp;children1=0" target="_blank" rel="noopener" data-book>Check dates and book<span class="vh"> (opens in a new tab)</span></a></li></ul></details></nav></header>
+<script src="/tray.js?v=1797377616" defer></script>
+<main class="evp w-text" id="main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/whats-on/">Weekend planner</a> › <a href="/whats-on/2027-03/">March 2027</a></nav>
+<p class="evp__when">Friday, March <b>5</b> · <b>3</b> PM</p>
+<h1>UVA baseball vs. Bucknell</h1>
+<p class="evp__meta">Disharoon Park · In Charlottesville · 50 min from the house</p>
+<p class="evp__d">Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.</p>
+<p class="evp__acts"><button type="button" class="save" data-add="event" data-id="uva-baseball-vs-bucknell-disharoon-park-2027-03-05" data-end="2027-03-05" aria-pressed="false" aria-label="Save UVA baseball vs. Bucknell"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span>Save</span></button><span class="savehint">Save it to plan your weekend.</span><a class="evp__out" href="https://virginiasports.com/sports/baseball/schedule" rel="noopener" target="_blank" data-out="source">The venue’s own listing <span aria-hidden="true">↗</span><span class="vh"> (opens in a new tab)</span></a></p>
+<figure class="evp__map"><a href="https://www.google.com/maps/dir/?api=1&destination=38.04552,-78.51423" target="_blank" rel="noopener" aria-label="Directions to Disharoon Park in Google Maps (opens in a new tab)"><span class="evp__mapin"><img src="/img/where-map.webp?v=5" alt="Map of the area around Afton with Disharoon Park and the house marked." loading="lazy" width="1200" height="720"><svg viewBox="0 0 100 60" preserveAspectRatio="none" aria-hidden="true"><circle class="m-house" cx="50" cy="30" r="1.1"/><circle class="m-venue" cx="79.96" cy="17.69" r="1.3"/></svg></span></a><figcaption><span class="k k--venue"></span>Disharoon Park <span class="k k--house"></span>The house (approximate) · Tap the map for directions · Map data © OpenStreetMap contributors, tiles by OpenFreeMap</figcaption></figure>
+<section aria-labelledby="also-h"><h2 class="t-label" id="also-h">Also on Mar 5</h2><ul class="evs"><li class="ev" data-id="uva-softball-vs-appalachian-state-palmer-park-2027-03-05" data-key="uva-softball-vs-appalachian-state-palmer-park-2027-03-05" data-day="2027-03-05" data-cats="sports" data-mins="51" data-ll="38.04639,-78.51031">
+<a class="ev__a" href="/whats-on/e/uva-softball-vs-appalachian-state-palmer-park-2027-03-05/"><span class="ev__t">12:30 PM</span>
+<span class="ev__b"><span class="ev__h">UVA softball vs. Appalachian State</span><span class="ev__m">Palmer Park · In Charlottesville · 51 min · UVA sports</span></span></a>
+<button type="button" class="save" data-add="event" data-id="uva-softball-vs-appalachian-state-palmer-park-2027-03-05" data-end="2027-03-05" aria-pressed="false" aria-label="Save UVA softball vs. Appalachian State"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span>Save</span></button></li>
+<li class="ev" data-id="uva-softball-vs-rutgers-palmer-park-2027-03-05" data-key="uva-softball-vs-rutgers-palmer-park-2027-03-05" data-day="2027-03-05" data-cats="sports" data-mins="51" data-ll="38.04639,-78.51031">
+<a class="ev__a" href="/whats-on/e/uva-softball-vs-rutgers-palmer-park-2027-03-05/"><span class="ev__t">3 PM</span>
+<span class="ev__b"><span class="ev__h">UVA softball vs. Rutgers</span><span class="ev__m">Palmer Park · In Charlottesville · 51 min · UVA sports</span></span></a>
+<button type="button" class="save" data-add="event" data-id="uva-softball-vs-rutgers-palmer-park-2027-03-05" data-end="2027-03-05" aria-pressed="false" aria-label="Save UVA softball vs. Rutgers"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span>Save</span></button></li>
+<li class="ev" data-id="tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05" data-key="tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05" data-day="2027-03-05" data-cats="beer-cider" data-mins="12" data-eve data-ll="37.88183,-78.90541">
+<a class="ev__a" href="/whats-on/e/tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05/"><span class="ev__t">6 PM</span>
+<span class="ev__b"><span class="ev__h">TV Trivia: Stranger Things</span><span class="ev__m">Bold Rock Hard Cider · 12 min · Beer &amp; cider</span></span></a>
+<button type="button" class="save" data-add="event" data-id="tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05" data-end="2027-03-05" aria-pressed="false" aria-label="Save TV Trivia: Stranger Things"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21Z"/></svg><span>Save</span></button></li></ul></section>
+<p class="bridge"><a href="/farmhouse/">Staying nearby? The farmhouse is 50 minutes away →</a></p>
+<p class="evp__src">Listed by Virginia Athletics · last checked December 15</p>
+</main>
+<footer class="ft" data-mood="evening">
+<p class="mark"><img src="/img/logo/afton-logo-dark-v1.svg" width="246" height="44" alt="Afton Awaits"></p>
+<p class="ft__where">Afton, Nelson County, Virginia · Hosted by Jamie of Be Still Getaways</p>
+<p class="ft__links"><a href="mailto:hello@bestillgetaways.com" data-out="contact">hello@bestillgetaways.com</a><a class="iglink ft__ig" href="https://www.instagram.com/afton.awaits/" target="_blank" rel="noopener" aria-label="Afton Awaits on Instagram (opens in a new tab)"><svg class="ig" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg><span>@afton.awaits</span></a><a href="/whats-on/submit/">Send us an event</a><a href="/privacy/">Privacy</a></p>
+<p class="ft__note">Updated December 15 from 20 venues. Times can change, so check with the venue.</p>
+</footer>
+</body>
+</html>

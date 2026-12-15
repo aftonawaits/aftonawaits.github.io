@@ -423,5 +423,25 @@
   "id": "mac-s-country-store",
   "name": "Mac's Country Store",
   "to": "groceries-and-provisions"
+ },
+ {
+  "id": "alamo-cinema",
+  "name": "Alamo Cinema",
+  "to": ""
+ },
+ {
+  "id": "regal-stonefield",
+  "name": "Regal Stonefield",
+  "to": ""
+ },
+ {
+  "id": "violet-crown",
+  "name": "Violet Crown",
+  "to": ""
+ },
+ {
+  "id": "the-paramount-theater",
+  "name": "The Paramount Theater",
+  "to": ""
  }
 ]

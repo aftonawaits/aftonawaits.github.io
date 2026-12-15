@@ -57,7 +57,7 @@
     $$('.mapt [data-map]').forEach(function (b) { b.setAttribute('aria-pressed', (b.dataset.map === '1') === S.map ? 'true' : 'false'); });
     if (push !== false && !shared) { var p = new URLSearchParams(); if (both && S.view === 'places') p.set('view', 'places'); if (ev && !fixed && S.when !== 'weekend') p.set('when', S.when); if (ev && S.when === 'dates') { p.set('from', S.from); p.set('to', S.to); }
       var base = root.dataset.cat || '', cs = Array.from(S.cats).join(','); if (cs !== base) p.set('cat', cs); if (S.flags.size) p.set('f', Array.from(S.flags).join(',')); if (S.map) p.set('map', '1'); var s = p.toString(), u = location.pathname + (s ? '?' + s : ''); if (push === 'step') history.pushState(null, '', u); else history.replaceState(null, '', u + (location.hash && !ev ? location.hash : '')); }
-    size(); if (S.map) drawPins(); };
+    size(); edges(); spyAt = null; spy(); if (S.map) drawPins(); };
   var bar = $('[data-bar]'), swb = $('[data-swb]'), size = function () { var st = doc.documentElement.style, sw = swb ? swb.offsetHeight : 0, stuck = getComputedStyle(bar).position === 'sticky'; st.setProperty('--sw-h', sw + 'px'); st.setProperty('--bar-h', (sw + (stuck ? bar.offsetHeight : 0)) + 'px'); }; addEventListener('resize', size);
   addEventListener('popstate', function () { if (!both) return; var v = new URLSearchParams(location.search).get('view') === 'places' ? 'places' : 'events'; if (v !== S.view) { S.view = v; S.cats.clear(); apply(false); } });
 
@@ -87,7 +87,7 @@
   var form = doc.querySelector('[data-email-form]'); if (form) form.addEventListener('submit', function (e) { e.preventDefault(); fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw 0; form.querySelector('.wl2__row').hidden = true; form.querySelector('.wl2__done').hidden = false; if (window.aaTrack) window.aaTrack('email_signup', { list: 'this-weekend' }); }).catch(function () { form.submit(); }); });
 
   // ---- the map: loaded only when asked for. A sticky column on a desktop; a full-screen dialog on a phone. ----
-  var map, pins = [], lib, box = $('[data-map]'), mapd = $('[data-mapd]'), slot = $('[data-mapslot]'), home = box.parentNode, card = $('[data-mapcard]'), phone = matchMedia('(max-width: 899px)');
+  var map, pins = [], lib, box = $('[data-mapbox]'), mapd = $('[data-mapd]'), slot = $('[data-mapslot]'), home = box.parentNode, card = $('[data-mapcard]'), phone = matchMedia('(max-width: 899px)');
   var setMap = function () { var on = S.map; card.hidden = true;
     if (on && phone.matches) { slot.appendChild(box); box.hidden = false; if (!mapd.open) mapd.showModal(); }
     else { if (mapd.open) mapd.close(); if (box.parentNode !== home) home.appendChild(box); box.hidden = !on; }
@@ -114,7 +114,24 @@
       pins.push({ ll: ll, el: el, m: new maplibregl.Marker({ element: el }).setLngLat([+c[1], +c[0]]).addTo(map) }); }); };
   root.addEventListener('mouseover', function (e) { var r = e.target.closest('.ev, .pc'); if (!pins.length) return; pins.forEach(function (p) { p.el.classList.toggle('is-hot', !!r && r.dataset.ll === p.ll); }); });
 
-  setMap(); apply(false); addEventListener('load', size);
+  // the chip row: a fade on the side that has more, and an arrow to it on a desktop
+  var sc = $('[data-chipscroll]'), nextB = $('[data-chips-next]'), calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var edges = function () { if (!sc) return; var more = sc.scrollWidth - sc.clientWidth - sc.scrollLeft > 8; sc.classList.toggle('can-r', more); sc.classList.toggle('can-l', sc.scrollLeft > 8); if (nextB) nextB.hidden = !more; };
+  if (sc) { sc.addEventListener('scroll', edges, { passive: true }); addEventListener('resize', edges); }
+  if (nextB) nextB.addEventListener('click', function () { sc.scrollBy({ left: sc.clientWidth * 0.7, behavior: calm.matches ? 'auto' : 'smooth' }); });
+  // Places: the chip for the section on screen is marked, and kept in sight in the chip row
+  var spyAt = null, spy = function () { if (S.view !== 'places' || !jumps.length) return; var line = (parseFloat(getComputedStyle(doc.documentElement).scrollPaddingTop) || 0) + 44, cur = '';   // where a jump lands a section, with room for the switch having shrunk since
+   
+    secs.forEach(function (s) { if (!s.hidden && s.getBoundingClientRect().top <= line) cur = s.dataset.sec; });
+    if (cur === spyAt) return; spyAt = cur;
+    jumps.forEach(function (a) { if (a.dataset.jump !== cur) return a.removeAttribute('aria-current'); a.setAttribute('aria-current', 'true');
+      if (sc) { var ar = a.getBoundingClientRect(), sr = sc.getBoundingClientRect(); if (ar.left < sr.left + 16 || ar.right > sr.right - 48) sc.scrollLeft += ar.left - sr.left - 24; } }); };
+  // a desktop: once the switch is stuck under the header it is one 44px row, without its small labels
+  var mark = doc.createElement('div'), wideQ = matchMedia('(min-width: 900px)'); if (swb) swb.parentNode.insertBefore(mark, swb);
+  var stick = function () { if (!swb) return; var hd = 64, top = mark.getBoundingClientRect().top, on = swb.classList.contains('is-stuck'), want = wideQ.matches && (on ? top < hd : top < hd - 24); if (want !== on) { swb.classList.toggle('is-stuck', want); size(); } };
+  var tick = 0; addEventListener('scroll', function () { if (tick) return; tick = requestAnimationFrame(function () { tick = 0; stick(); spy(); }); }, { passive: true }); addEventListener('resize', stick);
+
+  setMap(); apply(false); stick(); addEventListener('load', function () { size(); edges(); });
   // a link straight to a section (/whats-on/?view=places#sec-wineries) lands on it once the sections have settled
   if (S.view === 'places' && /^#sec-/.test(location.hash)) { var tg = doc.getElementById(location.hash.slice(1)); if (tg) setTimeout(function () { tg.scrollIntoView({ block: 'start' }); }, 60); }
 })();

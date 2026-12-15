@@ -17,7 +17,7 @@
   var cur = function () { return shared ? shared.basket : A.basket(); };
   var range = function (it) { if (shared) return shared.from ? [shared.from, shared.to] : A.auto(it); return A.dates(it); };
 
-  var want = '', steps = false;   // want: the day the tray is showing things for; steps: the finished guide is open again
+  var want = '', steps = false, badDates = false;   // badDates: the date fields hold something wrong, so they are left as typed   // want: the day the tray is showing things for; steps: the finished guide is open again
   var guideLink = function (a, z) { return '/whats-on/?when=dates&from=' + a + '&to=' + z; };
   var D = null, drive = null, viewed = false, mapDay = '', V = null;   // V: what is on the page now (days, placed, loose)
   var short = function (d) { return fmt(d, { weekday: 'short' }); }, long = function (d) { return fmt(d, { weekday: 'long' }); };
@@ -29,7 +29,7 @@
 
   // ---- lay the list out: which things are on which day, and which are on no day ----
   var layout = function () { var it = A.items(D, cur()), r = range(it), days = [], d;
-    if (r) for (d = r[0]; d <= r[1] && days.length < 14; d = next(d)) days.push(d);
+    if (r) for (d = r[0]; d <= r[1] && days.length < 15; d = next(d)) days.push(d);   // up to 14 nights
     var by = {}, loose = [], out = 0; days.forEach(function (x) { by[x] = { timed: [], rest: [], put: [] }; });
     it.ev.forEach(function (i) { var x = A.dayOf(i.e); if (by[x]) by[x][A.noTime(i.e) ? 'rest' : 'timed'].push(i); else { i.outside = true; out++; loose.push(i); } });
     it.any.forEach(function (i) { var x = i.b.on; if (x && by[x] && runsOn(i, x)) by[x].put.push(i); else { if (x && r) { i.outside = true; out++; } loose.push(i); } });
@@ -46,19 +46,27 @@
     var chips = !ro() && movable(i) && !(i.b.on && v.by[i.b.on]) && v.days.length && v.days.length <= 7 ? '<span class="pi__chips" role="group" aria-label="Put ' + esc(i.name) + ' on a day">' + v.days.filter(function (d) { return runsOn(i, d); }).map(function (d) { return '<button type="button" class="chip' + (d === want ? ' is-want' : '') + '" data-move="' + d + '">' + esc(short(d)) + '</button>'; }).join('') + '</span>' : '';
     return '<li class="pi" data-type="' + i.b.type + '" data-id="' + esc(i.b.id) + '"' + (!ro() && movable(i) ? ' draggable="true"' : '') + '><span class="pi__t">' + (i.n ? '<b class="pi__n" aria-hidden="true">' + i.n + '</b>' : '') + esc(time || '') + '</span><span class="pi__b"><a href="' + esc(i.url) + '">' + esc(i.name) + '</a>' + (meta ? '<small>' + esc(meta) + '</small>' : '') + chips + '</span><span class="pi__c">' + moveMenu(i, v) + (ro() ? '' : '<button type="button" class="pi__rm" data-drop aria-label="Remove ' + esc(i.name) + '">Remove</button>') + '</span></li>'; };
 
+  // a shared weekend: the events on it that are over are listed, not dropped without a word (names from the ledger of past events)
+  var past = null, askedPast = false, drawGone = function (v) { var box = $('[data-gone]', root), lost = shared && !example ? v.it.lost : []; box.hidden = !lost.length; if (!lost.length) return;
+    if (!past && !askedPast) { askedPast = true; fetch('/whats-on/past.json').then(function (r) { return r.json(); }).then(function (j) { past = j; draw(); }).catch(function () { past = {}; draw(); }); }
+    $('ul', box).innerHTML = lost.map(function (x) { var id = x.id, was = past && (past[id] || past[id.replace(/-\d{4}-\d\d-\d\d$/, '')]), key = was && past[id] ? id : id.replace(/-\d{4}-\d\d-\d\d$/, '');
+      if (x.e) return '<li><span>' + esc(x.e.title) + '</span><small>' + esc([A.dayShort(x.e.through || A.dayOf(x.e)), x.e.venueName].filter(Boolean).join(' · ')) + '</small></li>';
+      if (was) return '<li><a href="/whats-on/e/' + esc(key) + '/">' + esc(was.title) + '</a><small>' + esc([A.dayShort(was.through || was.day), was.venue].filter(Boolean).join(' · ')) + '</small></li>';
+      return '<li><span>An event that is no longer listed</span></li>'; }).join(''); };
   var draw = window.aaPlanDraw = function () { if (!D) return; var v = V = layout(), r = v.r, h = '';
     $('[data-empty]', root).hidden = !!v.n || ro(); $('[data-body]', root).hidden = !v.n;
     // the shared banner
     var sb = $('[data-shared]', root); sb.hidden = !shared; if (shared) { $('[data-shared-gone]', sb).hidden = example || !v.it.gone; $('[data-shared-btns]', sb).hidden = example || looking || !v.n; var xb = $('[data-example-btns]', sb); xb.hidden = !example; if (example && !xb.firstChild) xb.innerHTML = '<a class="btn" href="/whats-on/">Start your own</a>'; if (example) $('[data-shared-msg]', sb).textContent = 'This is an example.'; if (!v.n && !example) $('[data-shared-msg]', sb).textContent = 'Nothing on this shared weekend is still coming up.'; }
+    drawGone(v);
     if (!v.n) return;
     // the three steps, and the way back to the guide with the dates kept
     var S = A.read(), gd = $('[data-guide]', root), ad = $('[data-add-more]', root); gd.hidden = ro(); ad.parentNode.hidden = ro(); ad.href = r ? guideLink(r[0], r[1]) : '/whats-on/';
-    if (!ro()) { var done = [!!S.dates, !v.loose.length, !!S.sent], all = done[0] && done[1] && done[2];
+    if (!ro()) { var done = [!!r, !v.loose.length, !!S.sent], all = done[0] && done[1] && done[2];
       gd.innerHTML = (all ? '<p>Plan complete. <button type="button" data-steps aria-expanded="' + steps + '">' + (steps ? 'Hide steps' : 'Show steps') + '</button></p>' : '') + (all && !steps ? '' : '<ol aria-label="Three steps">' + ['Set your dates', 'Put places on a day', 'Share it with your group'].map(function (t, k) { return '<li' + (done[k] ? ' class="is-done"' : '') + '>' + t + (done[k] ? '<span class="vh"> (done)</span>' : '') + '</li>'; }).join('') + '</ol>'); }
     var dh = $('[data-draghint]', root); dh.hidden = ro() || S.dragOff || v.n < 2;
     if (want && (v.days.indexOf(want) < 0 || !v.loose.some(function (i) { return movable(i) && runsOn(i, want); }))) want = '';
     // dates
-    var f = $('[data-from]', root), z = $('[data-to]', root); if (doc.activeElement !== f && doc.activeElement !== z) { f.value = r ? r[0] : ''; z.value = r ? r[1] : ''; } f.min = today; f.disabled = z.disabled = ro();
+    var f = $('[data-from]', root), z = $('[data-to]', root); if (!badDates && doc.activeElement !== f && doc.activeElement !== z) { f.value = r ? r[0] : ''; z.value = r ? r[1] : ''; } f.min = today; f.disabled = z.disabled = ro();
     var o = $('[data-out]', root); o.hidden = !v.out; if (v.out) o.innerHTML = esc(A.things(v.out) + (v.out === 1 ? ' is' : ' are') + ' outside these dates.') + ' <button type="button" data-show-out>Show ' + (v.out === 1 ? 'it' : 'them') + '</button>';
     // the days
     v.days.forEach(function (d) { var g = v.by[d], w = A.wx(d), rows = '', prev = null;
@@ -67,11 +75,12 @@
       h += '<section class="pd" data-drop-day="' + d + '" aria-labelledby="pd-' + d + '"><h2 id="pd-' + d + '">' + esc(A.dayName(d)) + '</h2>' + (w ? '<p class="pd__wx">' + esc(w) + '</p>' : '') + (rows ? '<ul>' + rows + '</ul>' : '<p class="pd__none"><span>Nothing on ' + esc(long(d)) + ' yet.</span>' + (ro() ? '' : (v.loose.some(function (i) { return movable(i) && runsOn(i, d); }) ? ' <button type="button" data-from-saved="' + d + '">Add from your saved places</button>' : '') + ' <a href="' + guideLink(d, d) + '">Find something for ' + esc(long(d)) + '</a>') + '</p>') + '</section>'; });
     $('[data-days]', root).innerHTML = h;
     var tray = $('[data-tray]', root), shown = want ? v.loose.filter(function (i) { return movable(i) && runsOn(i, want); }) : v.loose; tray.hidden = !v.loose.length && ro();
-    $('[data-tray-line]', tray).innerHTML = !v.loose.length ? 'Everything has a day.' : want ? 'Saved places that can go on ' + esc(long(want)) + '. <button type="button" data-from-saved="">Show all ' + v.loose.length + '</button>' : ro() ? 'Saved places and events outside these dates.' : 'Saved places and events outside your dates. Choose a day for each.';
-    $('ul', tray).innerHTML = shown.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e))) : ''); }).join('');
+    var tl = $('[data-tray-line]', tray); tl.innerHTML = !v.loose.length ? 'Everything has a day.' : want ? 'Saved places that can go on ' + esc(long(want)) + '. <button type="button" data-from-saved="">Show all ' + v.loose.length + '</button>' : ro() ? '' : 'Choose a day for each.'; tl.hidden = !tl.innerHTML;
+    // only a dated event that falls outside the dates is marked, with its date
+    $('ul', tray).innerHTML = shown.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e)) + (r ? ' · outside ' + (ro() ? 'these' : 'your') + ' dates' : '')) : ''); }).join('');
     $('[data-acts]', root).hidden = ro(); $('[data-acts-note]', root).hidden = ro();
     // where to stay: one line
-    var st = $('[data-stay]', root), first = null; v.days.some(function (d) { return (first = v.by[d].all[0]); }); first = first || v.loose[0];
+    var st = $('[data-stay]', root), first = null; v.days.some(function (d) { return (first = v.by[d].all[0]); });
     st.hidden = !r; if (r) { var open = A.isOpen(r[0], r[1]), m = first && D.M[first.place];
       // a dated link only when the owners' calendar says every night is open; booked says so; unknown asks without dates
       st.innerHTML = open === false ? 'Afton Awaits is booked those dates.' : 'Need somewhere to stay those nights? ' + (m != null ? 'Afton Awaits is ' + m + (m === 1 ? ' minute' : ' minutes') + ' from your first stop. ' : '') + '<a data-book data-place="plan" target="_blank" rel="noopener" href="' + esc(open ? A.bookLink(r[0], r[1]) : A.bookLink()) + '">' + (open ? 'Check ' + esc(span(r[0], r[1])) : 'Check dates at Afton Awaits') + ' <span aria-hidden="true">→</span><span class="vh"> (opens in a new tab)</span></a>'; A.dress(); }
@@ -118,7 +127,8 @@
   var toast = function (t) { var el = $('[data-toast]', root); el.textContent = t; el.hidden = false; say(t); setTimeout(function () { el.hidden = true; }, 2400); };
 
   // ---- a shared weekend: copy it into this browser's own, or just look ----
-  var copy = function () { if (example) return; var s = A.read(), b = s.basket || []; shared.basket.forEach(function (x) { if (find(b, x.type, x.id) < 0) b.push(x.on ? { type: x.type, id: x.id, on: x.on } : { type: x.type, id: x.id }); });
+  var liveShared = function () { return V ? ordered(V).map(function (i) { return i.b; }) : []; };
+  var copy = function () { if (example) return; var s = A.read(), b = s.basket || []; liveShared().forEach(function (x) { if (find(b, x.type, x.id) < 0) b.push(x.on ? { type: x.type, id: x.id, on: x.on } : { type: x.type, id: x.id }); });
     s.basket = b; if (!s.dates && shared.from) s.dates = { from: shared.from, to: shared.to }; A.write(s); track('plan_copy', { items: shared.basket.length }); shared = null; history.replaceState(null, '', '/plan/'); A.paint(); say('Copied. ' + A.things(A.count()) + ' in your weekend.'); };
 
   root.addEventListener('click', function (e) { var t = e.target, li = t.closest('.pi'), b;
@@ -133,7 +143,10 @@
     if ((b = t.closest('[data-mapday]'))) { mapDay = b.dataset.mapday; $$('[data-mapday]', root).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); return drawMap(); }
     if ((b = t.closest('[role=tab]'))) return tab(b.dataset.tab, true);
     if (t.closest('[data-look]')) { looking = true; draw(); return say('Just looking. Nothing of yours has changed.'); }
-    if (t.closest('[data-copy]')) { var mine = A.count(); if (!mine) return copy(); $('[data-shared-btns]', root).hidden = true; var ask = $('[data-shared-ask]', root); ask.hidden = false; $('[data-ask-text]', ask).textContent = 'Add these ' + V.n + ' to your ' + mine + '?'; return $('[data-copy-yes]', ask).focus(); }
+    if (t.closest('[data-copy]')) { var mine = A.count(); if (!mine) return copy(); var own = A.basket(), all = liveShared(), fresh = all.filter(function (x) { return find(own, x.type, x.id) < 0; }).length, dup = all.length - fresh;
+      $('[data-shared-btns]', root).hidden = true; var ask = $('[data-shared-ask]', root), yes = $('[data-copy-yes]', ask), no = $('[data-copy-no]', ask); ask.hidden = false; yes.hidden = !fresh; no.textContent = fresh ? 'Cancel' : 'OK';
+      $('[data-ask-text]', ask).textContent = !fresh ? 'You already have everything in this plan.' : !dup ? 'Add these ' + fresh + ' to your ' + mine + '?' : 'Add ' + fresh + (fresh === 1 ? ' new one' : ' new ones') + ' to your weekend? ' + dup + (dup === 1 ? ' is' : ' are') + ' already in it.';
+      return (fresh ? yes : no).focus(); }
     if (t.closest('[data-copy-yes]')) { $('[data-shared-ask]', root).hidden = true; return copy(); }
     if (t.closest('[data-copy-no]')) { $('[data-shared-ask]', root).hidden = true; $('[data-shared-btns]', root).hidden = false; return $('[data-copy]', root).focus(); }
     if (t.closest('a[data-place="plan"]')) return track('plan_book_click', {});
@@ -152,8 +165,10 @@
 
   // dates: the days follow as soon as both are set
   $('[data-dates]', root).addEventListener('submit', function (e) { e.preventDefault(); });
-  $('[data-dates]', root).addEventListener('change', function () { if (ro()) return; var a = $('[data-from]', root).value, z = $('[data-to]', root).value, er = $('[data-err]', root), msg = !a || !z ? '' : !(a < z) ? 'Leave has to be after Arrive.' : (Date.parse(z) - Date.parse(a)) / 864e5 > 13 ? 'Two weeks is the longest stay this page lays out.' : '';
-    er.textContent = msg; er.hidden = !msg; if (msg || !a || !z) return; var s = A.read(); s.dates = { from: a, to: z }; A.write(s); draw(); track('plan_dates_set', {}); say('Dates changed.' + (V.out ? ' ' + A.things(V.out) + (V.out === 1 ? ' is' : ' are') + ' outside these dates.' : '')); });
+  $('[data-dates]', root).addEventListener('change', function () { if (ro()) return; var f = $('[data-from]', root), t = $('[data-to]', root), a = f.value, z = t.value, er = $('[data-err]', root), md = function (d) { return fmt(d, { month: 'short', day: 'numeric' }); };
+    var msg = !a || !z ? '' : a < today || z < today ? 'Pick dates from today on.' : z < a ? 'Leave is before Arrive. Pick a leave date on or after ' + md(next(a)) + '.' : z === a ? 'Leave is the same day as Arrive. Pick a leave date on or after ' + md(next(a)) + '.' : (Date.parse(z) - Date.parse(a)) / 864e5 > 14 ? 'Plans can be up to 14 nights.' : '';
+    er.textContent = msg; er.hidden = !msg; badDates = !!msg || !a || !z; [f, t].forEach(function (x) { if (msg) x.setAttribute('aria-invalid', 'true'); else x.removeAttribute('aria-invalid'); });
+    if (badDates) return; var s = A.read(); s.dates = { from: a, to: z }; A.write(s); draw(); track('plan_dates_set', {}); say('Dates changed.' + (V.out ? ' ' + A.things(V.out) + (V.out === 1 ? ' is' : ' are') + ' outside these dates.' : '')); });
 
   // drag and drop between days (desktop); the Move menu does the same everywhere
   var drag = null;

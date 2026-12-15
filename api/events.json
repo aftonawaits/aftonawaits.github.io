@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:47:04.337Z",
+ "updated": "2026-12-15T23:30:56.747Z",
  "events": [
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery",
@@ -27,7 +27,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -74,7 +74,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -121,7 +121,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-pkdk6",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -156,7 +156,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trail-run-club-3-arzr5-9awbt-sxbml-e7w32-brbnj-hkzxy-ctnly-febp5-ewk57-zx8jt-b9kc2-fkm5h-zyhxc-nmte2",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -174,9 +174,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -190,7 +190,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-its-beginning-to-look-a-lot-like-murder",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -224,7 +224,7 @@
      "id": "forwarded",
      "name": "Glass Hollow Studios",
      "url": "https://glasshollow.com",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -261,7 +261,7 @@
      "id": "forwarded",
      "name": "Pollak Vineyards",
      "url": "https://www.pollakvineyards.com",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -299,7 +299,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-greg-ward-1-dpj3d",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -317,9 +317,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -333,7 +333,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-christmas-classics-movie-nights-home-alone-zdlcb",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -367,7 +367,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -404,7 +404,7 @@
      "id": "forwarded",
      "name": "Glass Hollow Studios",
      "url": "https://glasshollow.com",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -442,7 +442,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-shane-click/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.9,
@@ -477,7 +477,7 @@
      "id": "valley-road",
      "name": "Valley Road Vineyards",
      "url": "https://www.valleyroadwines.com/calendar/live-music-with-john-and-jim-s5t9w-ejp48",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -512,7 +512,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.8,
@@ -530,7 +530,7 @@
    "recurrence": null,
    "placeId": "blue-mountain-barrel-house",
    "venueName": "Blue Mountain Barrel House",
-   "address": "",
+   "address": "Cooperative Way, Arrington, VA 22922",
    "lat": 37.71026,
    "lng": -78.94369,
    "categories": [
@@ -548,7 +548,7 @@
      "id": "forwarded",
      "name": "Blue Mountain Barrel House",
      "url": "https://bluemountainbrewery.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -584,7 +584,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-kurt-crandall-4lhyt",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -620,13 +620,13 @@
      "id": "king-family",
      "name": "King Family Vineyards",
      "url": "https://kingfamilyvineyards.com/event/holiday-drone-show/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     },
     {
      "id": "forwarded",
      "name": "King Family Vineyards",
      "url": null,
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.95,
@@ -660,7 +660,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -698,7 +698,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.8,
@@ -716,7 +716,7 @@
    "recurrence": null,
    "placeId": "hazy-mountain-vineyards-brewery",
    "venueName": "Hazy Mountain Vineyards & Brewery",
-   "address": "",
+   "address": "240 Hazy Mountain Ln, Afton, VA 22920",
    "lat": 38.0188,
    "lng": -78.8091,
    "categories": [
@@ -733,7 +733,7 @@
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
      "url": "https://www.hazy-mountain.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -768,7 +768,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -779,6 +779,45 @@
    "status": "published",
    "ownerPick": true,
    "mins": 34,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-stony-brook-john-paul-jones-arena-2026-12-22",
+   "title": "UVA women’s basketball vs. Stony Brook",
+   "description": "Virginia women’s basketball hosts Stony Brook at John Paul Jones Arena in Charlottesville.",
+   "start": "2026-12-22T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
    "area": "In Charlottesville"
   },
   {
@@ -807,7 +846,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zeze5",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -842,7 +881,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-rob-midnight/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.9,
@@ -877,7 +916,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.8,
@@ -911,7 +950,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/karaoke-night-5-l3pwe-596xk-8ezzm-cfenf",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -946,13 +985,52 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
    "mins": 3
+  },
+  {
+   "id": "uva-women-s-basketball-vs-norfolk-state-john-paul-jones-arena-2026-12-28",
+   "title": "UVA women’s basketball vs. Norfolk State",
+   "description": "Virginia women’s basketball hosts Norfolk State at John Paul Jones Arena in Charlottesville.",
+   "start": "2026-12-28T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "trivia-night-starr-hill-brewery-2026-12-29",
@@ -980,7 +1058,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zah3x",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1016,7 +1094,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -1030,12 +1108,51 @@
    "area": "In Charlottesville"
   },
   {
+   "id": "uva-women-s-basketball-vs-duke-john-paul-jones-arena-2026-12-31",
+   "title": "UVA women’s basketball vs. Duke",
+   "description": "Virginia women’s basketball hosts Duke at John Paul Jones Arena in Charlottesville.",
+   "start": "2026-12-31T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
    "id": "new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31",
    "title": "New Year's Eve Fireworks at Wintergreen Resort",
    "description": "",
-   "start": "2026-12-31",
+   "start": "2026-12-31T22:00:00-05:00",
    "end": null,
-   "allDay": true,
+   "allDay": false,
    "recurrence": null,
    "placeId": "wintergreen-resort",
    "venueName": "Wintergreen Resort",
@@ -1055,7 +1172,44 @@
      "id": "forwarded",
      "name": "Wintergreen Resort",
      "url": "https://www.wintergreenresort.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 27
+  },
+  {
+   "id": "karaoke-night-devils-backbone-basecamp-brewpub-2027-01-01",
+   "title": "Karaoke Night",
+   "description": "Details: https://nelson-county-events.com/events/month/2027-01/",
+   "start": "2027-01-01",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "devils-backbone-basecamp-brewpub",
+   "venueName": "Devils Backbone Basecamp Brewpub",
+   "address": "200 Mosbys Run, Roseland, VA 22967",
+   "lat": 37.87133,
+   "lng": -78.91993,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Devils Backbone Basecamp Brewpub",
+     "url": "https://www.dbbrewingcompany.com/location/basecamp-brewpub-meadows",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -1064,7 +1218,44 @@
     "no start time"
    ],
    "status": "published",
-   "mins": 27
+   "mins": 13
+  },
+  {
+   "id": "karaoke-wood-ridge-farm-brewery-2027-01-01",
+   "title": "Karaoke",
+   "description": "Details: https://nelson-county-events.com/events/month/2027-01/",
+   "start": "2027-01-01",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wood-ridge-farm-brewery",
+   "venueName": "Wood Ridge Farm Brewery",
+   "address": "",
+   "lat": 37.84028,
+   "lng": -78.82369,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Wood Ridge Farm Brewery",
+     "url": "https://woodridgefarmbreweryva.com/",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 14
   },
   {
    "id": "winter-wander-spca-night-2027-01-01",
@@ -1093,7 +1284,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -1133,7 +1324,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -1147,6 +1338,122 @@
    "area": "In Charlottesville"
   },
   {
+   "id": "live-music-jon-spear-afton-mountain-vineyards-2027-01-02",
+   "title": "Live music: Jon Spear",
+   "description": "",
+   "start": "2027-01-02T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "afton-mountain-vineyards",
+   "venueName": "Afton Mountain Vineyards",
+   "address": "234 Vineyard Ln, Afton, VA 22920",
+   "lat": 38.00966,
+   "lng": -78.85512,
+   "categories": [
+    "music",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Afton Mountain Vineyards",
+     "url": "https://www.aftonmountainvineyards.com/",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 13
+  },
+  {
+   "id": "uva-men-s-basketball-vs-smu-john-paul-jones-arena-2027-01-02",
+   "title": "UVA men’s basketball vs. SMU",
+   "description": "Virginia men’s basketball hosts SMU at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-02T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-03",
+   "title": "UVA women’s basketball vs. Georgia Tech",
+   "description": "Virginia women’s basketball hosts Georgia Tech at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-03T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
    "id": "cider-music-bingo-bold-rock-hard-cider-2027-01-07",
    "title": "Cider Music Bingo",
    "description": "",
@@ -1156,9 +1463,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "music",
     "beer-cider"
@@ -1173,13 +1480,50 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "homecoming-weekend-wintergreen-resort-2027-01-08",
+   "title": "Homecoming Weekend",
+   "description": "",
+   "start": "2027-01-08",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wintergreen-resort",
+   "venueName": "Wintergreen Resort",
+   "address": "Cedar Cliffs North Trail, Wintergreen, VA 22958",
+   "lat": 37.91761,
+   "lng": -78.93953,
+   "categories": [
+    "outdoors"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "outdoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Wintergreen Resort",
+     "url": "https://www.wintergreenresort.com/",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 27
   },
   {
    "id": "rock-trivia-classic-rock-legends-bold-rock-hard-cider-2027-01-08",
@@ -1191,9 +1535,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1207,13 +1551,52 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-women-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-10",
+   "title": "UVA women’s basketball vs. Virginia Tech",
+   "description": "Virginia women’s basketball hosts Virginia Tech at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-10T14:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "a-starfall-dinner-hazy-mountain-vineyards-brewery-2027-01-11",
@@ -1225,7 +1608,7 @@
    "recurrence": null,
    "placeId": "hazy-mountain-vineyards-brewery",
    "venueName": "Hazy Mountain Vineyards & Brewery",
-   "address": "",
+   "address": "240 Hazy Mountain Ln, Afton, VA 22920",
    "lat": 38.0188,
    "lng": -78.8091,
    "categories": [
@@ -1242,7 +1625,7 @@
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
      "url": "https://www.hazy-mountain.com/",
-     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
      "venueSite": true
     }
    ],
@@ -1254,6 +1637,82 @@
    "mins": 11
   },
   {
+   "id": "uva-men-s-basketball-vs-boston-college-john-paul-jones-arena-2027-01-13",
+   "title": "UVA men’s basketball vs. Boston College",
+   "description": "Virginia men’s basketball hosts Boston College at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-13T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "line-dancing-basic-city-beer-co-2027-01-14",
+   "title": "Line Dancing",
+   "description": "Details: https://weekendr.info/venues/basic-city-beer-co",
+   "start": "2027-01-14",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-15T23:30:56.747Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 19
+  },
+  {
    "id": "rock-trivia-one-hit-wonders-bold-rock-hard-cider-2027-01-15",
    "title": "Rock Trivia: One-Hit Wonders",
    "description": "",
@@ -1263,9 +1722,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1279,13 +1738,52 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-women-s-basketball-vs-wake-forest-john-paul-jones-arena-2027-01-21",
+   "title": "UVA women’s basketball vs. Wake Forest",
+   "description": "Virginia women’s basketball hosts Wake Forest at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-21T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-01-21",
@@ -1297,9 +1795,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1313,7 +1811,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1331,9 +1829,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1347,13 +1845,91 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-27",
+   "title": "UVA men’s basketball vs. Georgia Tech",
+   "description": "Virginia men’s basketball hosts Georgia Tech at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-27T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-cal-john-paul-jones-arena-2027-01-28",
+   "title": "UVA women’s basketball vs. Cal",
+   "description": "Virginia women’s basketball hosts Cal at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-28T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28",
@@ -1365,9 +1941,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1381,7 +1957,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1399,9 +1975,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1415,7 +1991,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx-mjwty",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1433,9 +2009,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1449,7 +2025,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1467,9 +2043,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "music",
     "beer-cider"
@@ -1484,13 +2060,52 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1-k4846",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-30",
+   "title": "UVA men’s basketball vs. Virginia Tech",
+   "description": "Virginia men’s basketball hosts Virginia Tech at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-01-30T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "cider-music-bingo-bold-rock-hard-cider-2027-02-04",
@@ -1502,9 +2117,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "music",
     "beer-cider"
@@ -1519,7 +2134,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1537,9 +2152,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1553,13 +2168,132 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-basketball-vs-duke-john-paul-jones-arena-2027-02-06",
+   "title": "UVA men’s basketball vs. Duke",
+   "description": "Virginia men’s basketball hosts Duke at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-06",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.8,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-07",
+   "title": "UVA women’s basketball vs. Louisville",
+   "description": "Virginia women’s basketball hosts Louisville at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-07",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.8,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-lacrosse-vs-vmi-klo-ckner-stadium-2027-02-10",
+   "legacyId": "uva-men-s-lacrosse-vs-vmi-uva-mlax-2027-02-10",
+   "title": "UVA men’s lacrosse vs. VMI",
+   "description": "Virginia men’s lacrosse hosts VMI at Klöckner Stadium in Charlottesville.",
+   "start": "2027-02-10T16:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-mlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
   },
   {
    "id": "rom-com-movie-trivia-when-harry-met-sally-bold-rock-hard-cider-2027-02-12",
@@ -1571,9 +2305,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1587,13 +2321,171 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-basketball-vs-notre-dame-john-paul-jones-arena-2027-02-13",
+   "title": "UVA men’s basketball vs. Notre Dame",
+   "description": "Virginia men’s basketball hosts Notre Dame at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-13T14:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-lacrosse-vs-fairfield-klo-ckner-stadium-2027-02-14",
+   "legacyId": "uva-men-s-lacrosse-vs-fairfield-uva-mlax-2027-02-14",
+   "title": "UVA men’s lacrosse vs. Fairfield",
+   "description": "Virginia men’s lacrosse hosts Fairfield at Klöckner Stadium in Charlottesville.",
+   "start": "2027-02-14T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-mlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-15",
+   "title": "UVA men’s basketball vs. Louisville",
+   "description": "Virginia men’s basketball hosts Louisville at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-15T19:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-florida-state-john-paul-jones-arena-2027-02-18",
+   "title": "UVA women’s basketball vs. Florida State",
+   "description": "Virginia women’s basketball hosts Florida State at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-18T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
   },
   {
    "id": "cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-02-18",
@@ -1605,9 +2497,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1621,7 +2513,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford-aspf7",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
@@ -1639,9 +2531,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1655,13 +2547,175 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-lacrosse-vs-marist-klo-ckner-stadium-2027-02-20",
+   "legacyId": "uva-men-s-lacrosse-vs-marist-uva-mlax-2027-02-20",
+   "title": "UVA men’s lacrosse vs. Marist",
+   "description": "Virginia men’s lacrosse hosts Marist at Klöckner Stadium in Charlottesville.",
+   "start": "2027-02-20T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-mlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-basketball-vs-stanford-john-paul-jones-arena-2027-02-21",
+   "title": "UVA women’s basketball vs. Stanford",
+   "description": "Virginia women’s basketball hosts Stanford at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-21T14:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-wbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-hampton-palmer-park-2027-02-23",
+   "legacyId": "uva-softball-vs-hampton-uva-softball-2027-02-23",
+   "title": "UVA softball vs. Hampton",
+   "description": "Virginia softball hosts Hampton at Palmer Park in Charlottesville.",
+   "start": "2027-02-23T14:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-vmi-disharoon-park-2027-02-23",
+   "legacyId": "uva-baseball-vs-vmi-uva-baseball-2027-02-23",
+   "title": "UVA baseball vs. VMI",
+   "description": "Virginia baseball hosts VMI at Disharoon Park in Charlottesville.",
+   "start": "2027-02-23T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
   },
   {
    "id": "bold-book-club-dungeon-crawler-bold-rock-hard-cider-2027-02-25",
@@ -1673,9 +2727,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1689,13 +2743,136 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony-m5zmw",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-softball-vs-penn-state-palmer-park-2027-02-26",
+   "legacyId": "uva-softball-vs-penn-state-uva-softball-2027-02-26",
+   "title": "UVA softball vs. Penn State",
+   "description": "Virginia softball hosts Penn State at Palmer Park in Charlottesville.",
+   "start": "2027-02-26T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-cornell-disharoon-park-2027-02-26",
+   "legacyId": "uva-baseball-vs-cornell-uva-baseball-2027-02-26",
+   "title": "UVA baseball vs. Cornell",
+   "description": "Virginia baseball hosts Cornell at Disharoon Park in Charlottesville.",
+   "start": "2027-02-26T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-delaware-palmer-park-2027-02-26",
+   "legacyId": "uva-softball-vs-delaware-uva-softball-2027-02-26",
+   "title": "UVA softball vs. Delaware",
+   "description": "Virginia softball hosts Delaware at Palmer Park in Charlottesville.",
+   "start": "2027-02-26T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
   },
   {
    "id": "rom-com-movie-trivia-how-to-lose-a-guy-in-10-days-bold-rock-hard-cider-2027-02-26",
@@ -1707,9 +2884,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1723,13 +2900,339 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a-7j4ln",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-baseball-vs-cornell-disharoon-park-2027-02-27",
+   "legacyId": "uva-baseball-vs-cornell-uva-baseball-2027-02-27",
+   "title": "UVA baseball vs. Cornell",
+   "description": "Virginia baseball hosts Cornell at Disharoon Park in Charlottesville.",
+   "start": "2027-02-27T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-penn-state-palmer-park-2027-02-27",
+   "legacyId": "uva-softball-vs-penn-state-uva-softball-2027-02-27",
+   "title": "UVA softball vs. Penn State",
+   "description": "Virginia softball hosts Penn State at Palmer Park in Charlottesville.",
+   "start": "2027-02-27T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-basketball-vs-florida-state-john-paul-jones-arena-2027-02-27",
+   "title": "UVA men’s basketball vs. Florida State",
+   "description": "Virginia men’s basketball hosts Florida State at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-02-27T14:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-princeton-palmer-park-2027-02-27",
+   "legacyId": "uva-softball-vs-princeton-uva-softball-2027-02-27",
+   "title": "UVA softball vs. Princeton",
+   "description": "Virginia softball hosts Princeton at Palmer Park in Charlottesville.",
+   "start": "2027-02-27T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-delaware-palmer-park-2027-02-28",
+   "legacyId": "uva-softball-vs-delaware-uva-softball-2027-02-28",
+   "title": "UVA softball vs. Delaware",
+   "description": "Virginia softball hosts Delaware at Palmer Park in Charlottesville.",
+   "start": "2027-02-28T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-cornell-disharoon-park-2027-02-28",
+   "legacyId": "uva-baseball-vs-cornell-uva-baseball-2027-02-28",
+   "title": "UVA baseball vs. Cornell",
+   "description": "Virginia baseball hosts Cornell at Disharoon Park in Charlottesville.",
+   "start": "2027-02-28T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-longwood-palmer-park-2027-03-02",
+   "legacyId": "uva-softball-vs-longwood-uva-softball-2027-03-02",
+   "title": "UVA softball vs. Longwood",
+   "description": "Virginia softball hosts Longwood at Palmer Park in Charlottesville.",
+   "start": "2027-03-02T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-lacrosse-vs-notre-dame-klo-ckner-stadium-2027-03-04",
+   "legacyId": "uva-women-s-lacrosse-vs-notre-dame-uva-wlax-2027-03-04",
+   "title": "UVA women’s lacrosse vs. Notre Dame",
+   "description": "Virginia women’s lacrosse hosts Notre Dame at Klöckner Stadium in Charlottesville.",
+   "start": "2027-03-04T17:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-wlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
   },
   {
    "id": "cider-music-bingo-bold-rock-hard-cider-2027-03-04",
@@ -1741,9 +3244,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "music",
     "beer-cider"
@@ -1758,13 +3261,136 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py-ewwfb",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-softball-vs-appalachian-state-palmer-park-2027-03-05",
+   "legacyId": "uva-softball-vs-appalachian-state-uva-softball-2027-03-05",
+   "title": "UVA softball vs. Appalachian State",
+   "description": "Virginia softball hosts Appalachian State at Palmer Park in Charlottesville.",
+   "start": "2027-03-05T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-bucknell-disharoon-park-2027-03-05",
+   "legacyId": "uva-baseball-vs-bucknell-uva-baseball-2027-03-05",
+   "title": "UVA baseball vs. Bucknell",
+   "description": "Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.",
+   "start": "2027-03-05T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-rutgers-palmer-park-2027-03-05",
+   "legacyId": "uva-softball-vs-rutgers-uva-softball-2027-03-05",
+   "title": "UVA softball vs. Rutgers",
+   "description": "Virginia softball hosts Rutgers at Palmer Park in Charlottesville.",
+   "start": "2027-03-05T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
   },
   {
    "id": "tv-trivia-stranger-things-bold-rock-hard-cider-2027-03-05",
@@ -1776,9 +3402,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1792,13 +3418,380 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-men-s-lacrosse-vs-richmond-klo-ckner-stadium-2027-03-05",
+   "legacyId": "uva-men-s-lacrosse-vs-richmond-uva-mlax-2027-03-05",
+   "title": "UVA men’s lacrosse vs. Richmond",
+   "description": "Virginia men’s lacrosse hosts Richmond at Klöckner Stadium in Charlottesville.",
+   "start": "2027-03-05T18:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-mlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-basketball-vs-nc-state-john-paul-jones-arena-2027-03-06",
+   "title": "UVA men’s basketball vs. NC State",
+   "description": "Virginia men’s basketball hosts NC State at John Paul Jones Arena in Charlottesville.",
+   "start": "2027-03-06T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "john-paul-jones-arena",
+   "venueName": "John Paul Jones Arena",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04598,
+   "lng": -78.50664,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "uva-mbball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mbball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.9,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mbball",
+   "beyond": true,
+   "mins": 37,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-appalachian-state-palmer-park-2027-03-06",
+   "legacyId": "uva-softball-vs-appalachian-state-uva-softball-2027-03-06",
+   "title": "UVA softball vs. Appalachian State",
+   "description": "Virginia softball hosts Appalachian State at Palmer Park in Charlottesville.",
+   "start": "2027-03-06T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-bucknell-disharoon-park-2027-03-06",
+   "legacyId": "uva-baseball-vs-bucknell-uva-baseball-2027-03-06",
+   "title": "UVA baseball vs. Bucknell",
+   "description": "Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.",
+   "start": "2027-03-06T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-brown-palmer-park-2027-03-06",
+   "legacyId": "uva-softball-vs-brown-uva-softball-2027-03-06",
+   "title": "UVA softball vs. Brown",
+   "description": "Virginia softball hosts Brown at Palmer Park in Charlottesville.",
+   "start": "2027-03-06T15:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-women-s-lacrosse-vs-penn-klo-ckner-stadium-2027-03-07",
+   "legacyId": "uva-women-s-lacrosse-vs-penn-uva-wlax-2027-03-07",
+   "title": "UVA women’s lacrosse vs. Penn",
+   "description": "Virginia women’s lacrosse hosts Penn at Klöckner Stadium in Charlottesville.",
+   "start": "2027-03-07T12:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-wlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-softball-vs-rutgers-palmer-park-2027-03-07",
+   "legacyId": "uva-softball-vs-rutgers-uva-softball-2027-03-07",
+   "title": "UVA softball vs. Rutgers",
+   "description": "Virginia softball hosts Rutgers at Palmer Park in Charlottesville.",
+   "start": "2027-03-07T12:30:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Palmer Park",
+   "address": "Copeley Rd, Charlottesville, VA 22904",
+   "lat": 38.04639,
+   "lng": -78.51031,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-softball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/softball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-softball",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-bucknell-disharoon-park-2027-03-07",
+   "legacyId": "uva-baseball-vs-bucknell-uva-baseball-2027-03-07",
+   "title": "UVA baseball vs. Bucknell",
+   "description": "Virginia baseball hosts Bucknell at Disharoon Park in Charlottesville.",
+   "start": "2027-03-07T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-men-s-lacrosse-vs-high-point-klo-ckner-stadium-2027-03-08",
+   "legacyId": "uva-men-s-lacrosse-vs-high-point-uva-mlax-2027-03-08",
+   "title": "UVA men’s lacrosse vs. High Point",
+   "description": "Virginia men’s lacrosse hosts High Point at Klöckner Stadium in Charlottesville.",
+   "start": "2027-03-08T16:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-mlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/mlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-mlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
   },
   {
    "id": "tv-trivia-golden-girls-bold-rock-hard-cider-2027-03-12",
@@ -1810,9 +3803,9 @@
    "recurrence": null,
    "placeId": "bold-rock-hard-cider",
    "venueName": "Bold Rock Hard Cider",
-   "address": "",
-   "lat": 37.881,
-   "lng": -78.9057,
+   "address": "1020 Rockfish Valley Hwy, Nellysford, VA 22958",
+   "lat": 37.88183,
+   "lng": -78.90541,
    "categories": [
     "beer-cider"
    ],
@@ -1826,13 +3819,95 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things-c5bep-lhyb2",
-     "lastSeen": "2026-12-15T14:47:04.337Z"
+     "lastSeen": "2026-12-15T23:30:56.747Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "uva-women-s-lacrosse-vs-marist-klo-ckner-stadium-2027-03-17",
+   "legacyId": "uva-women-s-lacrosse-vs-marist-uva-wlax-2027-03-17",
+   "title": "UVA women’s lacrosse vs. Marist",
+   "description": "Virginia women’s lacrosse hosts Marist at Klöckner Stadium in Charlottesville.",
+   "start": "2027-03-17T15:00:00-04:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Klöckner Stadium",
+   "address": "Faulkner Dr, Charlottesville, VA 22903",
+   "lat": 38.04677,
+   "lng": -78.51285,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-wlax",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/wlax/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-wlax",
+   "beyond": true,
+   "mins": 51,
+   "area": "In Charlottesville"
+  },
+  {
+   "id": "uva-baseball-vs-james-madison-disharoon-park-2027-03-17",
+   "legacyId": "uva-baseball-vs-james-madison-uva-baseball-2027-03-17",
+   "title": "UVA baseball vs. James Madison",
+   "description": "Virginia baseball hosts James Madison at Disharoon Park in Charlottesville.",
+   "start": "2027-03-17T16:00:00-04:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": null,
+   "venueName": "Disharoon Park",
+   "address": "Old Ivy Rd, Charlottesville, VA 22903",
+   "lat": 38.04552,
+   "lng": -78.51423,
+   "categories": [
+    "sports"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "unknown",
+   "sources": [
+    {
+     "id": "uva-baseball",
+     "name": "Virginia Athletics",
+     "url": "https://virginiasports.com/sports/baseball/schedule",
+     "lastSeen": "2026-12-15T23:30:56.747Z"
+    }
+   ],
+   "confidence": 0.65,
+   "flags": [
+    "venue not matched",
+    "no end time"
+   ],
+   "status": "published",
+   "sport": "uva-baseball",
+   "beyond": true,
+   "mins": 50,
+   "area": "In Charlottesville"
   }
  ]
 }
