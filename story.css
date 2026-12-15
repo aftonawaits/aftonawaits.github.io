@@ -60,3 +60,4 @@ main { display: block; }
 
 
 .where__more { display: grid; gap: 0; } .where__more a { display: inline-flex; align-items: center; min-height: 44px; }
+.st .quote { margin: var(--s-5) 0 0; }

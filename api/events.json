@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-14T22:42:04.493Z",
+ "updated": "2026-12-15T14:47:04.337Z",
  "events": [
   {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-13",
+   "id": "veritas-illuminated-veritas-vineyard-and-winery",
    "title": "Veritas Illuminated",
    "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-13T12:00:00-05:00",
+   "start": "2026-12-15",
    "end": null,
    "allDay": true,
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
    "venueName": "Veritas Vineyard and Winery",
-   "address": "",
+   "address": "Veritas Lane, Afton, VA 22920",
    "lat": 38.01551,
    "lng": -78.83648,
    "categories": [
@@ -26,8 +26,9 @@
     {
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://veritaswines.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.85,
@@ -40,51 +41,18 @@
    "seriesStart": "2026-11-25",
    "seriesLabel": "Nightly through Dec 26",
    "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
+   "mins": 11,
+   "eventSchedule": {
+    "startDate": "2026-11-25",
+    "endDate": "2026-12-26",
+    "repeatFrequency": "P1D"
+   }
   },
   {
-   "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-13",
-   "title": "Make a Glass Ornament class",
-   "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
-   "start": "2026-12-13T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "glass-hollow-studios",
-   "venueName": "Glass Hollow Studios",
-   "address": "9080 Rockfish Valley Hwy, Afton, VA 22920",
-   "lat": 37.96629,
-   "lng": -78.8346,
-   "categories": [
-    "class"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": true,
-   "setting": "indoor",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Glass Hollow Studios",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "time": "TBA",
-   "mins": 3
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-13",
+   "id": "winter-wander-trail-of-lights-boar-s-head-resort",
    "title": "Winter Wander Trail of Lights",
    "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-13T12:00:00-05:00",
+   "start": "2026-12-15",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -106,7 +74,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
@@ -119,221 +87,13 @@
    "seriesStart": "2026-11-13",
    "seriesLabel": "Nightly through Jan 2",
    "ownerPick": true,
-   "time": "TBA",
    "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "live-music-jingle-w-jimmy-o-afton-mountain-vineyards-2026-12-13",
-   "title": "Live Music: Jingle w/ Jimmy O",
-   "description": "Tasting Room Open 11-5PM",
-   "start": "2026-12-13T13:00:00-05:00",
-   "end": "2026-12-13T16:00:00-05:00",
-   "allDay": false,
-   "recurrence": null,
-   "placeId": "afton-mountain-vineyards",
-   "venueName": "Afton Mountain Vineyards",
-   "address": "234 Vineyard Lane, Afton, VA, 22920",
-   "lat": 38.00966,
-   "lng": -78.85512,
-   "categories": [
-    "music",
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "afton-mountain",
-     "name": "Afton Mountain Vineyards",
-     "url": "https://www.aftonmountainvineyards.com/event/live-music-jingle-w-jimmy-o/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    },
-    {
-     "id": "forwarded",
-     "name": "Afton Mountain Vineyards",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.95,
-   "flags": [],
-   "status": "published",
-   "time": null,
-   "mins": 13
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-14",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-14T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-14",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-14T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-15",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-15T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-15",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-15T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
+   "area": "In Charlottesville",
+   "eventSchedule": {
+    "startDate": "2026-11-13",
+    "endDate": "2027-01-02",
+    "repeatFrequency": "P1D"
+   }
   },
   {
    "id": "trivia-night-starr-hill-brewery-2026-12-15",
@@ -361,184 +121,13 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-pkdk6",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-16",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-16T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-16",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-16T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-17",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-17T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-17",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-17T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "trail-run-club-starr-hill-brewery-2026-12-17",
@@ -567,13 +156,12 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trail-run-club-3-arzr5-9awbt-sxbml-e7w32-brbnj-hkzxy-ctnly-febp5-ewk57-zx8jt-b9kc2-fkm5h-zyhxc-nmte2",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
   },
   {
@@ -602,62 +190,19 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-its-beginning-to-look-a-lot-like-murder",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-18",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-18T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
   },
   {
    "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-18",
    "title": "Make a Glass Ornament class",
    "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
-   "start": "2026-12-18T12:00:00-05:00",
+   "start": "2026-12-18",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -678,8 +223,9 @@
     {
      "id": "forwarded",
      "name": "Glass Hollow Studios",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://glasshollow.com",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.85,
@@ -687,14 +233,13 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA",
    "mins": 3
   },
   {
    "id": "christmas-carols-pollak-vineyards-2026-12-18",
    "title": "Christmas Carols",
    "description": "",
-   "start": "2026-12-18T12:00:00-05:00",
+   "start": "2026-12-18",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -715,8 +260,9 @@
     {
      "id": "forwarded",
      "name": "Pollak Vineyards",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.pollakvineyards.com",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.85,
@@ -724,51 +270,7 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA",
    "mins": 15
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-18",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-18T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "live-music-greg-ward-starr-hill-brewery-2026-12-18",
@@ -797,18 +299,17 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-greg-ward-1-dpj3d",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
   },
   {
    "id": "cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18",
-   "title": "Cider & Christmas Classics Movie Nights - How the Grinch Stole Christmas",
+   "title": "Cider & Christmas Classics Movie Nights: How the Grinch Stole Christmas",
    "description": "",
    "start": "2026-12-18T18:00:00-05:00",
    "end": "2026-12-18T21:00:00-05:00",
@@ -832,13 +333,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-christmas-classics-movie-nights-home-alone-zdlcb",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -851,7 +351,7 @@
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
    "venueName": "Veritas Vineyard and Winery",
-   "address": "",
+   "address": "Veritas Lane, Afton, VA 22920",
    "lat": 38.01551,
    "lng": -78.83648,
    "categories": [
@@ -866,8 +366,9 @@
     {
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://veritaswines.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 1,
@@ -875,56 +376,13 @@
     "no end time"
    ],
    "status": "published",
-   "time": null,
-   "mins": 11
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-19",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-19T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
    "mins": 11
   },
   {
    "id": "make-a-glass-ornament-class-glass-hollow-studios-2026-12-19",
    "title": "Make a Glass Ornament class",
    "description": "Make your own blown glass ornament. All ages, sign up at glasshollow.com.",
-   "start": "2026-12-19T12:00:00-05:00",
+   "start": "2026-12-19",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -945,8 +403,9 @@
     {
      "id": "forwarded",
      "name": "Glass Hollow Studios",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://glasshollow.com",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.85,
@@ -954,56 +413,12 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA",
    "mins": 3
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-19",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-19T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "live-music-shane-click-afton-mountain-vineyards-2026-12-19",
    "title": "Live Music: Shane Click",
-   "description": "Tasting Room Open 11-6PM",
+   "description": "",
    "start": "2026-12-19T13:00:00-05:00",
    "end": "2026-12-19T16:00:00-05:00",
    "allDay": false,
@@ -1027,13 +442,12 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-shane-click/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.9,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 13
   },
   {
@@ -1063,13 +477,12 @@
      "id": "valley-road",
      "name": "Valley Road Vineyards",
      "url": "https://www.valleyroadwines.com/calendar/live-music-with-john-and-jim-s5t9w-ejp48",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 9
   },
   {
@@ -1099,13 +512,12 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 3
   },
   {
@@ -1135,14 +547,14 @@
     {
      "id": "forwarded",
      "name": "Blue Mountain Barrel House",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://bluemountainbrewery.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.95,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 28
   },
   {
@@ -1172,19 +584,18 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-kurt-crandall-4lhyt",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
   },
   {
    "id": "holiday-drone-show-king-family-vineyards-2026-12-19",
    "title": "Holiday Drone Show",
-   "description": "Join us Saturday, December 19th, for Dig the Season, a holiday celebration hosted by Virginia 811 at King Family Vineyards! Purchase Tickets by Vehicle Here Bring the family and enjoy an evening of holiday fun featuring a drone light show at 6:00PM, food trucks, your favorite pours. This is a great opportunity to…",
+   "description": "Join us Saturday, December 19th, for Dig the Season, a holiday celebration hosted by Virginia 811 at King Family Vineyards!",
    "start": "2026-12-19T17:30:00-05:00",
    "end": "2026-12-19T20:30:00-05:00",
    "allDay": false,
@@ -1209,19 +620,18 @@
      "id": "king-family",
      "name": "King Family Vineyards",
      "url": "https://kingfamilyvineyards.com/event/holiday-drone-show/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     },
     {
      "id": "forwarded",
      "name": "King Family Vineyards",
      "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.95,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 21
   },
   {
@@ -1234,7 +644,7 @@
    "recurrence": null,
    "placeId": "veritas-vineyard-and-winery",
    "venueName": "Veritas Vineyard and Winery",
-   "address": "",
+   "address": "Veritas Lane, Afton, VA 22920",
    "lat": 38.01551,
    "lng": -78.83648,
    "categories": [
@@ -1249,8 +659,9 @@
     {
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://veritaswines.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 1,
@@ -1258,7 +669,6 @@
     "no end time"
    ],
    "status": "published",
-   "time": null,
    "mins": 11
   },
   {
@@ -1288,13 +698,12 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 3
   },
   {
@@ -1323,148 +732,21 @@
     {
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.hazy-mountain.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 1,
    "flags": [],
    "status": "published",
-   "time": null,
-   "mins": 11
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-20",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-20",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-20T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-21",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
    "mins": 11
   },
   {
    "id": "winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21",
    "title": "Winter Wander Holiday Drone Show",
    "description": "A drone show by Airloom Drone Shows during Winter Wander, a holiday light trail now in its sixth season. Parking is free.",
-   "start": "2026-12-21T12:00:00-05:00",
+   "start": "2026-12-21",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -1485,8 +767,9 @@
     {
      "id": "forwarded",
      "name": "Boar’s Head Resort",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.boarsheadresort.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.9,
@@ -1495,135 +778,6 @@
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-21",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-21T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-22",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-22T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-22",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-22T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
    "mins": 34,
    "area": "In Charlottesville"
   },
@@ -1653,359 +807,18 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zeze5",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-23",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-23T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-23",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-23T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-24",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-24T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-24",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-24T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-25",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-25T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-25",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-25T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "veritas-illuminated-veritas-vineyard-and-winery-2026-12-26",
-   "title": "Veritas Illuminated",
-   "description": "A walk-through light experience winding through the vineyard, with wine, fire pits and a glowing winter garden after dark.",
-   "start": "2026-12-26T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "veritas-vineyard-and-winery",
-   "venueName": "Veritas Vineyard and Winery",
-   "address": "",
-   "lat": 38.01551,
-   "lng": -78.83648,
-   "categories": [
-    "wine"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Veritas Vineyard and Winery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2026-12-26",
-   "seriesId": "veritas-illuminated-veritas-vineyard-and-winery",
-   "seriesStart": "2026-11-25",
-   "seriesLabel": "Nightly through Dec 26",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 11
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-26",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-26T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "live-music-rob-midnight-afton-mountain-vineyards-2026-12-26",
    "title": "Live Music: Rob Midnight",
-   "description": "Tasting Room Open 11-6PM",
+   "description": "",
    "start": "2026-12-26T13:00:00-05:00",
    "end": "2026-12-26T16:00:00-05:00",
    "allDay": false,
@@ -2029,13 +842,12 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-rob-midnight/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.9,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 13
   },
   {
@@ -2065,13 +877,12 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 3
   },
   {
@@ -2100,13 +911,12 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/karaoke-night-5-l3pwe-596xk-8ezzm-cfenf",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
   },
   {
@@ -2136,143 +946,13 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.8,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 3
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-27",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-27T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-28",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-28T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-29",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-29T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "trivia-night-starr-hill-brewery-2026-12-29",
@@ -2300,63 +980,19 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zah3x",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 25
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-30",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-30T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31",
    "title": "New Year's Eve Fireworks at Boar's Head Resort",
    "description": "A New Year's Eve celebration on the Winter Wander light trail. Hot cocoa and spiked cider are available, and parking is free.",
-   "start": "2026-12-31T12:00:00-05:00",
+   "start": "2026-12-31",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -2379,8 +1015,9 @@
     {
      "id": "forwarded",
      "name": "Boar’s Head Resort",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.boarsheadresort.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.9,
@@ -2389,7 +1026,6 @@
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA",
    "mins": 34,
    "area": "In Charlottesville"
   },
@@ -2397,13 +1033,13 @@
    "id": "new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31",
    "title": "New Year's Eve Fireworks at Wintergreen Resort",
    "description": "",
-   "start": "2026-12-31T12:00:00-05:00",
+   "start": "2026-12-31",
    "end": null,
    "allDay": true,
    "recurrence": null,
    "placeId": "wintergreen-resort",
    "venueName": "Wintergreen Resort",
-   "address": "",
+   "address": "Cedar Cliffs North Trail, Wintergreen, VA 22958",
    "lat": 37.91761,
    "lng": -78.93953,
    "categories": [
@@ -2418,8 +1054,9 @@
     {
      "id": "forwarded",
      "name": "Wintergreen Resort",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.wintergreenresort.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.85,
@@ -2427,101 +1064,14 @@
     "no start time"
    ],
    "status": "published",
-   "time": "TBA",
    "mins": 27
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2026-12-31",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2026-12-31T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2027-01-01",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2027-01-01T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
   },
   {
    "id": "winter-wander-spca-night-2027-01-01",
    "legacyId": "winter-wander-spca-night-forwarded-2027-01-01",
    "title": "Winter Wander: SPCA Night",
    "description": "Dogs are welcome on the Winter Wander light trail on SPCA Nights.",
-   "start": "2027-01-01T12:00:00-05:00",
+   "start": "2027-01-01",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -2542,8 +1092,9 @@
     {
      "id": "forwarded",
      "name": "Boar’s Head Resort",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.boarsheadresort.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.6,
@@ -2552,50 +1103,6 @@
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA",
-   "mins": 34,
-   "area": "In Charlottesville"
-  },
-  {
-   "id": "winter-wander-trail-of-lights-boar-s-head-resort-2027-01-02",
-   "title": "Winter Wander Trail of Lights",
-   "description": "A lakeside walk through holiday light displays at Boar’s Head Resort. Tickets are sold online, so check the calendar for open nights before you go. Drone show on December 21 and fireworks on New Year’s Eve.",
-   "start": "2027-01-02T12:00:00-05:00",
-   "end": null,
-   "allDay": true,
-   "recurrence": null,
-   "placeId": "boar-s-head-resort",
-   "venueName": "Boar’s Head Resort",
-   "address": "200 Ednam Dr, Charlottesville, VA 22903",
-   "lat": 38.04883,
-   "lng": -78.54242,
-   "categories": [
-    "outdoors"
-   ],
-   "price": null,
-   "free": null,
-   "ticketUrl": null,
-   "familyFriendly": null,
-   "setting": "both",
-   "sources": [
-    {
-     "id": "forwarded",
-     "name": "Boar’s Head Resort",
-     "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
-    }
-   ],
-   "confidence": 0.85,
-   "flags": [
-    "no start time"
-   ],
-   "status": "published",
-   "through": "2027-01-02",
-   "seriesId": "winter-wander-trail-of-lights-boar-s-head-resort",
-   "seriesStart": "2026-11-13",
-   "seriesLabel": "Nightly through Jan 2",
-   "ownerPick": true,
-   "time": "TBA",
    "mins": 34,
    "area": "In Charlottesville"
   },
@@ -2604,7 +1111,7 @@
    "legacyId": "winter-wander-spca-night-forwarded-2027-01-02",
    "title": "Winter Wander: SPCA Night",
    "description": "Dogs are welcome on the Winter Wander light trail on SPCA Nights.",
-   "start": "2027-01-02T12:00:00-05:00",
+   "start": "2027-01-02",
    "end": null,
    "allDay": true,
    "recurrence": null,
@@ -2625,8 +1132,9 @@
     {
      "id": "forwarded",
      "name": "Boar’s Head Resort",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.boarsheadresort.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.6,
@@ -2635,7 +1143,6 @@
    ],
    "status": "published",
    "ownerPick": true,
-   "time": "TBA",
    "mins": 34,
    "area": "In Charlottesville"
   },
@@ -2666,13 +1173,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2701,13 +1207,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2736,8 +1241,9 @@
     {
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
-     "url": null,
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "url": "https://www.hazy-mountain.com/",
+     "lastSeen": "2026-12-15T14:47:04.337Z",
+     "venueSite": true
     }
    ],
    "confidence": 0.95,
@@ -2745,7 +1251,6 @@
     "no end time"
    ],
    "status": "published",
-   "time": null,
    "mins": 11
   },
   {
@@ -2774,13 +1279,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2809,13 +1313,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2844,13 +1347,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2879,13 +1381,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2914,13 +1415,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx-mjwty",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2949,13 +1449,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -2985,13 +1484,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1-k4846",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3021,13 +1519,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3056,13 +1553,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3091,13 +1587,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3126,13 +1621,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford-aspf7",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3161,13 +1655,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3196,13 +1689,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony-m5zmw",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3231,13 +1723,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a-7j4ln",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3267,13 +1758,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py-ewwfb",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3302,13 +1792,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   },
   {
@@ -3337,13 +1826,12 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things-c5bep-lhyb2",
-     "lastSeen": "2026-12-14T22:42:04.493Z"
+     "lastSeen": "2026-12-15T14:47:04.337Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
-   "time": null,
    "mins": 12
   }
  ]

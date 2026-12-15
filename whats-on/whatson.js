@@ -1,73 +1,109 @@
-// The calendar's filters. The page is complete without this script (every listing is in the HTML); it adds the date
-// range, the category chips, "More", the picks, the map and the links that remember a view.
+// The guide's bar. The page is complete without this script (every listing is in the HTML); it adds the Events and
+// Places switch, the dates, the category chips, Filters, the picks, the map, and the address that remembers the view.
 (function () {
   var root = document.querySelector('.wo'); if (!root) return;
-  var $ = function (s, r) { return (r || root).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || root).querySelectorAll(s)); };
+  var doc = document, $ = function (s, r) { return (r || root).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || root).querySelectorAll(s)); };
   var iso = function (d) { return d.toISOString().slice(0, 10); }, add = function (day, n) { var x = new Date(day + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return iso(x); };
   var today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); if (today < root.dataset.today) today = root.dataset.today;
-  var horizon = root.dataset.horizon, fixed = root.dataset.fixed ? root.dataset.fixed.split(',') : null;
+  var horizon = root.dataset.horizon, fixed = root.dataset.fixed ? root.dataset.fixed.split(',') : null, both = 'both' in root.dataset, okDay = function (d) { return /^\d{4}-\d\d-\d\d$/.test(d || ''); };
   var weekend = function (skip) { var w = new Date(today + 'T12:00:00Z').getUTCDay(), fri = add(today, w === 0 ? -2 : w === 6 ? -1 : 5 - w); fri = add(fri, 7 * (skip || 0)); return [fri < today ? today : fri, add(fri, 2)]; };
-  var q = new URLSearchParams(location.search);
-  var S = { when: fixed ? 'fixed' : ({ weekend: 1, next: 1, 30: 1, dates: 1 }[q.get('when')] ? q.get('when') : 'weekend'), from: q.get('from') || '', to: q.get('to') || '', cats: new Set((q.get('cat') || '').split(',').filter(Boolean)), flags: new Set((q.get('f') || '').split(',').filter(Boolean)), view: q.get('view') === 'map' ? 'map' : 'list' };
-  var range = function () { if (fixed) return [fixed[0] < today ? today : fixed[0], fixed[1]]; if (S.when === 'next') return weekend(1); if (S.when === '30') return [today, add(today, 30)]; if (S.when === 'dates' && S.from && S.to && S.from <= S.to) return [S.from < today ? today : S.from, S.to]; if (S.when === 'dates') return [today, horizon]; return weekend(0); };
-  var rows = $$('.days .ev'), dayEls = $$('.day'), subs = $$('[data-sub]'), chips = $$('[data-cat]'), flags = $$('[data-flag]'), ongoing = $$('.ongoing li'), cards = $$('.fc');
+  var q = new URLSearchParams(location.search), shared = !!q.get('b');   // a shared weekend (/plan/?b=…): its from/to belong to the sheet, not to this list
+  var S = { view: both ? (q.get('view') === 'places' ? 'places' : 'events') : root.dataset.view, when: fixed ? 'fixed' : ({ weekend: 1, next: 1, 30: 1, dates: 1 }[q.get('when')] ? q.get('when') : 'weekend'), from: shared ? '' : q.get('from') || '', to: shared ? '' : q.get('to') || '',
+    cats: new Set(q.get('cat') ? q.get('cat').split(',').filter(Boolean) : root.dataset.cat ? [root.dataset.cat] : []), flags: new Set((q.get('f') || '').split(',').filter(Boolean)), map: q.get('map') === '1' || q.get('view') === 'map' };
+  if (S.when === 'dates' && !(okDay(S.from) && okDay(S.to) && S.from <= S.to)) S.when = 'weekend';
+  var range = function () { if (fixed) return [fixed[0] < today ? today : fixed[0], fixed[1]]; if (S.when === 'next') return weekend(1); if (S.when === '30') return [today, add(today, 30)]; if (S.when === 'dates') return [S.from < today ? today : S.from, S.to]; return weekend(0); };
+  var pane = { events: $('[data-pane="events"]'), places: $('[data-pane="places"]') };
+  var rows = pane.events ? $$('.days .ev', pane.events) : [], dayEls = pane.events ? $$('.day', pane.events) : [], subs = $$('[data-sub]'), runs = $$('.ongoing li'), cards = $$('.fc');
+  var prow = pane.places ? $$('.ev', pane.places) : [], groups = pane.places ? $$('.pgroup', pane.places) : [];
+  var chips = $$('[data-cat]'), flags = $$('[data-flag]');
   var okFlags = function (el) { var d = el.dataset; if (S.flags.has('free') && !('free' in d)) return false; if (S.flags.has('near') && !(+d.mins <= 15)) return false; if (S.flags.has('kid') && !('kid' in d)) return false; if (S.flags.has('eve') && !('eve' in d)) return false; return true; };
+  var okPlace = function (el) { var d = el.dataset; if (S.flags.has('near') && !(+d.mins <= 15)) return false; if (S.flags.has('kid') && !('kid' in d)) return false; return true; };
   var okCats = function (el) { if (!S.cats.size) return true; return (el.dataset.cats || '').split(' ').some(function (c) { return S.cats.has(c); }); };
   var inRange = function (el, r) { var a = el.dataset.day, b = el.dataset.through || a; return a <= r[1] && b >= r[0]; };
   var fmt = function (d) { return new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' }); };
+  var span = function (a, b) { return a === b ? fmt(a) : a.slice(0, 7) === b.slice(0, 7) ? fmt(a) + ' to ' + (+b.slice(8)) : fmt(a) + ' to ' + fmt(b); };
+  var tally = function (per, el) { (el.dataset.cats || '').split(' ').forEach(function (c) { if (c) per[c] = (per[c] || 0) + 1; }); };
 
-  var apply = function (push) { var r = range(), n = 0, per = {}, any = 0;
-    rows.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el); if (inR) any++; if (f) (el.dataset.cats || '').split(' ').forEach(function (c) { per[c] = (per[c] || 0) + 1; }); var show = f && okCats(el); el.hidden = !show; if (show) n++; });
-    ongoing.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el) && !S.flags.has('eve'); if (inR) any++; if (f) (el.dataset.cats || '').split(' ').forEach(function (c) { per[c] = (per[c] || 0) + 1; }); var show = f && okCats(el); el.hidden = !show; if (show) n++; });
-    var og = $('[data-ongoing]'); if (og) og.hidden = !ongoing.some(function (el) { return !el.hidden; });
-    dayEls.forEach(function (d) { d.hidden = !$$('.ev', d).some(function (el) { return !el.hidden; }); });
-    subs.forEach(function (s) { var x = s.nextElementSibling, live = false; while (x && !x.hasAttribute('data-sub')) { if (!x.hidden) live = true; x = x.nextElementSibling; } s.hidden = !live; });
-    chips.forEach(function (c) { var k = per[c.dataset.cat] || 0, on = S.cats.has(c.dataset.cat); $('[data-n]', c).textContent = k; c.setAttribute('aria-pressed', on ? 'true' : 'false'); c.disabled = !k && !on; });
-    flags.forEach(function (c) { c.setAttribute('aria-pressed', S.flags.has(c.dataset.flag) ? 'true' : 'false'); });
-    var mn = $('[data-more-n]'); if (mn) { mn.hidden = !S.flags.size; mn.textContent = S.flags.size; }
-    // picks: only for a week or less; the owners' picks first, then whatever matches the filters
-    var pk = $('[data-picks]'), shown = 0, week = (Date.parse(r[1]) - Date.parse(r[0])) / 864e5 <= 7;
-    cards.sort(function (a, b) { return ('pick' in b.dataset) - ('pick' in a.dataset); }).forEach(function (c) { var ok = week && shown < 3 && inRange(c, r) && okFlags(c) && okCats(c); c.hidden = !ok; if (ok) shown++; }); if (pk) pk.hidden = !shown;
-    $('[data-count]').textContent = n + (n === 1 ? ' event' : ' events') + (fixed ? '' : ' · ' + (r[0] === r[1] ? fmt(r[0]) : fmt(r[0]) + ' to ' + fmt(r[1])));
-    $('[data-empty="filters"]').hidden = !(n === 0 && any > 0); $('[data-empty="range"]').hidden = !(n === 0 && any === 0);
+  var apply = function (push) { var r = range(), n = 0, per = {}, any = 0, ev = S.view === 'events';
+    if (pane.events) pane.events.hidden = !ev; if (pane.places) pane.places.hidden = ev; doc.documentElement.classList.remove('v-places');
+    $$('.seg [data-view]').forEach(function (a) { if (a.dataset.view === S.view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    if (ev) {
+      // picks: the owners' picks, up to three, only for a week or less. A pick shown as a card is left out of the lists below.
+      var pk = $('[data-picks]'), shown = {}, k = 0, week = (Date.parse(r[1]) - Date.parse(r[0])) / 864e5 <= 7;
+      cards.forEach(function (c) { var ok = week && k < 3 && inRange(c, r) && okFlags(c) && okCats(c); c.hidden = !ok; if (ok) { k++; shown[c.dataset.key] = 1; } }); if (pk) pk.hidden = !k;
+      rows.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el); if (inR) any++; if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match || !!shown[el.dataset.key]; if (match) n++; });
+      runs.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el) && !S.flags.has('eve'); if (inR) any++; if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match || !!shown[el.dataset.key]; if (match) n++; });
+      var og = $('[data-ongoing]'); if (og) og.hidden = !runs.some(function (el) { return !el.hidden; });
+      dayEls.forEach(function (d) { d.hidden = !$$('.ev', d).some(function (el) { return !el.hidden; }); });
+      subs.forEach(function (s) { var x = s.nextElementSibling, live = false; while (x) { if (!x.hidden) live = true; x = x.nextElementSibling; } s.hidden = !live; });
+      $('[data-count]', pane.events).textContent = n + (n === 1 ? ' event' : ' events') + (fixed ? '' : ' · ' + span(r[0], r[1]));
+      $('[data-empty="filters"]').hidden = !(n === 0 && any > 0); $('[data-empty="range"]').hidden = !(n === 0 && any === 0);
+    } else {
+      prow.forEach(function (el) { var f = okPlace(el); if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match; if (match) n++; });
+      groups.forEach(function (g) { g.hidden = !$$('.ev', g).some(function (el) { return !el.hidden; }); });
+      $('[data-count]', pane.places).textContent = n + (n === 1 ? ' place' : ' places') + ', nearest first'; $('[data-empty="places"]').hidden = n > 0;
+    }
+    chips.forEach(function (c) { var k2 = per[c.dataset.cat] || 0, on = S.cats.has(c.dataset.cat); $('[data-n]', c).textContent = k2; c.setAttribute('aria-pressed', on ? 'true' : 'false'); c.hidden = !k2 && !on; });
+    flags.forEach(function (c) { c.setAttribute('aria-pressed', S.flags.has(c.dataset.flag) ? 'true' : 'false'); c.hidden = !ev && (c.dataset.flag === 'free' || c.dataset.flag === 'eve'); });
+    var fn = $('[data-filters-n]'); if (fn) { fn.hidden = !S.flags.size; fn.textContent = ' ' + S.flags.size; }
+    var wb = $('[data-when-open]'); if (wb) { wb.hidden = !ev; $('[data-when-label]', wb).textContent = S.when === 'weekend' ? 'This weekend · ' + span(r[0], r[1]) : S.when === 'next' ? 'Next weekend · ' + span(r[0], r[1]) : S.when === '30' ? 'Next 30 days' : span(r[0], r[1]); }
     $$('[data-when]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.when === S.when ? 'true' : 'false'); });
-    var dp = $('[data-dates]'); if (dp) { dp.hidden = S.when !== 'dates'; $('[data-from]', dp).value = S.from; $('[data-to]', dp).value = S.to; }
-    $$('[data-view]').forEach(function (b) { if (b.hasAttribute('aria-pressed')) b.setAttribute('aria-pressed', b.dataset.view === S.view ? 'true' : 'false'); });
-    // the house card asks about the dates on screen (a weekend or picked dates; never a 30-day span)
-    var bk = $('[data-book-dates]'); if (bk && window.aaStay) { var nights = (Date.parse(r[1]) - Date.parse(r[0])) / 864e5, st = S.when !== '30' && nights <= 14 ? window.aaStay(r[0], r[1]) : null; if (st) { bk.dataset.from = st[0]; bk.dataset.to = st[1]; } else { delete bk.dataset.from; delete bk.dataset.to; } window.aaHouse(); }
-    if (push !== false) { var p = new URLSearchParams(); if (!fixed && S.when !== 'weekend') p.set('when', S.when); if (S.when === 'dates' && S.from) { p.set('from', S.from); p.set('to', S.to); } if (S.cats.size) p.set('cat', Array.from(S.cats).join(',')); if (S.flags.size) p.set('f', Array.from(S.flags).join(',')); if (S.view === 'map') p.set('view', 'map'); var s = p.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
-    size(); if (S.view === 'map') drawPins(); };
-  var bar = $('[data-when-bar]'), size = function () { document.documentElement.style.setProperty('--when-h', bar.offsetHeight + 'px'); }; addEventListener('resize', size);
+    $$('.mapt [data-map]').forEach(function (b) { b.setAttribute('aria-pressed', (b.dataset.map === '1') === S.map ? 'true' : 'false'); });
+    if (push !== false && !shared) { var p = new URLSearchParams(); if (both && S.view === 'places') p.set('view', 'places'); if (ev && !fixed && S.when !== 'weekend') p.set('when', S.when); if (ev && S.when === 'dates') { p.set('from', S.from); p.set('to', S.to); }
+      var base = root.dataset.cat || '', cs = Array.from(S.cats).join(','); if (cs !== base) p.set('cat', cs); if (S.flags.size) p.set('f', Array.from(S.flags).join(',')); if (S.map) p.set('map', '1'); var s = p.toString(); history.replaceState(null, '', location.pathname + (s ? '?' + s : '')); }
+    size(); if (S.map) drawPins(); };
+  var bar = $('[data-bar]'), size = function () { doc.documentElement.style.setProperty('--bar-h', bar.offsetHeight + 'px'); }; addEventListener('resize', size);
 
-  root.addEventListener('click', function (e) { var t = e.target.closest('button'); if (!t) return;
-    if (t.dataset.when) { S.when = t.dataset.when; return apply(); }
-    if (t.dataset.cat) { S.cats.has(t.dataset.cat) ? S.cats.delete(t.dataset.cat) : S.cats.add(t.dataset.cat); return apply(); }
-    if (t.dataset.flag) { S.flags.has(t.dataset.flag) ? S.flags.delete(t.dataset.flag) : S.flags.add(t.dataset.flag); return apply(); }
-    if ('more' in t.dataset) { var p = $('#more-panel'); p.hidden = !p.hidden; t.setAttribute('aria-expanded', p.hidden ? 'false' : 'true'); return; }
+  var filters = $('#filters'), fbtn = $('[data-filters]'), closeFilters = function (focus) { if (filters.hidden) return; filters.hidden = true; fbtn.setAttribute('aria-expanded', 'false'); if (focus) fbtn.focus(); };
+  var whenD = doc.getElementById('when-d'), err = whenD && $('[data-err]', whenD);
+  root.addEventListener('click', function (e) { var a = e.target.closest('.seg a[data-view]');
+    if (a && both) { e.preventDefault(); if (S.view !== a.dataset.view) { S.view = a.dataset.view; S.cats.clear(); if (window.aaTrack) window.aaTrack('view_switch', { view: S.view }); apply(); } return; }
+    var t = e.target.closest('button'); if (!t) return;
+    if ('whenOpen' in t.dataset) { if (err) err.hidden = true; $('[data-from]', whenD).value = S.when === 'dates' ? S.from : ''; $('[data-to]', whenD).value = S.when === 'dates' ? S.to : ''; return whenD.showModal(); }
+    if ('popClose' in t.dataset) return t.closest('dialog').close();
+    if (t.dataset.when) { S.when = t.dataset.when; whenD.close(); return apply(); }
+    if (t.dataset.cat) { if (S.cats.has(t.dataset.cat)) S.cats.delete(t.dataset.cat); else { S.cats.add(t.dataset.cat); if (window.aaTrack) window.aaTrack('filter_category', { category: t.dataset.cat, view: S.view }); } return apply(); }
+    if (t.dataset.flag) { if (S.flags.has(t.dataset.flag)) S.flags.delete(t.dataset.flag); else S.flags.add(t.dataset.flag); return apply(); }
+    if ('filters' in t.dataset) { filters.hidden = !filters.hidden; t.setAttribute('aria-expanded', filters.hidden ? 'false' : 'true'); return; }
     if ('clear' in t.dataset) { S.cats.clear(); S.flags.clear(); return apply(); }
     if (t.dataset.go) { S.when = t.dataset.go; S.cats.clear(); S.flags.clear(); return apply(); }
-    if (t.dataset.view) { S.view = t.dataset.view; setView(); return apply(); } });
-  document.addEventListener('click', function (e) { var p = $('#more-panel'); if (p && !p.hidden && !e.target.closest('[data-more], #more-panel')) { p.hidden = true; $('[data-more]').setAttribute('aria-expanded', 'false'); }
-    var a = e.target.closest('[data-ics]'); if (a) { if (window.aaTrack) window.aaTrack('ics_subscribe', { page_type: 'calendar' }); if (/iPhone|iPad|Macintosh/.test(navigator.userAgent)) { e.preventDefault(); location.href = a.href.replace(/^https?:/, 'webcal:'); } } });
-  document.addEventListener('keydown', function (e) { var p = $('#more-panel'); if (e.key === 'Escape' && p && !p.hidden) { p.hidden = true; var m = $('[data-more]'); m.setAttribute('aria-expanded', 'false'); m.focus(); } });
-  $$('[data-from], [data-to]').forEach(function (i) { i.addEventListener('change', function () { S.from = $('[data-from]').value; S.to = $('[data-to]').value; if (S.from && (!S.to || S.to < S.from)) S.to = add(S.from, 2) > horizon ? horizon : add(S.from, 2); apply(); }); });
-  var form = document.querySelector('[data-email-form]'); if (form) form.addEventListener('submit', function (e) { e.preventDefault(); fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw 0; form.querySelector('.wl2__row').hidden = true; form.querySelector('.wl2__done').hidden = false; if (window.aaTrack) window.aaTrack('email_signup', { list: 'this-weekend' }); }).catch(function () { form.submit(); }); });
+    if (t.dataset.map) { S.map = t.dataset.map === '1'; setMap(); return apply(); } });
+  doc.addEventListener('click', function (e) { if (!e.target.closest('[data-filters], #filters')) closeFilters(false);
+    if (whenD && e.target === whenD) whenD.close();
+    var a = e.target.closest('[data-ics]'); if (a) { if (window.aaTrack) window.aaTrack('ics_subscribe', {}); if (/iPhone|iPad|Macintosh/.test(navigator.userAgent)) { e.preventDefault(); location.href = a.href.replace(/^https?:/, 'webcal:'); } } });
+  doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeFilters(true); });
+  // the From/To pair: choosing To before From says so, and nothing changes until it is put right
+  var df = whenD && $('[data-dates]', whenD); if (df) df.addEventListener('submit', function (e) { e.preventDefault(); var f = $('[data-from]', df).value, t = $('[data-to]', df).value, msg = !f || !t ? 'Choose both a From and a To date.' : t < f ? 'The To date is before the From date. Choose a To date on or after ' + fmt(f) + '.' : '';
+    err.textContent = msg; err.hidden = !msg; if (msg) return void $(t && f && t < f ? '[data-to]' : !f ? '[data-from]' : '[data-to]', df).focus(); S.when = 'dates'; S.from = f; S.to = t > horizon ? horizon : t; whenD.close(); apply(); });
+  var form = doc.querySelector('[data-email-form]'); if (form) form.addEventListener('submit', function (e) { e.preventDefault(); fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw 0; form.querySelector('.wl2__row').hidden = true; form.querySelector('.wl2__done').hidden = false; if (window.aaTrack) window.aaTrack('email_signup', { list: 'this-weekend' }); }).catch(function () { form.submit(); }); });
 
-  // ---- the map: loaded only when asked for ----
-  var map, pins = [], lib;
-  var setView = function () { var on = S.view === 'map'; root.classList.toggle('is-map', on); $('[data-map]').hidden = !on; if (on) loadMap(); };
-  var loadMap = function () { if (map) return map.resize(); if (lib) return; lib = 1;
-    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = '/plan/vendor/maplibre-gl.css'; document.head.appendChild(l);
-    var s = document.createElement('script'); s.src = '/plan/vendor/maplibre-gl.js'; s.onload = function () { var h = root.dataset.house.split(',');
+  // ---- the map: loaded only when asked for. A sticky column on a desktop; a full-screen dialog on a phone. ----
+  var map, pins = [], lib, box = $('[data-map]'), mapd = $('[data-mapd]'), slot = $('[data-mapslot]'), home = box.parentNode, card = $('[data-mapcard]'), phone = matchMedia('(max-width: 899px)');
+  var setMap = function () { var on = S.map; card.hidden = true;
+    if (on && phone.matches) { slot.appendChild(box); box.hidden = false; if (!mapd.open) mapd.showModal(); }
+    else { if (mapd.open) mapd.close(); if (box.parentNode !== home) home.appendChild(box); box.hidden = !on; }
+    root.classList.toggle('is-map', on && !phone.matches); if (on) loadMap(); };
+  mapd.addEventListener('close', function () { if (S.map && phone.matches) { S.map = false; setMap(); apply(); } });
+  phone.addEventListener('change', function () { if (S.map) setMap(); });
+  var loadMap = function () { if (map) return setTimeout(function () { map.resize(); }, 0); if (lib) return; lib = 1;
+    var l = doc.createElement('link'); l.rel = 'stylesheet'; l.href = '/plan/vendor/maplibre-gl.css'; doc.head.appendChild(l);
+    var s = doc.createElement('script'); s.src = '/plan/vendor/maplibre-gl.js'; s.onload = function () { var h = root.dataset.house.split(',');
       map = new maplibregl.Map({ container: 'wo-map', style: 'https://tiles.openfreemap.org/styles/bright', center: [+h[1], +h[0]], zoom: 10, minZoom: 8, maxZoom: 16, attributionControl: { compact: true } });
       map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
-      var el = document.createElement('div'); el.className = 'pin pin--house'; el.title = 'The house (approximate)'; new maplibregl.Marker({ element: el }).setLngLat([+h[1], +h[0]]).addTo(map); drawPins(); }; document.head.appendChild(s); };
+      var el = doc.createElement('div'); el.className = 'pin pin--house'; el.title = 'The house (approximate)'; new maplibregl.Marker({ element: el }).setLngLat([+h[1], +h[0]]).addTo(map); drawPins(); }; doc.head.appendChild(s); };
+  var text = function (el, s) { var x = el.querySelector(s); return x ? x.textContent : ''; };
+  // a pin's mini card: up to three of the things at that spot, each one link with its own Save
+  var showCard = function (list) { card.innerHTML = '<button type="button" class="mapcard__x" aria-label="Close">Close</button><ul>' + list.slice(0, 3).map(function (el) { var a = el.querySelector('a'), sv = el.querySelector('.save'), t = text(el, '.ev__t').replace(/\s+/g, ' ').trim();
+      return '<li><a href="' + a.getAttribute('href') + '"><b>' + (text(el, '.ev__h') || a.textContent).replace(/</g, '&lt;') + '</b><small>' + [t, text(el, '.ev__m')].filter(Boolean).join(' · ').replace(/</g, '&lt;') + '</small></a>' + (sv ? sv.outerHTML : '') + '</li>'; }).join('') + '</ul>' + (list.length > 3 ? '<p>and ' + (list.length - 3) + ' more here</p>' : '');
+    card.hidden = false; if (window.aaPaint) window.aaPaint(); };
+  card.addEventListener('click', function (e) { if (e.target.closest('.mapcard__x')) card.hidden = true; });
   var drawPins = function () { if (!map) return; pins.forEach(function (p) { p.m.remove(); }); pins = []; var by = {};
-    rows.concat(ongoing).forEach(function (el) { if (el.hidden || !el.dataset.ll) return; (by[el.dataset.ll] = by[el.dataset.ll] || []).push(el); });
-    Object.keys(by).forEach(function (ll) { var c = ll.split(','), el = document.createElement('button'); el.type = 'button'; el.className = 'pin'; var first = by[ll][0], name = (first.querySelector('.ev__m') || first).textContent.split(' · ')[0]; el.setAttribute('aria-label', name + ': ' + by[ll].length + (by[ll].length === 1 ? ' event' : ' events')); el.title = name;
-      el.addEventListener('click', function () { if (matchMedia('(max-width: 899px)').matches) { S.view = 'list'; setView(); apply(); } first.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); first.classList.add('is-hot'); setTimeout(function () { first.classList.remove('is-hot'); }, 1600); });
+    (S.view === 'events' ? rows.concat(runs) : prow).forEach(function (el) { if (el.hidden || !el.dataset.ll) return; (by[el.dataset.ll] = by[el.dataset.ll] || []).push(el); });
+    Object.keys(by).forEach(function (ll) { var c = ll.split(','), el = doc.createElement('button'); el.type = 'button'; el.className = 'pin'; var first = by[ll][0], name = S.view === 'events' ? text(first, '.ev__m').split(' · ')[0] || first.textContent : text(first, '.ev__h');
+      el.setAttribute('aria-label', name + (S.view === 'events' ? ', ' + by[ll].length + (by[ll].length === 1 ? ' event' : ' events') : ''));
+      el.addEventListener('click', function () { pins.forEach(function (p) { p.el.classList.toggle('is-hot', p.el === el); }); showCard(by[ll]); });
       pins.push({ ll: ll, el: el, m: new maplibregl.Marker({ element: el }).setLngLat([+c[1], +c[0]]).addTo(map) }); }); };
-  root.addEventListener('mouseover', function (e) { var r = e.target.closest('.ev'); pins.forEach(function (p) { p.el.classList.toggle('is-hot', !!r && r.dataset.ll === p.ll); }); });
+  root.addEventListener('mouseover', function (e) { var r = e.target.closest('.ev'); if (!pins.length) return; pins.forEach(function (p) { p.el.classList.toggle('is-hot', !!r && r.dataset.ll === p.ll); }); });
 
-  setView(); apply(false); addEventListener('load', function () { apply(false); });
+  setMap(); apply(false); addEventListener('load', size);
 })();

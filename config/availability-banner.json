@@ -2,14 +2,9 @@
   "active": false,
   "openDates": [
     {
-      "from": "2026-12-04",
-      "to": "2026-12-06",
-      "label": "Dec 4–6"
-    },
-    {
       "from": "2026-12-18",
       "to": "2026-12-20",
-      "label": "Dec 18–20"
+      "label": "Dec 18 to 20"
     },
     {
       "from": "2026-12-23",
@@ -17,7 +12,17 @@
       "label": "Christmas",
       "christmas": true,
       "lastArrival": "2026-12-24",
-      "note": "Arrive any day through Dec 24, leave by Dec 27. No check-in on Dec 25."
+      "note": "No check-in on Dec 25. Checkout date not shown until the owner confirms Dec 26 or 27."
+    },
+    {
+      "from": "2027-01-15",
+      "to": "2027-01-17",
+      "label": "Jan 15 to 17"
+    },
+    {
+      "from": "2027-02-12",
+      "to": "2027-02-14",
+      "label": "Feb 12 to 14"
     }
   ],
   "midweekOpen": true,
@@ -40,11 +45,7 @@
   ],
   "nextYear": 2027,
   "nextYearOpens": null,
-  "note": "Switched off on 2026-12-14: January and February 2027 are open, so the \"last call, 2027 isn't open yet\" wording no longer holds. openDates: the stays still open, kept by the owner. Each drops off the day after its from date (after lastArrival, if it has one). An empty list means waitlist only. midweekNights: the open nights behind 'Midweek nights are open too' (first and last night of each run); the planner uses them to tell whether its dates are open. noCheckIn: no booking link ever starts on these days. Set active to false when the next year opens. signup is null: no email form anywhere. To bring the waitlist back, move signupOff back to signup and choose where the emails are stored. knownThrough: the last night this file speaks for. Up to that night a stay is shown as open or booked from openDates and midweekNights; after it the site says nothing about whether dates are open. Move it forward when you add next year's open weekends to openDates. Open dates show whether or not active is on; active only turns on the old last-call wording.",
-  "signupOff": {
-    "endpoint": "/",
-    "form": "waitlist"
-  },
+  "note": "openDates: the stays the owner knows are open (each drops off the day after its from date, or after lastArrival). Jan 15 to 17 and Feb 12 to 14 were open on eviivo on Dec 15. ADD THE OTHER OPEN JANUARY AND FEBRUARY WEEKENDS HERE, then move knownThrough to the last night this file speaks for. Up to knownThrough, a weekend not listed here is shown as booked; after it the site says nothing either way, except that a stay listed in openDates always shows as open. Labels are written 'Dec 18 to 20', never with a dash. noCheckIn: no booking link ever starts on these days.",
   "signup": null,
   "knownThrough": "2026-12-31"
 }

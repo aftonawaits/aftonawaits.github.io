@@ -31,7 +31,7 @@
   var lb = document.querySelector('[data-lightbox]');
   if (lb && lb.showModal) {
     var set = [], at = 0, big = lb.querySelector('img'), cap = lb.querySelector('figcaption');
-    var show = function (i) { at = (i + set.length) % set.length; var b = set[at]; big.src = b.dataset.lb; big.alt = b.querySelector('img').alt; cap.textContent = b.closest('figure').querySelector('figcaption').textContent + ' (' + (at + 1) + ' of ' + set.length + ')'; };
+    var show = function (i) { at = (i + set.length) % set.length; var b = set[at]; big.src = b.dataset.lb; big.alt = b.querySelector('img').alt; cap.textContent = (b.dataset.group ? b.dataset.group + ' · ' : '') + b.closest('figure').querySelector('figcaption').textContent + ' (' + (at + 1) + ' of ' + set.length + ')'; };
     document.querySelectorAll('[data-lb]').forEach(function (b) { b.addEventListener('click', function () { set = [].slice.call(b.closest('[data-gallery]').querySelectorAll('[data-lb]')); show(set.indexOf(b)); lb.showModal(); }); });
     lb.querySelector('[data-prev]').addEventListener('click', function () { show(at - 1); });
     lb.querySelector('[data-next]').addEventListener('click', function () { show(at + 1); });

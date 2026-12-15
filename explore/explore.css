@@ -29,3 +29,4 @@
 .prows li a { font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; color: var(--ink); text-decoration: none; } .prows li a:hover { text-decoration: underline; text-decoration-color: var(--brass-deep); }
 .prows li span { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); white-space: nowrap; }
 @media (max-width: 480px) { .prows li { grid-template-columns: minmax(0, 1fr) auto; } .prows li span { grid-column: 1; grid-row: 2; } .prows li .addb { grid-row: 1 / span 2; grid-column: 2; } }
+.pmeta { margin: 0; font-size: var(--fs-meta); line-height: var(--lh-meta); color: var(--ink-soft); } .pmeta a { color: var(--ink); text-underline-offset: .22em; } .ex__body .evs { margin: 0 0 var(--s-5); } .ex__body .bridge { margin-bottom: 0; }

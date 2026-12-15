@@ -103,3 +103,11 @@ a { text-underline-offset: .22em; }
 .sleepnote { margin: 1.2rem 0 0; max-width: none; padding: 1rem 1.2rem; background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); font-size: var(--fs-meta); color: var(--ink-soft); } .sleepnote a { color: var(--brass-deep); white-space: nowrap; margin-left: .4rem; }
 /* small labels: real capitals at 12px, not small caps (an accented capital, as in CAFÉ, drew at full height) */
 .tile__k, .kicker, .when, .quiet { font-variant: normal; text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; }
+/* spec v1: one template */
+.sec > .evs, .sec > .tiles, .sec > .know6, .sec > .sleeps, .sec > .faq, .sec > .note, .sec > .more { width: min(100%, var(--w-content)); margin-inline: auto; } .sec > .sh { width: min(100%, var(--w-content)); margin-inline: auto; margin-bottom: var(--s-5); }
+.sleeps { margin-block: 0; max-width: var(--w-content); font-size: var(--fs-body); line-height: var(--lh-body); } .sleeps a { color: inherit; text-underline-offset: .25em; white-space: nowrap; }
+.know6 { margin-block: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border-radius: var(--r); overflow: hidden; border: 1px solid var(--line); } @media (min-width: 720px) { .know6 { grid-template-columns: repeat(3, 1fr); } }
+.know6 div { background: var(--card); padding: var(--pad); } .know6 dt { font: 600 var(--fs-label)/1.3 var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); } .know6 dd { margin: var(--s-1) 0 0; font: 400 var(--fs-h3)/var(--lh-h3) var(--serif); }
+.tile--link { position: relative; } .tile--link h3 a { color: inherit; text-decoration: none; } .tile--link h3 a::after { content: ''; position: absolute; inset: 0; border-radius: var(--r); } .tile--link:hover h3 a { text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+.ev--game .ev__a::after { content: none; } .sec .note { margin-block: var(--s-3) 0; font-size: var(--fs-meta); color: var(--ink-soft); } .sec .note a { color: var(--ink); text-underline-offset: .22em; } .sec .more { margin-block: var(--s-4) 0; } .sec .more a { color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .25em; }
+.sec li p.x, .sec .ev__m { margin-top: 2px; }

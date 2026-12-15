@@ -45,3 +45,10 @@
 .house .kicker { font-family: var(--serif); font-weight: 400; text-transform: none; font-variant: normal; letter-spacing: -.015em; font-size: var(--fs-h2); line-height: var(--lh-h2); color: var(--cream); margin-bottom: var(--s-5); }
 
 .points__wx b { font-weight: 600; } .points__ski a { color: inherit; text-underline-offset: .22em; } .points li + .points__ski { margin-left: -.7rem; }
+
+/* spec v1 home */
+.home .avail { margin: var(--s-4) 0 0; color: var(--cream); font-weight: 600; } .home .price { margin: var(--s-2) 0 0; color: var(--muted); }
+.wk__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s-1) var(--s-4); } .wk__top h2 { margin: 0; font: 600 var(--fs-label)/var(--lh-label) var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); } .wk__side { margin: 0; color: var(--ink-soft); }
+a.house { display: block; color: inherit; text-decoration: none; border-radius: var(--r); } a.house h2 { font: 400 var(--fs-h2)/var(--lh-h2) var(--serif); letter-spacing: -.015em; color: var(--cream); margin: 0 0 var(--s-5); }
+a.house img { transition: filter var(--t-fast); } a.house:hover img { filter: brightness(1.08); } .house__more { margin: var(--s-5) 0 0; font: 600 var(--fs-meta)/1.4 var(--sans); color: var(--cream); text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--brass); } a.house:hover .house__more { color: var(--ember); }
+@media (max-width: 1023px) { .home .avail { order: 4; } .home .price { order: 4; } .home .cta { order: 5; } .home .proof { order: 6; } }

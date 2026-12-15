@@ -2,26 +2,26 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Afton Awaits//Whats on//EN
 CALSCALE:GREGORIAN
-X-WR-CALNAME:What’s on around Afton
+X-WR-CALNAME:Things to do around Afton
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:veritas-illuminated-veritas-vineyard-and-winery@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261227
-SUMMARY:Veritas Illuminated (nightly through dec 26)
-LOCATION:Veritas Vineyard and Winery
+SUMMARY:Veritas Illuminated (Nightly through Dec 26)
+LOCATION:Veritas Vineyard and Winery\, Veritas Lane\, Afton\, VA 22920
 DESCRIPTION:A walk-through light experience winding through the vineya
  rd\, with wine\, fire pits and a glowing winter garden after dark.
 URL:https://aftonawaits.com/whats-on/e/veritas-illuminated-veritas-vineyard-and-winery/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-trail-of-lights-boar-s-head-resort@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270103
-SUMMARY:Winter Wander Trail of Lights (nightly through jan 2)
+SUMMARY:Winter Wander Trail of Lights (Nightly through Jan 2)
 LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
  3
 DESCRIPTION:A lakeside walk through holiday light displays at Boar’s H
@@ -32,7 +32,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-trail-of-lights-boar-s-head
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-15@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
 SUMMARY:Trivia Night
@@ -41,7 +41,7 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:trail-run-club-starr-hill-brewery-2026-12-17@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261217T230000Z
 DTEND:20261218T000000Z
 SUMMARY:Trail Run Club
@@ -50,7 +50,7 @@ URL:https://aftonawaits.com/whats-on/e/trail-run-club-starr-hill-brewery-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:bold-book-club-it-s-beginning-to-look-a-lot-like-murder-bold-rock-hard-cider-2026-12-17@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
 SUMMARY:Bold Book Club: It’s Beginning to Look a Lot Like Murder
@@ -59,10 +59,10 @@ URL:https://aftonawaits.com/whats-on/e/bold-book-club-it-s-beginning-to-look-a-l
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Make a Glass Ornament class (time TBA)
+SUMMARY:Make a Glass Ornament class
 LOCATION:Glass Hollow Studios\, 9080 Rockfish Valley Hwy\, Afton\, VA 
  22920
 DESCRIPTION:Make your own blown glass ornament. All ages\, sign up at 
@@ -71,16 +71,16 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-carols-pollak-vineyards-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
-SUMMARY:Christmas Carols (time TBA)
+SUMMARY:Christmas Carols
 LOCATION:Pollak Vineyards\, 330 Newtown Rd\, Greenwood\, VA 22943
 URL:https://aftonawaits.com/whats-on/e/christmas-carols-pollak-vineyards-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-greg-ward-starr-hill-brewery-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:Live Music: Greg Ward
@@ -89,29 +89,29 @@ URL:https://aftonawaits.com/whats-on/e/live-music-greg-ward-starr-hill-brewery-2
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
-SUMMARY:Cider & Christmas Classics Movie Nights - How the Grinch Stole
-  Christmas
+SUMMARY:Cider & Christmas Classics Movie Nights: How the Grinch Stole 
+ Christmas
 LOCATION:Bold Rock Hard Cider
 URL:https://aftonawaits.com/whats-on/e/cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-songs-with-waynesboro-choral-society-veritas-vineyard-and-winery-2026-12-18@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261218T230000Z
 SUMMARY:Christmas Songs with Waynesboro Choral Society
-LOCATION:Veritas Vineyard and Winery
+LOCATION:Veritas Vineyard and Winery\, Veritas Lane\, Afton\, VA 22920
 DESCRIPTION:Part of Veritas's Illuminated nights holiday series.
 URL:https://aftonawaits.com/whats-on/e/christmas-songs-with-waynesboro-choral-society-veritas-vineyard-and-winery-2026-12-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:Make a Glass Ornament class (time TBA)
+SUMMARY:Make a Glass Ornament class
 LOCATION:Glass Hollow Studios\, 9080 Rockfish Valley Hwy\, Afton\, VA 
  22920
 DESCRIPTION:Make your own blown glass ornament. All ages\, sign up at 
@@ -120,18 +120,17 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-shane-click-afton-mountain-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Shane Click
 LOCATION:Afton Mountain Vineyards\, 234 Vineyard Lane\, Afton\, VA\, 2
  2920
-DESCRIPTION:Tasting Room Open 11-6PM
 URL:https://aftonawaits.com/whats-on/e/live-music-shane-click-afton-mountain-vineyards-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-with-john-and-jim-valley-road-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music with John and Jim
@@ -144,7 +143,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-with-john-and-jim-valley-road-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-sean-stringer-brewing-tree-beer-co-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Sean Stringer
@@ -154,7 +153,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-sean-stringer-brewing-tree-bee
 END:VEVENT
 BEGIN:VEVENT
 UID:community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T190000Z
 DTEND:20261220T010000Z
 SUMMARY:Community Christmas Party with 3 Dudes Pickin'
@@ -166,7 +165,7 @@ URL:https://aftonawaits.com/whats-on/e/community-christmas-party-with-3-dudes-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-kurt-crandall-starr-hill-brewery-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Live Music: Kurt Crandall
@@ -175,30 +174,27 @@ URL:https://aftonawaits.com/whats-on/e/live-music-kurt-crandall-starr-hill-brewe
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-drone-show-king-family-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T223000Z
 DTEND:20261220T013000Z
 SUMMARY:Holiday Drone Show
 LOCATION:King Family Vineyards\, 6550 Roseland Farm\, Crozet\, 22932
 DESCRIPTION:Join us Saturday\, December 19th\, for Dig the Season\, a 
- holiday celebration hosted by Virginia 811 at King Family Vineyards! P
- urchase Tickets by Vehicle Here Bring the family and enjoy an evening 
- of holiday fun featuring a drone light show at 6:00PM\, food trucks\, 
- your favorite pours. This is a great opportunity to…
+ holiday celebration hosted by Virginia 811 at King Family Vineyards!
 URL:https://aftonawaits.com/whats-on/e/holiday-drone-show-king-family-vineyards-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-performance-with-albemarle-ballet-theatre-veritas-vineyard-and-winery-2026-12-19@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261219T233000Z
 SUMMARY:The Nutcracker Performance with Albemarle Ballet Theatre
-LOCATION:Veritas Vineyard and Winery
+LOCATION:Veritas Vineyard and Winery\, Veritas Lane\, Afton\, VA 22920
 DESCRIPTION:A Nutcracker performance by Albemarle Ballet Theatre.
 URL:https://aftonawaits.com/whats-on/e/the-nutcracker-performance-with-albemarle-ballet-theatre-veritas-vineyard-and-winery-2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-20@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:Sunday Brunch
@@ -211,7 +207,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hazy-mountain-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Hazy Mountain Holiday Market
@@ -221,10 +217,10 @@ URL:https://aftonawaits.com/whats-on/e/hazy-mountain-holiday-market-hazy-mountai
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:Winter Wander Holiday Drone Show (time TBA)
+SUMMARY:Winter Wander Holiday Drone Show
 LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
  3
 DESCRIPTION:A drone show by Airloom Drone Shows during Winter Wander\,
@@ -233,7 +229,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-holiday-drone-show-boar-s-h
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-22@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Trivia Night
@@ -242,18 +238,17 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-rob-midnight-afton-mountain-vineyards-2026-12-26@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:Live Music: Rob Midnight
 LOCATION:Afton Mountain Vineyards\, 234 Vineyard Lane\, Afton\, VA\, 2
  2920
-DESCRIPTION:Tasting Room Open 11-6PM
 URL:https://aftonawaits.com/whats-on/e/live-music-rob-midnight-afton-mountain-vineyards-2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-alex-arbaugh-brewing-tree-beer-co-2026-12-26@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261226T190000Z
 DTEND:20261226T220000Z
 SUMMARY:Live Music: Alex Arbaugh
@@ -263,7 +258,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-alex-arbaugh-brewing-tree-beer
 END:VEVENT
 BEGIN:VEVENT
 UID:karaoke-night-starr-hill-brewery-2026-12-26@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261227T000000Z
 DTEND:20261227T030000Z
 SUMMARY:Karaoke Night
@@ -272,7 +267,7 @@ URL:https://aftonawaits.com/whats-on/e/karaoke-night-starr-hill-brewery-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-27@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:Sunday Brunch
@@ -285,7 +280,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-29@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20261230T000000Z
 DTEND:20261230T020000Z
 SUMMARY:Trivia Night
@@ -294,10 +289,10 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:New Year's Eve Fireworks at Boar's Head Resort (time TBA)
+SUMMARY:New Year's Eve Fireworks at Boar's Head Resort
 LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
  3
 DESCRIPTION:A New Year's Eve celebration on the Winter Wander light tr
@@ -306,19 +301,20 @@ URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-boar-s-head-r
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:New Year's Eve Fireworks at Wintergreen Resort (time TBA)
-LOCATION:Wintergreen Resort
+SUMMARY:New Year's Eve Fireworks at Wintergreen Resort
+LOCATION:Wintergreen Resort\, Cedar Cliffs North Trail\, Wintergreen\,
+  VA 22958
 URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-01@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:Winter Wander: SPCA Night (time TBA)
+SUMMARY:Winter Wander: SPCA Night
 LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
  3
 DESCRIPTION:Dogs are welcome on the Winter Wander light trail on SPCA 
@@ -327,10 +323,10 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-02@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
-SUMMARY:Winter Wander: SPCA Night (time TBA)
+SUMMARY:Winter Wander: SPCA Night
 LOCATION:Boar’s Head Resort\, 200 Ednam Dr\, Charlottesville\, VA 2290
  3
 DESCRIPTION:Dogs are welcome on the Winter Wander light trail on SPCA 
@@ -339,7 +335,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-music-bingo-bold-rock-hard-cider-2027-01-07@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270107T230000Z
 DTEND:20270108T010000Z
 SUMMARY:Cider Music Bingo
@@ -348,7 +344,7 @@ URL:https://aftonawaits.com/whats-on/e/cider-music-bingo-bold-rock-hard-cider-20
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-classic-rock-legends-bold-rock-hard-cider-2027-01-08@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270108T230000Z
 DTEND:20270109T010000Z
 SUMMARY:Rock Trivia: Classic Rock Legends
@@ -357,7 +353,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-classic-rock-legends-bold-roc
 END:VEVENT
 BEGIN:VEVENT
 UID:a-starfall-dinner-hazy-mountain-vineyards-brewery-2027-01-11@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270112T020000Z
 SUMMARY:A Starfall Dinner
 LOCATION:Hazy Mountain Vineyards & Brewery
@@ -367,7 +363,7 @@ URL:https://aftonawaits.com/whats-on/e/a-starfall-dinner-hazy-mountain-vineyards
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-one-hit-wonders-bold-rock-hard-cider-2027-01-15@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270115T230000Z
 DTEND:20270116T010000Z
 SUMMARY:Rock Trivia: One-Hit Wonders
@@ -376,7 +372,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-one-hit-wonders-bold-rock-har
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-01-21@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270121T230000Z
 DTEND:20270122T010000Z
 SUMMARY:Cabin Fever Game Night at Bold Rock Nellysford
@@ -385,7 +381,7 @@ URL:https://aftonawaits.com/whats-on/e/cabin-fever-game-night-at-bold-rock-nelly
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-women-who-rock-bold-rock-hard-cider-2027-01-22@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270122T230000Z
 DTEND:20270123T010000Z
 SUMMARY:Rock Trivia: Women Who Rock
@@ -394,7 +390,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-women-who-rock-bold-rock-hard
 END:VEVENT
 BEGIN:VEVENT
 UID:bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270128T230000Z
 DTEND:20270129T010000Z
 SUMMARY:Bold Book Club: A Court of Splintered Harmony
@@ -403,7 +399,7 @@ URL:https://aftonawaits.com/whats-on/e/bold-book-club-a-court-of-splintered-harm
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-pop-emo-throwbacks-bold-rock-hard-cider-2027-01-29@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270129T230000Z
 DTEND:20270130T010000Z
 SUMMARY:Rock Trivia: Pop & Emo Throwbacks
@@ -412,7 +408,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-pop-emo-throwbacks-bold-rock-
 END:VEVENT
 BEGIN:VEVENT
 UID:nelson-days-bold-rock-hard-cider-2027-01-30@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270130T160000Z
 DTEND:20270131T020000Z
 SUMMARY:Nelson Days
@@ -421,7 +417,7 @@ URL:https://aftonawaits.com/whats-on/e/nelson-days-bold-rock-hard-cider-2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
 SUMMARY:Live Music: Lama and the Hound
@@ -430,7 +426,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-lama-and-the-hound-bold-rock-h
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-music-bingo-bold-rock-hard-cider-2027-02-04@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270204T230000Z
 DTEND:20270205T010000Z
 SUMMARY:Cider Music Bingo
@@ -439,7 +435,7 @@ URL:https://aftonawaits.com/whats-on/e/cider-music-bingo-bold-rock-hard-cider-20
 END:VEVENT
 BEGIN:VEVENT
 UID:rom-com-movie-trivia-pretty-woman-bold-rock-hard-cider-2027-02-05@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270205T230000Z
 DTEND:20270206T010000Z
 SUMMARY:Rom-Com Movie Trivia: Pretty Woman
@@ -448,7 +444,7 @@ URL:https://aftonawaits.com/whats-on/e/rom-com-movie-trivia-pretty-woman-bold-ro
 END:VEVENT
 BEGIN:VEVENT
 UID:rom-com-movie-trivia-when-harry-met-sally-bold-rock-hard-cider-2027-02-12@aftonawaits.com
-DTSTAMP:20261214T224204Z
+DTSTAMP:20261215T144704Z
 DTSTART:20270212T230000Z
 DTEND:20270213T010000Z
 SUMMARY:Rom-Com Movie Trivia: When Harry Met Sally

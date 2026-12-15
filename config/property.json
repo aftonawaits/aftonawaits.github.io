@@ -8,8 +8,8 @@
   "approximate": true
  },
  "bookingUrl": "https://partners.eviivo.com/BeStillGetaways/p/united-states/virginia/afton/afton-awaits/aftonawaits22920?refresh_all=true",
- "houseUrl": "https://aftonawaits.com/farmhouse/",
- "roomsUrl": "https://aftonawaits.com/farmhouse/house/",
+ "houseUrl": "/farmhouse/",
+ "roomsUrl": "/farmhouse/house/",
  "homeBy": {
   "minutes": 1320,
   "message": "You would be home after 10 PM, when quiet hours start at the house."
@@ -28,11 +28,7 @@
  },
  "siteUrl": "https://aftonawaits.com",
  "indexable": true,
- "direct": {
-  "short": "Book here",
-  "long": "Book here and you skip the booking-site service fee."
- },
- "imgVersion": "4",
+ "imgVersion": "5",
  "season": {
   "poolOpen": "05-01",
   "poolClose": "09-30",
@@ -42,15 +38,16 @@
  },
  "proof": {
   "rating": "5.0",
-  "stays": 52,
-  "line": "5.0 ★ from 52 stays · Guest Favorite (top 5% on Airbnb) · Superhost",
-  "short": "5.0 from 52 stays · Guest Favorite",
-  "safe": "Same house as our Guest Favorite Airbnb listing · Secure booking through eviivo · Jamie usually replies within the hour."
+  "reviews": 52,
+  "source": "Airbnb",
+  "note": "The one trust line: \"5.0 from 52 Airbnb reviews · Guest Favorite · Superhost · Jamie usually replies within the hour\". It shows once a page, under the booking button on the home and house pages and in trip-page heroes. Update reviews here when the Airbnb count changes. The eviivo rating is never mixed in."
  },
  "host": "Hosted by Jamie of Be Still Getaways",
  "labels": {
-  "plan": "Plan your trip",
-  "book": "Check dates and book"
+  "book": "Check dates and book",
+  "guide": "Things to do",
+  "house": "The house",
+  "weekend": "Your weekend"
  },
  "charlottesville": "about 35 minutes",
  "instagramHandle": "afton.awaits",
@@ -85,8 +82,41 @@
   ],
   "note": "Home page: six photos of the house in a 3 by 2 grid, each with a short fact that the photo actually shows."
  },
- "guestQuotes": [],
- "guestQuotesNote": "Add { \"text\": \"...\", \"by\": \"First name, month year\" } to guestQuotes and the first one shows on the home page (desktop) with the rating. Only quotes the guest has agreed to.",
+ "guestQuotes": [
+  {
+   "name": "Jayme",
+   "city": "Virginia Beach",
+   "month": "November 2026",
+   "trip": "group",
+   "source": "Airbnb",
+   "text": "Afton Awaits is absolutely stunning! Not a single detail was overlooked, and the location couldn’t be more perfect!"
+  },
+  {
+   "name": "Kara",
+   "city": "Oley, Pennsylvania",
+   "month": "August 2026",
+   "trip": "family",
+   "source": "Airbnb",
+   "text": "We spent the week hiking, checking out local spots, and just hanging outside at the pool… It’s honestly a vacation in itself!"
+  },
+  {
+   "name": "Natalie",
+   "city": "Fredericksburg",
+   "month": "October 2026",
+   "trip": "group",
+   "source": "Airbnb",
+   "text": "This was the perfect place to stay for our friend’s wedding at a winery down the road! The house is gorgeous and super private."
+  },
+  {
+   "name": "Katie",
+   "city": "Savannah",
+   "month": "September 2026",
+   "trip": "family",
+   "source": "Airbnb",
+   "text": "The house had everything we needed and more for a family of 5 including a blow up mattress to use so the twins didn’t fight over the bed!"
+  }
+ ],
+ "guestQuotesNote": "Real quotes from the Airbnb listing, approved by the owner. One shows on the house page (the first), one on the girls' page (trip: group) and one on the family page (trip: family). Trim to one or two sentences without changing words; mark a cut with …. Never marked up as a rating.",
  "seoNote": "siteUrl is the live address. Pages are indexable there; the preview at aftonawaits.github.io is kept out of search by preview.sh. Event pages and places without a note of their own are kept out of search and the sitemap.",
  "home": {
   "headline": "A farmhouse for six in <em>Afton, Virginia</em>",
@@ -125,19 +155,53 @@
   "note": "The home page: its headline, the sentence under it, and the name and one line for each kind of weekend. outdoors:snow is used in ski season."
  },
  "pricing": {
-  "weekendFrom": null,
-  "minNights": null,
-  "cancellation": null,
-  "policyUrl": null,
-  "note": "Owner to fill in. weekendFrom: the lowest weekend price for the whole house, as a number (the site writes 'Weekends from $X for six'). minNights: a number. cancellation: one plain sentence. policyUrl: a link to the full policy. While weekendFrom is empty no price line shows anywhere."
+  "show": true,
+  "hideAfter": "2027-03-31",
+  "season": "This winter",
+  "low": 2440,
+  "high": 2780,
+  "minNights": 2,
+  "cancellation": "Free cancellation until 31 days before check-in when you book here.",
+  "samples": [
+   {
+    "from": "2027-01-15",
+    "to": "2027-01-17",
+    "guests": 6,
+    "stay": 1906,
+    "cleaning": 225,
+    "processing": 61.91,
+    "lodgingTax": 153.5,
+    "salesTax": 95.3,
+    "total": 2441.71,
+    "kind": "weekend"
+   },
+   {
+    "from": "2027-02-12",
+    "to": "2027-02-14",
+    "guests": 6,
+    "stay": 2196,
+    "extras": 580.59,
+    "total": 2776.59,
+    "kind": "weekend"
+   },
+   {
+    "from": "2027-01-19",
+    "to": "2027-01-21",
+    "guests": 6,
+    "stay": 611,
+    "extras": 335.31,
+    "total": 946.31,
+    "kind": "midweek"
+   }
+  ],
+  "checked": "2026-12-15",
+  "note": "Real all-in totals read from eviivo on the checked date, for six adults. The site writes: 'This winter, a two-night weekend for six has run about $LOW to $HIGH all in, including cleaning, taxes and fees. Midweek costs less. Two-night minimum on weekends.' low and high are the weekend sample totals rounded to the nearest $10. To update: replace the samples, set low and high, and move hideAfter. Set show to false to hide the line everywhere. It hides itself after hideAfter."
  },
  "contact": {
-  "email": null,
-  "sms": null,
-  "name": "Jamie",
-  "note": "Owner to fill in one or both. Shown as 'Ask Jamie' under the main booking button. Empty means no contact link shows."
+  "email": "hello@bestillgetaways.com",
+  "name": "Jamie"
  },
- "airbnbUrl": null,
+ "airbnbUrl": "https://www.airbnb.com/rooms/1311054114207325980",
  "live": {
   "userAgent": "aftonawaits.com site build (https://aftonawaits.com)",
   "ski": {

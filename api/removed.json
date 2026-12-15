@@ -140,6 +140,11 @@
   "to": "hikes"
  },
  {
+  "id": "giuseppes-italian-restaurant",
+  "name": "Giuseppes Italian Restaurant",
+  "place": "giuseppe-s-italian-restaurant"
+ },
+ {
   "id": "indian-oven",
   "name": "Indian Oven",
   "to": "restaurants"
@@ -205,6 +210,11 @@
   "to": "restaurants"
  },
  {
+  "id": "tavola-restaurant",
+  "name": "Tavola Restaurant",
+  "place": "tavola"
+ },
+ {
   "id": "the-alley-light",
   "name": "The Alley Light",
   "to": "restaurants"
@@ -220,6 +230,11 @@
   "to": "restaurants"
  },
  {
+  "id": "c-o-restaurant",
+  "name": "C&O Restaurant",
+  "place": "c-o"
+ },
+ {
   "id": "citizen-burger-bar",
   "name": "Citizen Burger Bar",
   "to": "restaurants"
@@ -233,6 +248,11 @@
   "id": "stock-provisions",
   "name": "Stock Provisions",
   "to": "restaurants"
+ },
+ {
+  "id": "trager-brothers-coffee-2-0",
+  "name": "Trager Brothers Coffee 2.0",
+  "place": "trager-brothers-coffee"
  },
  {
   "id": "rapunzel-s-coffee-and-books",
