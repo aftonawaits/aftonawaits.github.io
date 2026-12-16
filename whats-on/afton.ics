@@ -779,4 +779,14 @@ DESCRIPTION:Virginia men’s basketball hosts Notre Dame at John Paul Jo
  nes Arena in Charlottesville.
 URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-notre-dame-john-paul-jones-arena-2027-02-13/
 END:VEVENT
+BEGIN:VEVENT
+UID:uva-men-s-lacrosse-vs-fairfield-klo-ckner-stadium-2027-02-14@aftonawaits.com
+DTSTAMP:20261216T033410Z
+DTSTART:20270214T170000Z
+SUMMARY:UVA men’s lacrosse vs. Fairfield
+LOCATION:Klöckner Stadium\, Faulkner Dr\, Charlottesville\, VA 22903
+DESCRIPTION:Virginia men’s lacrosse hosts Fairfield at Klöckner Stadiu
+ m in Charlottesville.
+URL:https://aftonawaits.com/whats-on/e/uva-men-s-lacrosse-vs-fairfield-klo-ckner-stadium-2027-02-14/
+END:VEVENT
 END:VCALENDAR
