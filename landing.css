@@ -51,12 +51,15 @@ a.house img { transition: filter var(--t-fast); } a.house:hover img { filter: br
 .wk__go a { display: inline-flex; align-items: center; min-height: 22px; font: 600 15px/1.2 var(--sans); color: #d6a45e; text-decoration: none; white-space: nowrap; } .wk__txt { text-decoration: underline; text-underline-offset: .3em; } .wk__go a:hover { color: var(--ember); }
 /* the band's middle line, one event at a time (lib/band-client.js). Only the text moves: the line keeps a fixed height and
    every slide sits in the same cell. The static sentence stays for screen readers, no script and reduced motion. */
-.wk__line { min-height: 2.7em; } .wk__rot { display: grid; height: 2.7em; } .wk__rot[hidden], .wk__pp[hidden] { display: none; }
+.wk__line { min-height: 2.7em; } .wk__rot { display: grid; height: 2.7em; } .wk__rot[hidden], .wk__pp[hidden], .wk__pre[hidden] { display: none; }
+/* "This weekend:" stays put; each slide starts with an unseen copy of it so the event wraps after it */
+.wk__line { position: relative; } .wk__pre { position: absolute; left: 0; top: 0; } .wk__ghost { visibility: hidden; } .wk__sep { margin-inline: .35em; }
 .wk--on .wk__static { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.wk__slide { grid-area: 1 / 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; transition: opacity .3s ease, transform .3s ease; }
-.wk__slide.is-in { opacity: 0; transform: translateY(8px); transition: none; } .wk__slide.is-out { opacity: 0; transform: translateY(-8px); }
+.wk__slide { grid-area: 1 / 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; transition: opacity 260ms cubic-bezier(0, 0, .2, 1) 280ms, transform 260ms cubic-bezier(0, 0, .2, 1) 280ms; }   /* in: 100ms after the old line has left (180ms) */
+.wk__slide.is-in { opacity: 0; transform: translateY(6px); transition: none; } .wk__slide.is-out { opacity: 0; transform: translateY(-6px); transition: opacity 180ms cubic-bezier(.4, 0, 1, 1), transform 180ms cubic-bezier(.4, 0, 1, 1); }
 .wk__go { display: flex; align-items: center; gap: 10px; }
 .wk__pp { position: relative; z-index: 1; order: 2; flex: none; width: 24px; height: 24px; margin: -1px 0 -1px auto; padding: 0; border: 0; border-radius: 50%; background: none; color: #d6a45e; cursor: pointer; }
+.wk__pp::before { content: ''; position: absolute; inset: -10px; }   /* a 44px tap area around the 24px icon */
 .wk__pp:hover { color: var(--ember); } .wk__pp:focus-visible { outline: 2px solid #d6a45e; outline-offset: 2px; } .wk__pp svg { display: block; }
 .wk__play, .wk__pp.is-paused .wk__pause { display: none; } .wk__pp.is-paused .wk__play { display: inline; }
 @media (max-width: 899px) { .hero__pic { aspect-ratio: 3 / 2; } .home > a.house { margin-top: 40px; } }
