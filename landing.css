@@ -1,7 +1,6 @@
 /* The landing template (the home page): what the place is, how to book it, the plan and six photos.
    Built by build-static.mjs, which fills the marked sections; the season only changes the photo, the distances
    and the order of the weekends. */
-.home { width: min(100% - 2 * var(--gutter), var(--w-wide)); margin-inline: auto; padding: 1.1rem 0 3.5rem; display: grid; gap: 2.4rem; }
 .home > * { min-width: 0; }
 /* the photo */
 .hero__pic { position: relative; aspect-ratio: 16 / 10; border-radius: var(--r); overflow: hidden; }
@@ -18,11 +17,6 @@
 .moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
 .moment > span { color: var(--cream); } .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
 .hero__pic .moment { position: absolute; z-index: 2; left: .8rem; bottom: .8rem; margin: 0; } .hero__pic .moment a { padding: .45rem 1rem; border-radius: var(--r-pill); background: rgb(23 18 15 / .78); border: 1px solid rgb(200 149 90 / .7); text-decoration: none; font-size: .9375rem; }
-/* this weekend around Afton: a linen card of event rows */
-.wk { border-radius: var(--r); padding: var(--pad); background: var(--paper); color: var(--ink); display: grid; gap: var(--s-3); align-content: start; }
-.wk .t-label { margin: 0; color: var(--ink-soft); } .wk__open { margin: 0; font: 600 var(--fs-meta)/1.4 var(--sans); color: var(--ink); } .wk h2 { font-size: var(--fs-h3); line-height: var(--lh-h3); color: var(--ink); }
-.wk .evs--flat { padding: 0; border: 0; background: none; } .wk .ev h3 { font-size: 1.125rem; }
-.wk__foot { margin: 0; padding-top: var(--s-3); border-top: 1px solid var(--hair-linen); } .wk__foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .3em; }
 .also { margin: 0; font-size: .9375rem; line-height: 1.9; color: var(--muted); } .also a { color: var(--cream); text-decoration-color: rgb(200 149 90 / .7); text-underline-offset: .25em; display: inline-block; padding: .5rem 0; }
 /* open dates (only while the availability banner is on) */
 .lastcall { background: none; color: var(--cream); } .lastcall[hidden], html[data-avail='off'] .lastcall, html:not([data-avail]) .lastcall { display: none; }
@@ -33,30 +27,39 @@
 .house figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.35; color: var(--muted); }
 .quote { margin: 0; } .quote blockquote { margin: 0; font-family: var(--serif); font-variation-settings: 'SOFT' 100; font-size: clamp(1.35rem, 2vw, 1.8rem); line-height: 1.3; } .quote figcaption { margin-top: .7rem; font-size: .9375rem; color: var(--muted); } .quote figcaption b { color: var(--honey); font-weight: 600; }
 @media (max-width: 600px) { .house ul { grid-template-columns: 1fr 1fr; } }
-/* wide screens: the photo and the words on the left, the weekends beside them */
-@media (min-width: 1024px) {
-  .home { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 4vw, 4rem); row-gap: 3rem; padding-top: 1.5rem; align-items: start; }
-  .home > * { grid-column: 1 / -1; } .home .home__main { grid-column: 1; } .home .wk { grid-column: 2; grid-row: 1; }
-}
-/* phones: photo, headline, sentence, open dates, buttons, rating, then the weekend card, then the drive times */
-@media (max-width: 1023px) { .home { gap: 0; } .home__main { display: contents; } .home .hero { order: 1; } .home h1 { order: 2; } .home .lede { order: 3; } .home .moment--line { order: 4; } .home .cta { order: 5; } .home .proof { order: 6; }
-  .home .wk { order: 7; margin-top: var(--s-6); } .home .points { order: 8; margin-top: var(--s-5); } .home .lastcall { order: 9; } .home .house { order: 10; margin-top: var(--s-7); } .home .also { order: 11; margin-top: var(--s-6); } .home .quote { order: 12; }
-  .hero__pic { aspect-ratio: 3 / 2; } }
 .house .kicker { font-family: var(--serif); font-weight: 400; text-transform: none; font-variant: normal; letter-spacing: -.015em; font-size: var(--fs-h2); line-height: var(--lh-h2); color: var(--cream); margin-bottom: var(--s-5); }
 
 .points__wx b { font-weight: 600; } .points__ski a { color: inherit; text-underline-offset: .22em; } .points li + .points__ski { margin-left: -.7rem; }
 
 /* spec v1 home */
 .home .avail { margin: var(--s-4) 0 0; color: var(--cream); font-weight: 600; } .home .price { margin: var(--s-2) 0 0; color: var(--muted); }
-.wk__top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s-1) var(--s-4); } .wk__top h2 { margin: 0; font: 600 var(--fs-label)/var(--lh-label) var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--ink-soft); } .wk__side { margin: 0; color: var(--ink-soft); }
 a.house { display: block; color: inherit; text-decoration: none; border-radius: var(--r); } a.house h2 { font: 400 var(--fs-h2)/var(--lh-h2) var(--serif); letter-spacing: -.015em; color: var(--cream); margin: 0 0 var(--s-5); }
 a.house img { transition: filter var(--t-fast); } a.house:hover img { filter: brightness(1.08); } .house__more { margin: var(--s-5) 0 0; font: 600 var(--fs-meta)/1.4 var(--sans); color: var(--cream); text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--brass); } a.house:hover .house__more { color: var(--ember); }
-@media (max-width: 1023px) { .home .avail { order: 4; } .home .price { order: 4; } .home .cta { order: 5; } .home .proof { order: 6; } }
-/* desktop: the weekend panel sits on Dark with cream text, so the house photo stays the brightest thing on the screen */
-@media (min-width: 1024px) {
-  .home .wk { background: var(--night); color: var(--cream); border: 1px solid rgb(243 234 219 / .18); --line: rgb(243 234 219 / .14); --text-soft: var(--muted); }
-  .home .wk .t-label, .home .wk__top h2, .home .wk .ev__t small, .home .wk .ev__m, .home .wk__side, .home .wk .wx, .home .wk small { color: var(--muted); }
-  .home .wk__open, .home .wk h2, .home .wk h3, .home .wk .ev__h, .home .wk .ev__t, .home .wk a, .home .wk__foot a, .home .wk p { color: var(--cream); } .home .wk .pick { color: var(--brass); }
-  .home .wk__foot { border-top-color: rgb(243 234 219 / .14); } .home .wk .ev { border-top-color: rgb(243 234 219 / .14); }
-  .home .wk .save { border-color: var(--muted); color: var(--cream); } .home .wk .save:hover { background: rgb(243 234 219 / .08); } .home .wk .save[aria-pressed='true'] { background: var(--cream); border-color: var(--cream); color: var(--ink); }
+
+
+/* ---- home, Dec 15: the house fills the first screen (dark), then the Free Weekend Planner (a full-width Raised band) ---- */
+.home { display: block; padding: 0 0 3.5rem; }
+.home__in, .wk__in, .home > a.house { width: min(100% - 2 * var(--gutter), var(--w-wide)); margin-inline: auto; }
+.home__house { padding: 1.1rem 0 var(--s-6); } .home > a.house { margin-top: var(--s-7); }
+.wk { background: var(--card); color: var(--ink); padding: var(--s-6) 0; }
+.wk__in { display: grid; gap: var(--s-3); }
+.wk__top { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-4); } .wk__top h2 { margin: 0; font: 400 var(--fs-h2)/var(--lh-h2) var(--serif); letter-spacing: -.015em; color: var(--ink); }
+.wk__side { margin: 0; font: 400 var(--fs-meta)/var(--lh-meta) var(--sans); color: var(--ink-soft); } .wk__lede { margin: 0; max-width: 44rem; font: 400 1.0625rem/1.5 var(--sans); color: var(--ink); }
+.wkcs { list-style: none; margin: var(--s-3) 0 0; padding: 0; display: grid; gap: 0; }
+.wkc { display: grid; gap: 4px; padding: var(--s-3) 0; border-top: 1px solid var(--hair-linen); color: var(--ink); text-decoration: none; }
+.wkc__t { font: 600 var(--fs-label)/1.3 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+.wkc__h { font: 400 1.125rem/1.25 var(--serif); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; } .wkc:hover .wkc__h { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--brass-deep); }
+.wkc__m { font: 400 var(--fs-meta)/var(--lh-meta) var(--sans); color: var(--ink-soft); }
+.wk__foot { margin: 0; padding-top: var(--s-2); border-top: 1px solid var(--hair-linen); } .wk__foot a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font-weight: 600; font-size: var(--fs-meta); text-underline-offset: .3em; }
+@media (max-width: 899px) { .hero__pic { aspect-ratio: 3 / 2; } .wk { margin-top: var(--s-5); } }
+@media (min-width: 600px) { .wkcs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); } .wk__foot { border-top: 0; }
+  .wkc { height: 100%; align-content: start; padding: var(--s-4); border: 1px solid var(--hair-linen); border-top: 3px solid var(--brass-deep); border-radius: var(--r); background: var(--paper); } .wkc:hover { border-color: var(--ink-soft); border-top-color: var(--brass-deep); } }
+/* desktop: the photo takes 8 of 12 columns and the words sit centered beside it. The photo's height follows the screen, so
+   the booking button stays on the first screen and the top of the planner shows under it. */
+@media (min-width: 900px) {
+  .home__house { padding: 56px 0; } .home__in { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(2rem, 3.2vw, 3rem); align-items: center; }
+  .hero__pic { aspect-ratio: auto; height: clamp(400px, calc(100vh - 260px), 640px); }
+  .home h1 { margin-top: 0; font-size: clamp(2.25rem, 3.3vw, 3rem); line-height: 1.08; } .home .lede { font-size: 1.0625rem; } .home .avail { margin-top: var(--s-3); } .home .cta { margin-top: 1.2rem; }
+  .wkcs { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-4); } .wk { padding: var(--s-6) 0 var(--s-7); }
 }
+@media (min-width: 1100px) { .home__in { grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); } }

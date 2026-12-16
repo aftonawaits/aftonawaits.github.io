@@ -780,5 +780,71 @@
   "day": "2027-01-14",
   "venue": "Basic City Beer Co",
   "placeId": "basic-city-beer-co"
+ },
+ "bachata-hazy-mountain-vineyards-brewery-2027-01-02": {
+  "title": "Bachata",
+  "day": "2027-01-02",
+  "venue": "Hazy Mountain Vineyards & Brewery",
+  "placeId": "hazy-mountain-vineyards-brewery"
+ },
+ "ribs-and-jibs-terrain-park-event-mlk-weekend-wintergreen-resort-2027-01-16": {
+  "title": "Ribs and Jibs Terrain Park Event / MLK Weekend",
+  "day": "2027-01-16",
+  "venue": "Wintergreen Resort",
+  "placeId": "wintergreen-resort"
+ },
+ "music-bingo-night-benefiting-the-madee-project-basic-city-beer-co-2027-01-16": {
+  "title": "Music Bingo Night Benefiting The Madee Project",
+  "day": "2027-01-16",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "g-love-and-special-sauce-basic-city-beer-co-2027-01-23": {
+  "title": "G. Love and Special Sauce",
+  "day": "2027-01-23",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "line-dancing-basic-city-beer-co-2027-01-28": {
+  "title": "Line Dancing",
+  "day": "2027-01-28",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "rock-for-a-reason-benefit-concert-basic-city-beer-co-2027-01-30": {
+  "title": "Rock for a Reason Benefit Concert",
+  "day": "2027-01-30",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "mardi-in-the-mountains-wintergreen-resort-2027-02-05": {
+  "title": "Mardi in the Mountains",
+  "day": "2027-02-05",
+  "venue": "Wintergreen Resort",
+  "placeId": "wintergreen-resort"
+ },
+ "divorced-dad-rock-night-basic-city-beer-co-2027-02-05": {
+  "title": "Divorced Dad Rock Night",
+  "day": "2027-02-05",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "live-music-michael-bergamo-afton-mountain-vineyards-2027-02-06": {
+  "title": "Live music: Michael Bergamo",
+  "day": "2027-02-06",
+  "venue": "Afton Mountain Vineyards",
+  "placeId": "afton-mountain-vineyards"
+ },
+ "umphrey-s-mcgee-basic-city-beer-co-2027-02-10": {
+  "title": "Umphrey's McGee",
+  "day": "2027-02-10",
+  "venue": "Basic City Beer Co",
+  "placeId": "basic-city-beer-co"
+ },
+ "valentine-s-and-presidents-day-weekend-wintergreen-resort-2027-02-12": {
+  "title": "Valentine's and Presidents' Day Weekend",
+  "day": "2027-02-12",
+  "venue": "Wintergreen Resort",
+  "placeId": "wintergreen-resort"
  }
 }

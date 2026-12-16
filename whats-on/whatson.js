@@ -28,9 +28,10 @@
     if (pane.events) pane.events.hidden = !ev; if (pane.places) pane.places.hidden = ev; doc.documentElement.classList.remove('v-places');
     $$('.seg [data-view]').forEach(function (a) { if (a.dataset.view === S.view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
     if (ev) {
-      // picks: the owners' picks, up to three, only for a week or less. A pick shown as a card is left out of the lists below.
-      var pk = $('[data-picks]'), shown = {}, k = 0, week = (Date.parse(r[1]) - Date.parse(r[0])) / 864e5 <= 7;
-      cards.forEach(function (c) { var ok = week && k < 3 && inRange(c, r) && okFlags(c) && okCats(c); c.hidden = !ok; if (ok) { k++; shown[c.dataset.key] = 1; } }); if (pk) pk.hidden = !k;
+      // Worth planning around: the cards come in order (the owners' picks, then the best by score). The first three that fit
+      // the dates and filters show, at most two from one venue and one per title. A card shown is left out of the lists below.
+      var pk = $('[data-picks]'), shown = {}, k = 0, vn = {}, st = {};
+      cards.forEach(function (c) { var v = c.dataset.venue, t = c.dataset.stem, ok = k < 3 && inRange(c, r) && okFlags(c) && okCats(c) && (vn[v] || 0) < 2 && !st[t]; c.hidden = !ok; if (ok) { k++; shown[c.dataset.key] = 1; vn[v] = (vn[v] || 0) + 1; st[t] = 1; } }); if (pk) pk.hidden = !k;
       rows.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el); if (inR) any++; if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match || !!shown[el.dataset.key]; if (match) n++; });
       runs.forEach(function (el) { var inR = inRange(el, r), f = inR && okFlags(el) && !S.flags.has('eve'); if (inR) any++; if (f) tally(per, el); var match = f && okCats(el); el.hidden = !match || !!shown[el.dataset.key]; if (match) n++; });
       var og = $('[data-ongoing]'); if (og) og.hidden = !runs.some(function (el) { return !el.hidden; });

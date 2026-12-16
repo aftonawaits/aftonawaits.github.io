@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:08:15.610Z",
+ "updated": "2026-12-16T01:27:52.914Z",
  "events": [
   {
    "id": "veritas-illuminated-veritas-vineyard-and-winery",
@@ -27,7 +27,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -74,7 +74,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.winterwander.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -121,7 +121,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-pkdk6",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -156,7 +156,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trail-run-club-3-arzr5-9awbt-sxbml-e7w32-brbnj-hkzxy-ctnly-febp5-ewk57-zx8jt-b9kc2-fkm5h-zyhxc-nmte2",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -190,7 +190,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-its-beginning-to-look-a-lot-like-murder",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -224,7 +224,7 @@
      "id": "forwarded",
      "name": "Glass Hollow Studios",
      "url": "https://glasshollow.com",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -261,7 +261,7 @@
      "id": "forwarded",
      "name": "Pollak Vineyards",
      "url": "https://www.pollakvineyards.com",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -299,7 +299,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-greg-ward-1-dpj3d",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -333,7 +333,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-christmas-classics-movie-nights-home-alone-zdlcb",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -367,7 +367,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -404,7 +404,7 @@
      "id": "forwarded",
      "name": "Glass Hollow Studios",
      "url": "https://glasshollow.com",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -442,7 +442,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-shane-click/",
-     "lastSeen": "2026-12-15T23:30:56.747Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -477,7 +477,7 @@
      "id": "valley-road",
      "name": "Valley Road Vineyards",
      "url": "https://www.valleyroadwines.com/calendar/live-music-with-john-and-jim-s5t9w-ejp48",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -512,7 +512,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -548,7 +548,7 @@
      "id": "forwarded",
      "name": "Blue Mountain Barrel House",
      "url": "https://bluemountainbrewery.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -584,7 +584,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/live-music-kurt-crandall-4lhyt",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -620,13 +620,13 @@
      "id": "king-family",
      "name": "King Family Vineyards",
      "url": "https://kingfamilyvineyards.com/event/holiday-drone-show/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     },
     {
      "id": "forwarded",
      "name": "King Family Vineyards",
      "url": null,
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.95,
@@ -660,7 +660,7 @@
      "id": "forwarded",
      "name": "Veritas Vineyard and Winery",
      "url": "https://veritaswines.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -698,7 +698,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -733,7 +733,7 @@
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
      "url": "https://www.hazy-mountain.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -768,7 +768,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -807,7 +807,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -846,7 +846,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zeze5",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -881,7 +881,7 @@
      "id": "afton-mountain",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/event/live-music-rob-midnight/",
-     "lastSeen": "2026-12-15T23:30:56.747Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -916,7 +916,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -950,7 +950,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/karaoke-night-5-l3pwe-596xk-8ezzm-cfenf",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -985,7 +985,7 @@
      "id": "brewing-tree",
      "name": "Brewing Tree Beer Co",
      "url": "https://brewingtreebeer.com/events/",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -1019,7 +1019,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1058,7 +1058,7 @@
      "id": "starr-hill",
      "name": "Starr Hill Crozet",
      "url": "https://starrhill.com/crozet-events/trivia-cch6b-rmedr-s5j3l-fw7g8-c2grh-4tp9e-ej76d-t4pml-myzwt-hlw2y-m7lms-3wxt4-xm4w9-wc26l-69ap3-zah3x",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -1094,7 +1094,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1133,7 +1133,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1172,7 +1172,7 @@
      "id": "forwarded",
      "name": "Wintergreen Resort",
      "url": "https://www.wintergreenresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1186,7 +1186,7 @@
   {
    "id": "karaoke-night-devils-backbone-basecamp-brewpub-2027-01-01",
    "title": "Karaoke Night",
-   "description": "Details: https://nelson-county-events.com/events/month/2027-01/",
+   "description": "",
    "start": "2027-01-01",
    "end": null,
    "allDay": true,
@@ -1209,7 +1209,7 @@
      "id": "forwarded",
      "name": "Devils Backbone Basecamp Brewpub",
      "url": "https://www.dbbrewingcompany.com/location/basecamp-brewpub-meadows",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1223,7 +1223,7 @@
   {
    "id": "karaoke-wood-ridge-farm-brewery-2027-01-01",
    "title": "Karaoke",
-   "description": "Details: https://nelson-county-events.com/events/month/2027-01/",
+   "description": "",
    "start": "2027-01-01",
    "end": null,
    "allDay": true,
@@ -1246,7 +1246,7 @@
      "id": "forwarded",
      "name": "Wood Ridge Farm Brewery",
      "url": "https://woodridgefarmbreweryva.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1284,7 +1284,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1324,7 +1324,7 @@
      "id": "forwarded",
      "name": "Boar’s Head Resort",
      "url": "https://www.boarsheadresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1364,7 +1364,7 @@
      "id": "forwarded",
      "name": "Afton Mountain Vineyards",
      "url": "https://www.aftonmountainvineyards.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1374,6 +1374,41 @@
    ],
    "status": "published",
    "mins": 13
+  },
+  {
+   "id": "bachata-hazy-mountain-vineyards-brewery-2027-01-02",
+   "title": "Bachata",
+   "description": "",
+   "start": "2027-01-02T17:00:00-05:00",
+   "end": "2027-01-02T21:00:00-05:00",
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "hazy-mountain-vineyards-brewery",
+   "venueName": "Hazy Mountain Vineyards & Brewery",
+   "address": "240 Hazy Mountain Ln, Afton, VA 22920",
+   "lat": 38.0188,
+   "lng": -78.8091,
+   "categories": [
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Hazy Mountain Vineyards & Brewery",
+     "url": "https://www.hazy-mountain.com/",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [],
+   "status": "published",
+   "mins": 11
   },
   {
    "id": "uva-men-s-basketball-vs-smu-john-paul-jones-arena-2027-01-02",
@@ -1401,7 +1436,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1440,7 +1475,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1480,7 +1515,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -1514,7 +1549,7 @@
      "id": "forwarded",
      "name": "Wintergreen Resort",
      "url": "https://www.wintergreenresort.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1551,7 +1586,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -1585,7 +1620,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1625,7 +1660,7 @@
      "id": "forwarded",
      "name": "Hazy Mountain Vineyards & Brewery",
      "url": "https://www.hazy-mountain.com/",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1662,7 +1697,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1678,7 +1713,7 @@
   {
    "id": "line-dancing-basic-city-beer-co-2027-01-14",
    "title": "Line Dancing",
-   "description": "Details: https://weekendr.info/venues/basic-city-beer-co",
+   "description": "",
    "start": "2027-01-14",
    "end": null,
    "allDay": true,
@@ -1701,7 +1736,7 @@
      "id": "forwarded",
      "name": "Basic City Beer Co",
      "url": "https://www.basiccitybeer.com",
-     "lastSeen": "2026-12-16T00:08:15.610Z",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
      "venueSite": true
     }
    ],
@@ -1738,13 +1773,88 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "ribs-and-jibs-terrain-park-event-mlk-weekend-wintergreen-resort-2027-01-16",
+   "title": "Ribs and Jibs Terrain Park Event / MLK Weekend",
+   "description": "",
+   "start": "2027-01-16",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wintergreen-resort",
+   "venueName": "Wintergreen Resort",
+   "address": "Cedar Cliffs North Trail, Wintergreen, VA 22958",
+   "lat": 37.91761,
+   "lng": -78.93953,
+   "categories": [
+    "outdoors"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "outdoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Wintergreen Resort",
+     "url": "https://www.wintergreenresort.com/",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 27
+  },
+  {
+   "id": "music-bingo-night-benefiting-the-madee-project-basic-city-beer-co-2027-01-16",
+   "title": "Music Bingo Night Benefiting The Madee Project",
+   "description": "Music bingo benefiting The Madee Project.",
+   "start": "2027-01-16",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 19
   },
   {
    "id": "uva-women-s-basketball-vs-wake-forest-john-paul-jones-arena-2027-01-21",
@@ -1772,7 +1882,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1811,7 +1921,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -1845,13 +1955,51 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "g-love-and-special-sauce-basic-city-beer-co-2027-01-23",
+   "title": "G. Love and Special Sauce",
+   "description": "Concert at The Foundry, 1010 E Main St, Waynesboro.",
+   "start": "2027-01-23T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 19
   },
   {
    "id": "uva-men-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-27",
@@ -1879,7 +2027,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1891,6 +2039,43 @@
    "beyond": true,
    "mins": 37,
    "area": "In Charlottesville"
+  },
+  {
+   "id": "line-dancing-basic-city-beer-co-2027-01-28",
+   "title": "Line Dancing",
+   "description": "",
+   "start": "2027-01-28",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 19
   },
   {
    "id": "uva-women-s-basketball-vs-cal-john-paul-jones-arena-2027-01-28",
@@ -1918,7 +2103,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -1957,7 +2142,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -1991,7 +2176,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rock-trivia-classic-rock-legends-534fp-3jbhx-mjwty",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2025,13 +2210,51 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "rock-for-a-reason-benefit-concert-basic-city-beer-co-2027-01-30",
+   "title": "Rock for a Reason Benefit Concert",
+   "description": "",
+   "start": "2027-01-30",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "music",
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 19
   },
   {
    "id": "live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30",
@@ -2060,7 +2283,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/nelson-days-1-k4846",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2094,7 +2317,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -2134,13 +2357,50 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "mardi-in-the-mountains-wintergreen-resort-2027-02-05",
+   "title": "Mardi in the Mountains",
+   "description": "Multi-day event running February 5 to 7, 2027.",
+   "start": "2027-02-05",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wintergreen-resort",
+   "venueName": "Wintergreen Resort",
+   "address": "Cedar Cliffs North Trail, Wintergreen, VA 22958",
+   "lat": 37.91761,
+   "lng": -78.93953,
+   "categories": [
+    "outdoors"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "outdoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Wintergreen Resort",
+     "url": "https://www.wintergreenresort.com/",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 27
   },
   {
    "id": "rom-com-movie-trivia-pretty-woman-bold-rock-hard-cider-2027-02-05",
@@ -2168,13 +2428,50 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
    "flags": [],
    "status": "published",
    "mins": 12
+  },
+  {
+   "id": "divorced-dad-rock-night-basic-city-beer-co-2027-02-05",
+   "title": "Divorced Dad Rock Night",
+   "description": "",
+   "start": "2027-02-05T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 19
   },
   {
    "id": "uva-men-s-basketball-vs-duke-john-paul-jones-arena-2027-02-06",
@@ -2202,7 +2499,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -2214,6 +2511,44 @@
    "beyond": true,
    "mins": 37,
    "area": "In Charlottesville"
+  },
+  {
+   "id": "live-music-michael-bergamo-afton-mountain-vineyards-2027-02-06",
+   "title": "Live music: Michael Bergamo",
+   "description": "",
+   "start": "2027-02-06T13:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "afton-mountain-vineyards",
+   "venueName": "Afton Mountain Vineyards",
+   "address": "234 Vineyard Ln, Afton, VA 22920",
+   "lat": 38.00966,
+   "lng": -78.85512,
+   "categories": [
+    "music",
+    "wine"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Afton Mountain Vineyards",
+     "url": "https://www.aftonmountainvineyards.com/",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 13
   },
   {
    "id": "uva-women-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-07",
@@ -2241,7 +2576,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.8,
@@ -2281,7 +2616,7 @@
      "id": "uva-mlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2294,6 +2629,80 @@
    "beyond": true,
    "mins": 51,
    "area": "In Charlottesville"
+  },
+  {
+   "id": "umphrey-s-mcgee-basic-city-beer-co-2027-02-10",
+   "title": "Umphrey's McGee",
+   "description": "At The Foundry, Basic City Beer Co.'s event space.",
+   "start": "2027-02-10T20:00:00-05:00",
+   "end": null,
+   "allDay": false,
+   "recurrence": null,
+   "placeId": "basic-city-beer-co",
+   "venueName": "Basic City Beer Co",
+   "address": "East Main Street, Waynesboro, VA 22980",
+   "lat": 38.06364,
+   "lng": -78.87324,
+   "categories": [
+    "beer-cider"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "both",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Basic City Beer Co",
+     "url": "https://www.basiccitybeer.com",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.95,
+   "flags": [
+    "no end time"
+   ],
+   "status": "published",
+   "mins": 19
+  },
+  {
+   "id": "valentine-s-and-presidents-day-weekend-wintergreen-resort-2027-02-12",
+   "title": "Valentine's and Presidents' Day Weekend",
+   "description": "A multi-day weekend event running February 12 to 15, 2027.",
+   "start": "2027-02-12",
+   "end": null,
+   "allDay": true,
+   "recurrence": null,
+   "placeId": "wintergreen-resort",
+   "venueName": "Wintergreen Resort",
+   "address": "Cedar Cliffs North Trail, Wintergreen, VA 22958",
+   "lat": 37.91761,
+   "lng": -78.93953,
+   "categories": [
+    "outdoors"
+   ],
+   "price": null,
+   "free": null,
+   "ticketUrl": null,
+   "familyFriendly": null,
+   "setting": "outdoor",
+   "sources": [
+    {
+     "id": "forwarded",
+     "name": "Wintergreen Resort",
+     "url": "https://www.wintergreenresort.com/",
+     "lastSeen": "2026-12-16T01:27:52.914Z",
+     "venueSite": true
+    }
+   ],
+   "confidence": 0.85,
+   "flags": [
+    "no start time"
+   ],
+   "status": "published",
+   "mins": 27
   },
   {
    "id": "rom-com-movie-trivia-when-harry-met-sally-bold-rock-hard-cider-2027-02-12",
@@ -2321,7 +2730,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2355,7 +2764,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -2395,7 +2804,7 @@
      "id": "uva-mlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2435,7 +2844,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -2474,7 +2883,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -2513,7 +2922,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cabin-fever-game-night-at-bold-rock-nellysford-aspf7",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2547,7 +2956,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2582,7 +2991,7 @@
      "id": "uva-mlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2622,7 +3031,7 @@
      "id": "uva-wbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -2662,7 +3071,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2703,7 +3112,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2743,7 +3152,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/bold-book-club-a-court-of-splintered-harmony-m5zmw",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2778,7 +3187,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2819,7 +3228,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2860,7 +3269,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2900,7 +3309,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/rom-com-movie-trivia-5c8kx-5438a-7j4ln",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -2935,7 +3344,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -2976,7 +3385,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3016,7 +3425,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -3056,7 +3465,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3097,7 +3506,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3138,7 +3547,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3179,7 +3588,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3220,7 +3629,7 @@
      "id": "uva-wlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3261,7 +3670,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/cider-music-bingo-rb2py-ewwfb",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -3296,7 +3705,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3337,7 +3746,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3378,7 +3787,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3418,7 +3827,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -3453,7 +3862,7 @@
      "id": "uva-mlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3493,7 +3902,7 @@
      "id": "uva-mbball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mbball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.9,
@@ -3533,7 +3942,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3574,7 +3983,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3615,7 +4024,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3656,7 +4065,7 @@
      "id": "uva-wlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3697,7 +4106,7 @@
      "id": "uva-softball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/softball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3738,7 +4147,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3779,7 +4188,7 @@
      "id": "uva-mlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/mlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3819,7 +4228,7 @@
      "id": "bold-rock",
      "name": "Bold Rock Nellysford",
      "url": "https://nellysford.boldrock.com/taproomevents/tv-trivia-stranger-things-c5bep-lhyb2",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.85,
@@ -3854,7 +4263,7 @@
      "id": "uva-wlax",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/wlax/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
@@ -3895,7 +4304,7 @@
      "id": "uva-baseball",
      "name": "Virginia Athletics",
      "url": "https://virginiasports.com/sports/baseball/schedule",
-     "lastSeen": "2026-12-16T00:08:15.610Z"
+     "lastSeen": "2026-12-16T01:27:52.914Z"
     }
    ],
    "confidence": 0.65,
