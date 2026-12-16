@@ -128,7 +128,7 @@
       if (sc) { var ar = a.getBoundingClientRect(), sr = sc.getBoundingClientRect(); if (ar.left < sr.left + 16 || ar.right > sr.right - 48) sc.scrollLeft += ar.left - sr.left - 24; } }); };
   // a desktop: once the switch is stuck under the header it is one 44px row, without its small labels
   var mark = doc.createElement('div'), wideQ = matchMedia('(min-width: 900px)'); if (swb) swb.parentNode.insertBefore(mark, swb);
-  var stick = function () { if (!swb) return; var hd = 64, top = mark.getBoundingClientRect().top, on = swb.classList.contains('is-stuck'), want = wideQ.matches && (on ? top < hd : top < hd - 24); if (want !== on) { swb.classList.toggle('is-stuck', want); size(); } };
+  var stick = function () { if (!swb) return; var hd = 64, top = mark.getBoundingClientRect().top, on = swb.classList.contains('is-stuck'), want = wideQ.matches && (on ? top < hd : top < hd - 24); if (want !== on) { swb.classList.toggle('is-stuck', want); size(); } swb.classList.toggle('is-pin', top < (wideQ.matches ? 64 : 56)); };
   var tick = 0; addEventListener('scroll', function () { if (tick) return; tick = requestAnimationFrame(function () { tick = 0; stick(); spy(); }); }, { passive: true }); addEventListener('resize', stick);
 
   setMap(); apply(false); stick(); addEventListener('load', function () { size(); edges(); });

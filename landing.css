@@ -13,7 +13,7 @@
 .points { list-style: none; margin: 1.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-family: var(--sans); font-size: .9375rem; line-height: 1.3; color: var(--muted); }
 .points li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; } .points svg { color: var(--brass); flex: none; } .points b { color: var(--cream); font-weight: 600; } .points[hidden] { display: none; }
 .home .cta { display: flex; flex-wrap: wrap; gap: .7rem; margin: 1.4rem 0 0; }
-.home .proof { margin: .9rem 0 0; font-size: var(--fs-meta); color: var(--muted); }
+.home .proof { margin: .9rem 0 0; }
 /* a line for something timely (the season's moment); one at a time, and never while the availability banner is on */
 .moment { margin: 1.1rem 0 0; font-family: var(--serif); font-style: italic; font-variation-settings: 'SOFT' 100; font-size: 1.0625rem; } .moment[hidden] { display: none; }
 .moment > span { color: var(--cream); } .moment a { color: var(--cream); text-decoration-color: var(--brass); text-underline-offset: .3em; display: inline-block; padding: .5rem 0; } .moment a::after { content: ' →'; color: var(--ember); white-space: pre; }
@@ -52,3 +52,11 @@
 a.house { display: block; color: inherit; text-decoration: none; border-radius: var(--r); } a.house h2 { font: 400 var(--fs-h2)/var(--lh-h2) var(--serif); letter-spacing: -.015em; color: var(--cream); margin: 0 0 var(--s-5); }
 a.house img { transition: filter var(--t-fast); } a.house:hover img { filter: brightness(1.08); } .house__more { margin: var(--s-5) 0 0; font: 600 var(--fs-meta)/1.4 var(--sans); color: var(--cream); text-decoration: underline; text-underline-offset: .3em; text-decoration-color: var(--brass); } a.house:hover .house__more { color: var(--ember); }
 @media (max-width: 1023px) { .home .avail { order: 4; } .home .price { order: 4; } .home .cta { order: 5; } .home .proof { order: 6; } }
+/* desktop: the weekend panel sits on Dark with cream text, so the house photo stays the brightest thing on the screen */
+@media (min-width: 1024px) {
+  .home .wk { background: var(--night); color: var(--cream); border: 1px solid rgb(243 234 219 / .18); --line: rgb(243 234 219 / .14); --text-soft: var(--muted); }
+  .home .wk .t-label, .home .wk__top h2, .home .wk .ev__t small, .home .wk .ev__m, .home .wk__side, .home .wk .wx, .home .wk small { color: var(--muted); }
+  .home .wk__open, .home .wk h2, .home .wk h3, .home .wk .ev__h, .home .wk .ev__t, .home .wk a, .home .wk__foot a, .home .wk p { color: var(--cream); } .home .wk .pick { color: var(--brass); }
+  .home .wk__foot { border-top-color: rgb(243 234 219 / .14); } .home .wk .ev { border-top-color: rgb(243 234 219 / .14); }
+  .home .wk .save { border-color: var(--muted); color: var(--cream); } .home .wk .save:hover { background: rgb(243 234 219 / .08); } .home .wk .save[aria-pressed='true'] { background: var(--cream); border-color: var(--cream); color: var(--ink); }
+}

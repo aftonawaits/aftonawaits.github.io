@@ -44,7 +44,7 @@
     return '<span class="mv"><button type="button" class="mv__b" aria-haspopup="menu" aria-expanded="false" aria-label="Move ' + esc(i.name) + ' to another day">Move to…</button><ul class="mv__m" role="menu" hidden>' + opts + '</ul></span>'; };
   var item = function (i, v, time, note) { var m = D.M[i.place], meta = [i.e ? i.e.venueName : '', m != null ? m + ' min from the house' : '', note || ''].filter(Boolean).join(' · ');
     var chips = !ro() && movable(i) && !(i.b.on && v.by[i.b.on]) && v.days.length && v.days.length <= 7 ? '<span class="pi__chips" role="group" aria-label="Put ' + esc(i.name) + ' on a day">' + v.days.filter(function (d) { return runsOn(i, d); }).map(function (d) { return '<button type="button" class="chip' + (d === want ? ' is-want' : '') + '" data-move="' + d + '">' + esc(short(d)) + '</button>'; }).join('') + '</span>' : '';
-    return '<li class="pi" data-type="' + i.b.type + '" data-id="' + esc(i.b.id) + '"' + (!ro() && movable(i) ? ' draggable="true"' : '') + '><span class="pi__t">' + (i.n ? '<b class="pi__n" aria-hidden="true">' + i.n + '</b>' : '') + esc(time || '') + '</span><span class="pi__b"><a href="' + esc(i.url) + '">' + esc(i.name) + '</a>' + (meta ? '<small>' + esc(meta) + '</small>' : '') + chips + '</span><span class="pi__c">' + moveMenu(i, v) + (ro() ? '' : '<button type="button" class="pi__rm" data-drop aria-label="Remove ' + esc(i.name) + '">Remove</button>') + '</span></li>'; };
+    return '<li class="pi" data-type="' + i.b.type + '" data-id="' + esc(i.b.id) + '"' + (!ro() && movable(i) ? ' draggable="true"' : '') + '><span class="pi__t">' + (i.n ? '<b class="pi__n" aria-hidden="true">' + i.n + '</b>' : '') + esc(time || '') + '</span><span class="pi__b"><a href="' + esc(i.url) + '">' + esc(i.name) + '</a>' + (meta ? '<small>' + esc(meta) + '</small>' : '') + chips + (addrOf(i) || phoneOf(i) ? '<small class="pi__addr">' + esc([addrOf(i), phoneOf(i)].filter(Boolean).join(' · ')) + '</small>' : '') + '</span><span class="pi__c">' + moveMenu(i, v) + calMenu(i, v) + (ro() ? '' : '<button type="button" class="pi__rm" data-drop aria-label="Remove ' + esc(i.name) + '">Remove</button>') + '</span></li>'; };
 
   // a shared weekend: the events on it that are over are listed, not dropped without a word (names from the ledger of past events)
   var past = null, askedPast = false, drawGone = function (v) { var box = $('[data-gone]', root), lost = shared && !example ? v.it.lost : []; box.hidden = !lost.length; if (!lost.length) return;
@@ -79,11 +79,13 @@
     // only a dated event that falls outside the dates is marked, with its date
     $('ul', tray).innerHTML = shown.map(function (i) { return item(i, v, '', i.e ? (A.isRun(i.e) ? A.runLabel(i.e) : A.dayShort(A.dayOf(i.e)) + (r ? ' · outside ' + (ro() ? 'these' : 'your') + ' dates' : '')) : ''); }).join('');
     $('[data-acts]', root).hidden = ro(); $('[data-acts-note]', root).hidden = ro();
+    var mb = $('[data-menu="mail"]', root), mc = $('[data-mail-change]', root), how0 = wide.matches && S.mail; mc.hidden = !how0; if (how0) mb.removeAttribute('aria-haspopup'); else mb.setAttribute('aria-haspopup', 'menu'); mb.title = how0 && MAIL[how0] ? 'Opens ' + MAIL[how0][0] : '';
+    drawPrint(v);
     // where to stay: one line
     var st = $('[data-stay]', root), first = null; v.days.some(function (d) { return (first = v.by[d].all[0]); });
     st.hidden = !r; if (r) { var open = A.isOpen(r[0], r[1]), m = first && D.M[first.place];
       // a dated link only when the owners' calendar says every night is open; booked says so; unknown asks without dates
-      st.innerHTML = open === false ? 'Afton Awaits is booked those dates.' : 'Need somewhere to stay those nights? ' + (m != null ? 'Afton Awaits is ' + m + (m === 1 ? ' minute' : ' minutes') + ' from your first stop. ' : '') + '<a data-book data-place="plan" target="_blank" rel="noopener" href="' + esc(open ? A.bookLink(r[0], r[1]) : A.bookLink()) + '">' + (open ? 'Check ' + esc(span(r[0], r[1])) : 'Check dates at Afton Awaits') + ' <span aria-hidden="true">→</span><span class="vh"> (opens in a new tab)</span></a>'; A.dress(); }
+      $('[data-stay-text]', st).innerHTML = open === false ? 'Afton Awaits is booked those dates.' : 'Need somewhere to stay those nights? ' + (m != null ? 'Afton Awaits is ' + m + (m === 1 ? ' minute' : ' minutes') + ' from your first stop. ' : '') + '<a data-book data-place="plan" target="_blank" rel="noopener" href="' + esc(open ? A.bookLink(r[0], r[1]) : A.bookLink()) + '">' + (open ? 'Check ' + esc(span(r[0], r[1])) : 'Check dates at Afton Awaits') + ' <span aria-hidden="true">→</span><span class="vh"> (opens in a new tab)</span></a>'; A.dress(); }
     // the map's day chips
     var mc = $('[data-mapdays]', root); if (mapDay && v.days.indexOf(mapDay) < 0) mapDay = '';
     mc.innerHTML = v.days.length > 1 ? ['<button type="button" class="chip" data-mapday="" aria-pressed="' + !mapDay + '">All days</button>'].concat(v.days.map(function (d) { return '<button type="button" class="chip" data-mapday="' + d + '" aria-pressed="' + (mapDay === d) + '">' + esc(short(d)) + '</button>'; })).join('') : '';
@@ -113,18 +115,82 @@
   var refocus = function (t, id) { var li = $$('.pi', root).filter(function (x) { return x.dataset.type === t && x.dataset.id === id; })[0], b = li && ($('.mv__b', li) || $('.pi__rm', li)); if (b) b.focus(); };
   var closeMenus = function (focus) { $$('.mv__m', root).forEach(function (m) { if (m.hidden) return; m.hidden = true; var b = m.previousElementSibling; b.setAttribute('aria-expanded', 'false'); if (focus) b.focus(); }); };
 
-  // ---- share, email, calendar ----
+  // ---- share, text, email, calendar, print ----
+  var TITLE = 'Our weekend around Afton';
   var ordered = function (v) { var o = []; v.days.forEach(function (d) { o = o.concat(v.by[d].all); }); return o.concat(v.loose); };
   var shareUrl = function (v) { var r = v.r; return location.origin + '/plan/?b=' + ordered(v).map(function (i) { var k = r && i.b.on && v.by[i.b.on] && movable(i) ? Math.round((Date.parse(i.b.on) - Date.parse(r[0])) / 864e5) : null; return (i.b.type === 'event' ? 'e' : 'p') + '~' + encodeURIComponent(i.b.id) + (k != null ? '~' + k : ''); }).join(',') + (r ? '&from=' + r[0] + '&to=' + r[1] : ''); };
-  var text = function (v) { var out = ['Our weekend around Afton', '']; v.days.forEach(function (d) { var g = v.by[d]; if (!g.all.length) return; out.push(A.dayName(d)); g.all.forEach(function (i) { out.push('  ' + [g.timed.indexOf(i) >= 0 ? A.clock(i.e) : '', i.name].filter(Boolean).join('  ') + (i.e && i.e.venueName ? ', ' + i.e.venueName : '')); }); out.push(''); });
-    if (v.loose.length) { out.push('Not on a day yet'); v.loose.forEach(function (i) { out.push('  ' + i.name); }); out.push(''); } out.push(shareUrl(v)); return out.join('\n'); };
-  var ics = function (v) { var z = function (s) { return String(s).replace(/([,;\\])/g, '\\$1').replace(/\n/g, '\\n'); }, st = function (d) { return d.toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z'; }, L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Afton Awaits//Your weekend//EN'];
-    v.days.forEach(function (d) { var g = v.by[d]; g.all.forEach(function (i) { var e = i.e, where = e ? [e.venueName, e.address].filter(Boolean).join(', ') : (i.p.address || i.p.name);
-      L.push('BEGIN:VEVENT', 'UID:' + i.b.id + '-' + d + '@aftonawaits.com', 'DTSTAMP:' + st(new Date()));
-      if (g.timed.indexOf(i) >= 0) { L.push('DTSTART:' + st(new Date(e.start))); if (e.end) L.push('DTEND:' + st(new Date(e.end))); } else L.push('DTSTART;VALUE=DATE:' + d.replace(/-/g, ''), 'DTEND;VALUE=DATE:' + next(d).replace(/-/g, ''));
-      L.push('SUMMARY:' + z(i.name), 'LOCATION:' + z(where), 'URL:' + location.origin + i.url, 'END:VEVENT'); }); });
-    L.push('END:VCALENDAR'); return L.join('\r\n'); };
-  var toast = function (t) { var el = $('[data-toast]', root); el.textContent = t; el.hidden = false; say(t); setTimeout(function () { el.hidden = true; }, 2400); };
+  var heading = function (v) { return TITLE + (v.r ? ', ' + span(v.r[0], v.r[1]) : ''); };
+  var addrOf = function (i) { return (i.e ? i.e.address : i.p && i.p.address) || ''; };
+  var phoneOf = function (i) { return (i.p && i.p.phone) || ''; };
+  var venueOf = function (i) { return i.e && i.e.venueName && i.e.venueName !== i.name ? i.e.venueName : ''; };
+  var dirOf = function (i) { return i.ll ? 'https://www.google.com/maps/dir/?api=1&destination=' + i.ll[0] + ',' + i.ll[1] : ''; };
+  var nightly = function (i) { return !!i.e && A.isRun(i.e) && /^nightly/i.test(A.runLabel(i.e)); };
+  // the word for when: its time, "Nightly" or "Daily" for a run, "All day", or the place's hours when the list has them
+  var timeWord = function (i, g) { if (g && g.timed.indexOf(i) >= 0) return A.clock(i.e); if (i.e && A.isRun(i.e)) return nightly(i) ? 'Nightly' : 'Daily'; if (i.p && typeof i.p.hours === 'string') return i.p.hours; return ''; };
+  // one line for a text or a group chat: under 200 characters, "and 3 more" when the list runs longer
+  var summary = function (v, max) { max = max || 200; var head = heading(v) + ': ', parts = [], total = v.loose.length;
+    v.days.forEach(function (d) { var g = v.by[d]; g.all.forEach(function (i, k) { var w = g.timed.indexOf(i) >= 0 ? A.clock(i.e) : ''; total++;
+      parts.push({ first: k === 0, t: (k === 0 ? short(d) + ' ' : '') + [w, i.name.replace(/^live music:\s*/i, '')].filter(Boolean).join(' ') + (w && venueOf(i) ? ' at ' + venueOf(i) : '') }); }); });
+    var out = '', n = 0; for (var k = 0; k < parts.length; k++) { var nx = out + (!k ? '' : parts[k].first ? ' · ' : ', ') + parts[k].t, left = total - (k + 1); if (k && (head + nx + (left ? ' and ' + left + ' more' : '')).length >= max) break; out = nx; n = k + 1; }
+    return head + out + (total - n ? (out ? ' and ' : '') + (total - n) + ' more' : ''); };
+  // the email: by day, each thing with its time, address and a directions link, the drive between two, then the link.
+  // `lean` drops detail (1 the directions, 2 the addresses, 3 the drives) for a mail app that cuts a long link short.
+  var text = function (v, lean) { lean = lean || 0; var out = [heading(v), ''];
+    v.days.forEach(function (d) { var g = v.by[d]; if (!g.all.length) return; out.push(A.dayName(d));
+      g.all.forEach(function (i, k) { var hop = k && lean < 3 ? between(g.all[k - 1], i) : null; if (hop != null) out.push('  (' + hop + ' min drive)');
+        out.push([timeWord(i, g), i.name + (venueOf(i) ? ', ' + venueOf(i) : '')].filter(Boolean).join('  '));
+        if (lean < 2 && addrOf(i)) out.push('  ' + addrOf(i)); if (lean < 1 && dirOf(i)) out.push('  Directions: ' + dirOf(i)); }); out.push(''); });
+    if (v.loose.length) { out.push('Not on a day yet'); v.loose.forEach(function (i) { out.push(i.name); if (lean < 2 && addrOf(i)) out.push('  ' + addrOf(i)); }); out.push(''); }
+    out.push('The plan: ' + shareUrl(v), '', 'Planned with the free weekend planner at aftonawaits.com'); return out.join('\n'); };
+  var enc = encodeURIComponent;
+  // some Windows mail apps cut a mailto link at about 2,000 characters: the lines get shorter until the plan's link fits
+  var mailto = function (v) { var u = ''; for (var l = 0; l < 4; l++) { u = 'mailto:?subject=' + enc(heading(v)) + '&body=' + enc(text(v, l)); if (u.length <= 1800) break; } return u; };
+  var MAIL = { gmail: ['Gmail', function (v) { return 'https://mail.google.com/mail/?view=cm&fs=1&su=' + enc(heading(v)) + '&body=' + enc(text(v)); }],
+    outlook: ['Outlook.com', function (v) { return 'https://outlook.live.com/mail/0/deeplink/compose?subject=' + enc(heading(v)) + '&body=' + enc(text(v)); }],
+    office: ['Outlook (work or school)', function (v) { return 'https://outlook.office.com/mail/deeplink/compose?subject=' + enc(heading(v)) + '&body=' + enc(text(v)); }],
+    app: ['Mail app', mailto] };
+  var copyText = function (t, done) { if (navigator.clipboard) navigator.clipboard.writeText(t).then(function () { toast(done); }, function () { prompt('Copy this', t); }); else prompt('Copy this', t); };
+  var sendMail = function (how) { track('email_weekend', { how: how }); if (how === 'copy') return copyText(text(V), 'Copied. Paste it into an email.'); var u = MAIL[how][1](V); if (how === 'app') location.href = u; else window.open(u, '_blank', 'noopener'); };
+
+  // a wall-clock time in Virginia on a given day, as a moment
+  var east = function (d, hm) { var t = Date.parse(d + 'T' + hm + ':00Z'), c; for (var k = 5; k >= 4; k--) { c = new Date(t + k * 36e5); if (c.toLocaleTimeString('en-GB', { timeZone: 'America/New_York', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).slice(0, 5) === hm) return c; } return new Date(t + 5 * 36e5); };
+  // When a thing sits in a calendar. A timed event keeps its hours. A nightly run and a place never take the whole day:
+  // they use their own hours when the data has them, otherwise a two-hour slot (evening for a nightly run; 1 PM, then 3 PM, for places).
+  var two = function (a) { return new Date(+a + 2 * 36e5); };
+  var slot = function (i, d, g) { var e = i.e, a, sch = e && e.eventSchedule;
+    if (e && g.timed.indexOf(i) >= 0 && !e.allDay) { a = new Date(e.start); return { a: a, z: e.end ? new Date(e.end) : two(a) }; }
+    if (e && !A.isRun(e)) return { day: d };   // a dated event with no time listed stays on its day without a time
+    if (e) { var own = sch && sch.times && sch.times[d]; if (own) { a = new Date(own.start); return { a: a, z: own.end ? new Date(own.end) : two(a) }; }
+      if (sch && sch.startTime) { a = east(d, sch.startTime.slice(0, 5)); return { a: a, z: sch.endTime ? east(d, sch.endTime.slice(0, 5)) : two(a) }; }
+      a = east(d, nightly(i) ? '18:00' : '13:00'); return { a: a, z: two(a), note: 'The venue lists no hours for this, so the time here only holds its place. Check before you go.' }; }
+    var k = Math.max(0, g.put.filter(function (x) { return !x.e; }).indexOf(i)); a = east(d, ('0' + Math.min(13 + 2 * k, 19)).slice(-2) + ':00');
+    return { a: a, z: two(a), note: 'A two-hour slot to hold this in your day. Check the opening hours before you go.' }; };
+  var calOf = function (i, d, v) { var g = v.by[d], e = i.e, s = slot(i, d, g), blurb = e ? e.description : (i.p && (i.p.blurb || '')), dir = dirOf(i);
+    return { i: i, d: d, s: s, title: i.name, loc: [e ? e.venueName : i.p.name, addrOf(i)].filter(Boolean).join(', '),
+      desc: [blurb, s.note, addrOf(i), dir ? 'Directions: ' + dir : '', 'The plan: ' + shareUrl(v)].filter(Boolean).join('\n\n'), url: location.origin + i.url }; };
+  var calAll = function (v) { var o = []; v.days.forEach(function (d) { v.by[d].all.forEach(function (i) { o.push(calOf(i, d, v)); }); }); return o; };
+  var utc = function (t) { return t.toISOString().replace(/[-:]/g, '').slice(0, 15) + 'Z'; }, ymd = function (d) { return d.replace(/-/g, ''); };
+  // RFC 5545: no line over 75 octets; a longer one continues on the next line after a space
+  var fold = function (l) { var out = '', n = 0; for (var k = 0; k < l.length; k++) { var ch = l.charAt(k), c = l.charCodeAt(k); if (c >= 0xd800 && c <= 0xdbff) ch += l.charAt(++k); var w = unescape(enc(ch)).length; if (n + w > 75) { out += '\r\n '; n = 1; } out += ch; n += w; } return out; };
+  var ics = function (list) { var z = function (s) { return String(s).replace(/([,;\\])/g, '\\$1').replace(/\r?\n/g, '\\n'); }, now = utc(new Date());
+    var L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Afton Awaits//Your weekend//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'X-WR-CALNAME:' + TITLE, 'X-WR-TIMEZONE:America/New_York'];
+    list.forEach(function (c) { L.push('BEGIN:VEVENT', 'UID:' + c.i.b.id + '-' + c.d + '@aftonawaits.com', 'DTSTAMP:' + now);
+      if (c.s.day) L.push('DTSTART;VALUE=DATE:' + ymd(c.s.day), 'DTEND;VALUE=DATE:' + ymd(next(c.s.day))); else L.push('DTSTART:' + utc(c.s.a), 'DTEND:' + utc(c.s.z));
+      L.push('SUMMARY:' + z(c.title), 'LOCATION:' + z(c.loc), 'DESCRIPTION:' + z(c.desc), 'URL:' + c.url, 'END:VEVENT'); });
+    L.push('END:VCALENDAR'); return L.map(fold).join('\r\n') + '\r\n'; };
+  var gcal = function (c) { return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + enc(c.title) + '&dates=' + (c.s.day ? ymd(c.s.day) + '/' + ymd(next(c.s.day)) : utc(c.s.a) + '/' + utc(c.s.z)) + '&location=' + enc(c.loc) + '&details=' + enc(c.desc); };
+  var ocal = function (c) { var iso = function (t) { return t.toISOString().slice(0, 19) + 'Z'; };
+    return 'https://outlook.live.com/calendar/0/deeplink/compose?path=%2Fcalendar%2Faction%2Fcompose&rru=addevent&subject=' + enc(c.title) + (c.s.day ? '&allday=true&startdt=' + c.s.day + '&enddt=' + next(c.s.day) : '&startdt=' + enc(iso(c.s.a)) + '&enddt=' + enc(iso(c.s.z))) + '&location=' + enc(c.loc) + '&body=' + enc(c.desc); };
+  var download = function (list, name) { var l = doc.createElement('a'); l.href = URL.createObjectURL(new Blob([ics(list)], { type: 'text/calendar' })); l.download = name; l.click(); };
+  var calWhen = function (c) { return short(c.d) + (c.s.day ? '' : ' ' + c.s.a.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }).replace(':00', '')); };
+  // each thing on a day has its own "Add to calendar": the file for Apple Calendar or the Outlook app, or a link for Google Calendar or Outlook.com
+  var calMenu = function (i, v) { if (ro()) return ''; var d = i.e && !A.isRun(i.e) ? A.dayOf(i.e) : i.b.on; if (!d || !v.by[d] || v.by[d].all.indexOf(i) < 0) return ''; var c = calOf(i, d, v);
+    return '<span class="mv"><button type="button" class="mv__b" aria-haspopup="menu" aria-expanded="false" aria-label="Add ' + esc(i.name) + ' to your calendar">Add to calendar</button><ul class="mv__m" role="menu" hidden><li role="none"><button type="button" role="menuitem" tabindex="-1" data-cal1="' + d + '">Apple Calendar or Outlook app</button></li><li role="none"><a role="menuitem" tabindex="-1" target="_blank" rel="noopener" href="' + esc(gcal(c)) + '">Google Calendar</a></li><li role="none"><a role="menuitem" tabindex="-1" target="_blank" rel="noopener" href="' + esc(ocal(c)) + '">Outlook.com</a></li></ul></span>'; };
+  var toastT = 0, toast = function (t) { var el = $('[data-toast]', root); el.textContent = t; el.hidden = false; say(t); clearTimeout(toastT); toastT = setTimeout(function () { el.hidden = true; }, 4000); };
+  // print: the dates as words, and a QR code of the shared link (plan/qr.js, loaded once the page has drawn)
+  var qrAsked = false, drawPrint = function (v) { var pd = $('[data-pdates]', root); if (pd) pd.textContent = v.r ? A.dayShort(v.r[0]) + ' to ' + A.dayShort(v.r[1]) : '';
+    var box = $('[data-qr]', root); if (!box) return; if (!window.qrcode) { if (!qrAsked) { qrAsked = true; var sc = doc.createElement('script'); sc.src = '/plan/qr.js'; sc.onload = function () { if (V) drawPrint(V); }; doc.head.appendChild(sc); } return; }
+    try { var q = window.qrcode(0, 'L'); q.addData(shareUrl(v)); q.make(); box.innerHTML = q.createSvgTag({ cellSize: 2, margin: 0, scalable: true }); } catch (err) { box.innerHTML = ''; } };
 
   // ---- a shared weekend: copy it into this browser's own, or just look ----
   var liveShared = function () { return V ? ordered(V).map(function (i) { return i.b; }) : []; };
@@ -132,6 +198,15 @@
     s.basket = b; if (!s.dates && shared.from) s.dates = { from: shared.from, to: shared.to }; A.write(s); track('plan_copy', { items: shared.basket.length }); shared = null; history.replaceState(null, '', '/plan/'); A.paint(); say('Copied. ' + A.things(A.count()) + ' in your weekend.'); };
 
   root.addEventListener('click', function (e) { var t = e.target, li = t.closest('.pi'), b;
+    // Email the plan: on a phone it opens the mail app; on a computer it asks which mail once, then remembers
+    if ((b = t.closest('[data-menu="mail"]')) && V) { var sm = A.read(); if (!sm.sent && !ro()) { sm.sent = 1; A.write(sm); setTimeout(draw, 0); } if (!wide.matches) return sendMail('app'); if (sm.mail && (MAIL[sm.mail] || sm.mail === 'copy')) return sendMail(sm.mail); }
+    if (t.closest('[data-mail-change]')) { b = $('[data-menu="mail"]', root); var mm = b.nextElementSibling; closeMenus(); mm.hidden = false; b.setAttribute('aria-expanded', 'true'); return $('[role=menuitem]', mm).focus(); }
+    if ((b = t.closest('[data-mail]')) && V) { var sv = A.read(); sv.mail = b.dataset.mail; A.write(sv); closeMenus(); sendMail(b.dataset.mail); return draw(); }
+    if ((b = t.closest('[data-cal]')) && V) { var how = b.dataset.cal, list = calAll(V), lo = V.loose.length; closeMenus(); track('add_to_calendar', { how: how }); var co = $('[data-calout]', root);
+      if (how === 'ics') { co.hidden = true; download(list, 'our-weekend-afton.ics'); return toast('Added ' + list.length + '.' + (lo ? ' ' + lo + ' saved ' + (lo === 1 ? (V.loose[0].p ? 'place has' : 'event has') : 'things have') + ' no day yet.' : '')); }
+      co.innerHTML = '<p>' + (how === 'google' ? 'Google Calendar' : 'Outlook.com') + ' takes one at a time. Each link opens it with the details filled in.' + (lo ? ' ' + lo + ' saved ' + (lo === 1 ? 'thing has' : 'things have') + ' no day yet.' : '') + '</p><ul>' + list.map(function (c) { return '<li><a target="_blank" rel="noopener" href="' + esc(how === 'google' ? gcal(c) : ocal(c)) + '">' + esc(calWhen(c) + ' · ' + c.title) + '<span class="vh"> (opens in a new tab)</span></a></li>'; }).join('') + '</ul>'; co.hidden = false; return $('a', co).focus(); }
+    if ((b = t.closest('[data-cal1]')) && li && V) { var it1 = ordered(V).filter(function (x) { return x.b.type === li.dataset.type && x.b.id === li.dataset.id; })[0]; closeMenus(); if (!it1) return; track('add_to_calendar', { how: 'ics-one' }); download([calOf(it1, b.dataset.cal1, V)], it1.b.id.slice(0, 40) + '.ics'); return toast('Added 1.'); }
+    if (t.closest('.mv__m a')) return void setTimeout(closeMenus, 0);
     if ((b = t.closest('.mv__b'))) { var m = b.nextElementSibling, was = m.hidden; closeMenus(); if (was) { m.hidden = false; b.setAttribute('aria-expanded', 'true'); $('[role=menuitem]', m).focus(); } return; }
     if ((b = t.closest('[data-move]')) && li) return move(li.dataset.type, li.dataset.id, b.dataset.move);
     if ((b = t.closest('[data-nudge]')) && li) return nudge(li.dataset.type, li.dataset.id, +b.dataset.nudge);
@@ -151,12 +226,10 @@
     if (t.closest('[data-copy-no]')) { $('[data-shared-ask]', root).hidden = true; $('[data-shared-btns]', root).hidden = false; return $('[data-copy]', root).focus(); }
     if (t.closest('a[data-place="plan"]')) return track('plan_book_click', {});
     var a = t.closest('[data-act]'); if (!a || !V) return; var act = a.dataset.act;
-    if (act === 'share' || act === 'mail') { var s2 = A.read(); if (!s2.sent && !ro()) { s2.sent = 1; A.write(s2); setTimeout(draw, 0); } }
-    if (act === 'share') { track('plan_share', { items: V.n }); var u = shareUrl(V); if (navigator.share && !wide.matches) navigator.share({ title: 'Our weekend around Afton', url: u }).catch(function () {}); else if (navigator.clipboard) navigator.clipboard.writeText(u).then(function () { toast('Link copied.'); }, function () { prompt('Copy this link', u); }); else prompt('Copy this link', u); }
-    if (act === 'mail') { track('email_weekend', {}); location.href = 'mailto:?subject=' + encodeURIComponent('Our weekend around Afton') + '&body=' + encodeURIComponent(text(V)); }
-    if (act === 'ics') { track('add_to_calendar', {}); var l = doc.createElement('a'); l.href = URL.createObjectURL(new Blob([ics(V)], { type: 'text/calendar' })); l.download = 'our-weekend-afton.ics'; l.click(); }
+    if (act === 'share') { var s2 = A.read(); if (!s2.sent && !ro()) { s2.sent = 1; A.write(s2); setTimeout(draw, 0); } }
+    if (act === 'share') { track('plan_share', { items: V.n }); var u = shareUrl(V), sum = summary(V); if (navigator.share && !wide.matches) navigator.share({ title: TITLE, text: sum, url: u }).catch(function () {}); else copyText(sum + '\n' + u, 'Copied. Paste it into a text or group chat.'); }
     if (act === 'print') print(); });
-  doc.addEventListener('click', function (e) { if (!e.target.closest('.mv')) closeMenus(); });
+  doc.addEventListener('click', function (e) { if (!e.target.closest('.mv, [data-mail-change]')) closeMenus(); });
   // the Move menu: arrow keys walk it, Escape closes it and gives focus back to its button
   root.addEventListener('keydown', function (e) { var m = e.target.closest('.mv__m'); if (!m) return; var its = $$('[role=menuitem]', m), k = its.indexOf(doc.activeElement);
     if (e.key === 'ArrowDown') { e.preventDefault(); its[(k + 1) % its.length].focus(); } else if (e.key === 'ArrowUp') { e.preventDefault(); its[(k - 1 + its.length) % its.length].focus(); }
