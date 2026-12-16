@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:veritas-illuminated-veritas-vineyard-and-winery@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261227
 SUMMARY:Veritas Illuminated (Nightly through Dec 26)
@@ -19,7 +19,7 @@ URL:https://aftonawaits.com/whats-on/e/veritas-illuminated-veritas-vineyard-and-
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-trail-of-lights-boar-s-head-resort@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270103
 SUMMARY:Winter Wander Trail of Lights (Nightly through Jan 2)
@@ -33,7 +33,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-trail-of-lights-boar-s-head
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-15@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
 SUMMARY:Trivia Night
@@ -42,7 +42,7 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-1
 END:VEVENT
 BEGIN:VEVENT
 UID:trail-run-club-starr-hill-brewery-2026-12-17@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261217T230000Z
 DTEND:20261218T000000Z
 SUMMARY:Trail Run Club
@@ -51,7 +51,7 @@ URL:https://aftonawaits.com/whats-on/e/trail-run-club-starr-hill-brewery-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:bold-book-club-it-s-beginning-to-look-a-lot-like-murder-bold-rock-hard-cider-2026-12-17@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
 SUMMARY:Bold Book Club: It’s Beginning to Look a Lot Like Murder
@@ -61,7 +61,7 @@ URL:https://aftonawaits.com/whats-on/e/bold-book-club-it-s-beginning-to-look-a-l
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-18@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Make a Glass Ornament class
@@ -73,7 +73,7 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-carols-pollak-vineyards-2026-12-18@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Christmas Carols
@@ -82,7 +82,7 @@ URL:https://aftonawaits.com/whats-on/e/christmas-carols-pollak-vineyards-2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-greg-ward-starr-hill-brewery-2026-12-18@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:Live Music: Greg Ward
@@ -91,7 +91,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-greg-ward-starr-hill-brewery-2
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-christmas-classics-movie-nights-how-the-grinch-stole-c-bold-rock-hard-cider-2026-12-18@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261218T230000Z
 DTEND:20261219T020000Z
 SUMMARY:Cider & Christmas Classics Movie Nights: How the Grinch Stole 
@@ -102,7 +102,7 @@ URL:https://aftonawaits.com/whats-on/e/cider-christmas-classics-movie-nights-how
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-songs-with-waynesboro-choral-society-veritas-vineyard-and-winery-2026-12-18@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261218T230000Z
 SUMMARY:Christmas Songs with Waynesboro Choral Society
 LOCATION:Veritas Vineyard and Winery\, Veritas Lane\, Afton\, VA 22920
@@ -111,7 +111,7 @@ URL:https://aftonawaits.com/whats-on/e/christmas-songs-with-waynesboro-choral-so
 END:VEVENT
 BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Make a Glass Ornament class
@@ -123,7 +123,7 @@ URL:https://aftonawaits.com/whats-on/e/make-a-glass-ornament-class-glass-hollow-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-shane-click-afton-mountain-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Shane Click
@@ -133,7 +133,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-shane-click-afton-mountain-vin
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-with-john-and-jim-valley-road-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music with John and Jim
@@ -146,7 +146,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-with-john-and-jim-valley-road-
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-sean-stringer-brewing-tree-beer-co-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T180000Z
 DTEND:20261219T210000Z
 SUMMARY:Live Music: Sean Stringer
@@ -156,7 +156,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-sean-stringer-brewing-tree-bee
 END:VEVENT
 BEGIN:VEVENT
 UID:community-christmas-party-with-3-dudes-pickin-blue-mountain-barrel-house-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T190000Z
 DTEND:20261220T010000Z
 SUMMARY:Community Christmas Party with 3 Dudes Pickin'
@@ -169,7 +169,7 @@ URL:https://aftonawaits.com/whats-on/e/community-christmas-party-with-3-dudes-pi
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-kurt-crandall-starr-hill-brewery-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Live Music: Kurt Crandall
@@ -178,7 +178,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-kurt-crandall-starr-hill-brewe
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-drone-show-king-family-vineyards-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T223000Z
 DTEND:20261220T013000Z
 SUMMARY:Holiday Drone Show
@@ -189,7 +189,7 @@ URL:https://aftonawaits.com/whats-on/e/holiday-drone-show-king-family-vineyards-
 END:VEVENT
 BEGIN:VEVENT
 UID:the-nutcracker-performance-with-albemarle-ballet-theatre-veritas-vineyard-and-winery-2026-12-19@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261219T233000Z
 SUMMARY:The Nutcracker Performance with Albemarle Ballet Theatre
 LOCATION:Veritas Vineyard and Winery\, Veritas Lane\, Afton\, VA 22920
@@ -198,7 +198,7 @@ URL:https://aftonawaits.com/whats-on/e/the-nutcracker-performance-with-albemarle
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-20@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261220T160000Z
 DTEND:20261220T200000Z
 SUMMARY:Sunday Brunch
@@ -211,7 +211,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:hazy-mountain-holiday-market-hazy-mountain-vineyards-brewery-2026-12-20@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261220T160000Z
 DTEND:20261220T210000Z
 SUMMARY:Hazy Mountain Holiday Market
@@ -222,7 +222,7 @@ URL:https://aftonawaits.com/whats-on/e/hazy-mountain-holiday-market-hazy-mountai
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-holiday-drone-show-boar-s-head-resort-2026-12-21@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Winter Wander Holiday Drone Show
@@ -234,7 +234,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-holiday-drone-show-boar-s-h
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-stony-brook-john-paul-jones-arena-2026-12-22@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261222T180000Z
 SUMMARY:UVA women’s basketball vs. Stony Brook
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -245,7 +245,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-stony-brook-joh
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-22@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
 SUMMARY:Trivia Night
@@ -254,7 +254,7 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-rob-midnight-afton-mountain-vineyards-2026-12-26@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261226T180000Z
 DTEND:20261226T210000Z
 SUMMARY:Live Music: Rob Midnight
@@ -264,7 +264,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-rob-midnight-afton-mountain-vi
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-alex-arbaugh-brewing-tree-beer-co-2026-12-26@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261226T190000Z
 DTEND:20261226T220000Z
 SUMMARY:Live Music: Alex Arbaugh
@@ -274,7 +274,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-alex-arbaugh-brewing-tree-beer
 END:VEVENT
 BEGIN:VEVENT
 UID:karaoke-night-starr-hill-brewery-2026-12-26@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261227T000000Z
 DTEND:20261227T030000Z
 SUMMARY:Karaoke Night
@@ -283,7 +283,7 @@ URL:https://aftonawaits.com/whats-on/e/karaoke-night-starr-hill-brewery-2026-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:sunday-brunch-brewing-tree-beer-co-2026-12-27@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261227T160000Z
 DTEND:20261227T200000Z
 SUMMARY:Sunday Brunch
@@ -296,7 +296,7 @@ URL:https://aftonawaits.com/whats-on/e/sunday-brunch-brewing-tree-beer-co-2026-1
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-norfolk-state-john-paul-jones-arena-2026-12-28@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261228T230000Z
 SUMMARY:UVA women’s basketball vs. Norfolk State
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -307,7 +307,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-norfolk-state-j
 END:VEVENT
 BEGIN:VEVENT
 UID:trivia-night-starr-hill-brewery-2026-12-29@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20261230T000000Z
 DTEND:20261230T020000Z
 SUMMARY:Trivia Night
@@ -316,7 +316,7 @@ URL:https://aftonawaits.com/whats-on/e/trivia-night-starr-hill-brewery-2026-12-2
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-fireworks-at-boar-s-head-resort-boar-s-head-resort-2026-12-31@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Year's Eve Fireworks at Boar's Head Resort
@@ -328,7 +328,7 @@ URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-boar-s-head-r
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-duke-john-paul-jones-arena-2026-12-31@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270101T010000Z
 SUMMARY:UVA women’s basketball vs. Duke
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -339,7 +339,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-duke-john-paul-
 END:VEVENT
 BEGIN:VEVENT
 UID:new-year-s-eve-fireworks-at-wintergreen-resort-wintergreen-resort-2026-12-31@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270101T030000Z
 SUMMARY:New Year's Eve Fireworks at Wintergreen Resort
 LOCATION:Wintergreen Resort\, Cedar Cliffs North Trail\, Wintergreen\,
@@ -348,7 +348,7 @@ URL:https://aftonawaits.com/whats-on/e/new-year-s-eve-fireworks-at-wintergreen-r
 END:VEVENT
 BEGIN:VEVENT
 UID:karaoke-night-devils-backbone-basecamp-brewpub-2027-01-01@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Karaoke Night
@@ -358,7 +358,7 @@ URL:https://aftonawaits.com/whats-on/e/karaoke-night-devils-backbone-basecamp-br
 END:VEVENT
 BEGIN:VEVENT
 UID:karaoke-wood-ridge-farm-brewery-2027-01-01@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Karaoke
@@ -367,7 +367,7 @@ URL:https://aftonawaits.com/whats-on/e/karaoke-wood-ridge-farm-brewery-2027-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-01@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Winter Wander: SPCA Night
@@ -379,7 +379,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-wander-spca-night-2027-01-02@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Winter Wander: SPCA Night
@@ -391,7 +391,7 @@ URL:https://aftonawaits.com/whats-on/e/winter-wander-spca-night-2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-jon-spear-afton-mountain-vineyards-2027-01-02@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270102T180000Z
 SUMMARY:Live music: Jon Spear
 LOCATION:Afton Mountain Vineyards\, 234 Vineyard Ln\, Afton\, VA 22920
@@ -399,7 +399,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-jon-spear-afton-mountain-viney
 END:VEVENT
 BEGIN:VEVENT
 UID:bachata-hazy-mountain-vineyards-brewery-2027-01-02@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270102T220000Z
 DTEND:20270103T020000Z
 SUMMARY:Bachata
@@ -409,7 +409,7 @@ URL:https://aftonawaits.com/whats-on/e/bachata-hazy-mountain-vineyards-brewery-2
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-smu-john-paul-jones-arena-2027-01-02@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270102T230000Z
 SUMMARY:UVA men’s basketball vs. SMU
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -420,7 +420,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-smu-john-paul-jon
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-03@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270103T170000Z
 SUMMARY:UVA women’s basketball vs. Georgia Tech
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -431,7 +431,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-georgia-tech-jo
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-music-bingo-bold-rock-hard-cider-2027-01-07@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270107T230000Z
 DTEND:20270108T010000Z
 SUMMARY:Cider Music Bingo
@@ -441,7 +441,7 @@ URL:https://aftonawaits.com/whats-on/e/cider-music-bingo-bold-rock-hard-cider-20
 END:VEVENT
 BEGIN:VEVENT
 UID:homecoming-weekend-wintergreen-resort-2027-01-08@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Homecoming Weekend
@@ -451,7 +451,7 @@ URL:https://aftonawaits.com/whats-on/e/homecoming-weekend-wintergreen-resort-202
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-classic-rock-legends-bold-rock-hard-cider-2027-01-08@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270108T230000Z
 DTEND:20270109T010000Z
 SUMMARY:Rock Trivia: Classic Rock Legends
@@ -461,7 +461,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-classic-rock-legends-bold-roc
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-10@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270110T190000Z
 SUMMARY:UVA women’s basketball vs. Virginia Tech
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -472,7 +472,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-virginia-tech-j
 END:VEVENT
 BEGIN:VEVENT
 UID:a-starfall-dinner-hazy-mountain-vineyards-brewery-2027-01-11@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270112T020000Z
 SUMMARY:A Starfall Dinner
 LOCATION:Hazy Mountain Vineyards & Brewery\, 240 Hazy Mountain Ln\, Af
@@ -483,7 +483,7 @@ URL:https://aftonawaits.com/whats-on/e/a-starfall-dinner-hazy-mountain-vineyards
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-boston-college-john-paul-jones-arena-2027-01-13@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270114T010000Z
 SUMMARY:UVA men’s basketball vs. Boston College
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -494,7 +494,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-boston-college-jo
 END:VEVENT
 BEGIN:VEVENT
 UID:line-dancing-basic-city-beer-co-2027-01-14@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Line Dancing
@@ -503,7 +503,7 @@ URL:https://aftonawaits.com/whats-on/e/line-dancing-basic-city-beer-co-2027-01-1
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-one-hit-wonders-bold-rock-hard-cider-2027-01-15@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270115T230000Z
 DTEND:20270116T010000Z
 SUMMARY:Rock Trivia: One-Hit Wonders
@@ -513,7 +513,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-one-hit-wonders-bold-rock-har
 END:VEVENT
 BEGIN:VEVENT
 UID:ribs-and-jibs-terrain-park-event-mlk-weekend-wintergreen-resort-2027-01-16@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Ribs and Jibs Terrain Park Event / MLK Weekend
@@ -523,7 +523,7 @@ URL:https://aftonawaits.com/whats-on/e/ribs-and-jibs-terrain-park-event-mlk-week
 END:VEVENT
 BEGIN:VEVENT
 UID:music-bingo-night-benefiting-the-madee-project-basic-city-beer-co-2027-01-16@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Music Bingo Night Benefiting The Madee Project
@@ -533,7 +533,7 @@ URL:https://aftonawaits.com/whats-on/e/music-bingo-night-benefiting-the-madee-pr
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-wake-forest-john-paul-jones-arena-2027-01-21@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270121T230000Z
 SUMMARY:UVA women’s basketball vs. Wake Forest
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -544,7 +544,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-wake-forest-joh
 END:VEVENT
 BEGIN:VEVENT
 UID:cabin-fever-game-night-at-bold-rock-nellysford-bold-rock-hard-cider-2027-01-21@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270121T230000Z
 DTEND:20270122T010000Z
 SUMMARY:Cabin Fever Game Night at Bold Rock Nellysford
@@ -554,7 +554,7 @@ URL:https://aftonawaits.com/whats-on/e/cabin-fever-game-night-at-bold-rock-nelly
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-women-who-rock-bold-rock-hard-cider-2027-01-22@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270122T230000Z
 DTEND:20270123T010000Z
 SUMMARY:Rock Trivia: Women Who Rock
@@ -564,7 +564,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-women-who-rock-bold-rock-hard
 END:VEVENT
 BEGIN:VEVENT
 UID:g-love-and-special-sauce-basic-city-beer-co-2027-01-23@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270124T010000Z
 SUMMARY:G. Love and Special Sauce
 LOCATION:Basic City Beer Co\, East Main Street\, Waynesboro\, VA 22980
@@ -573,7 +573,7 @@ URL:https://aftonawaits.com/whats-on/e/g-love-and-special-sauce-basic-city-beer-
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-georgia-tech-john-paul-jones-arena-2027-01-27@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270128T010000Z
 SUMMARY:UVA men’s basketball vs. Georgia Tech
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -584,7 +584,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-georgia-tech-john
 END:VEVENT
 BEGIN:VEVENT
 UID:line-dancing-basic-city-beer-co-2027-01-28@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Line Dancing
@@ -593,7 +593,7 @@ URL:https://aftonawaits.com/whats-on/e/line-dancing-basic-city-beer-co-2027-01-2
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-cal-john-paul-jones-arena-2027-01-28@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270128T230000Z
 SUMMARY:UVA women’s basketball vs. Cal
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -604,7 +604,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-cal-john-paul-j
 END:VEVENT
 BEGIN:VEVENT
 UID:bold-book-club-a-court-of-splintered-harmony-bold-rock-hard-cider-2027-01-28@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270128T230000Z
 DTEND:20270129T010000Z
 SUMMARY:Bold Book Club: A Court of Splintered Harmony
@@ -614,7 +614,7 @@ URL:https://aftonawaits.com/whats-on/e/bold-book-club-a-court-of-splintered-harm
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-trivia-pop-emo-throwbacks-bold-rock-hard-cider-2027-01-29@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270129T230000Z
 DTEND:20270130T010000Z
 SUMMARY:Rock Trivia: Pop & Emo Throwbacks
@@ -624,7 +624,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-trivia-pop-emo-throwbacks-bold-rock-
 END:VEVENT
 BEGIN:VEVENT
 UID:nelson-days-bold-rock-hard-cider-2027-01-30@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270130T160000Z
 DTEND:20270131T020000Z
 SUMMARY:Nelson Days
@@ -634,7 +634,7 @@ URL:https://aftonawaits.com/whats-on/e/nelson-days-bold-rock-hard-cider-2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:rock-for-a-reason-benefit-concert-basic-city-beer-co-2027-01-30@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Rock for a Reason Benefit Concert
@@ -643,7 +643,7 @@ URL:https://aftonawaits.com/whats-on/e/rock-for-a-reason-benefit-concert-basic-c
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270130T190000Z
 DTEND:20270130T210000Z
 SUMMARY:Live Music: Lama and the Hound
@@ -653,7 +653,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-lama-and-the-hound-bold-rock-h
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-virginia-tech-john-paul-jones-arena-2027-01-30@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270130T230000Z
 SUMMARY:UVA men’s basketball vs. Virginia Tech
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
@@ -664,7 +664,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-virginia-tech-joh
 END:VEVENT
 BEGIN:VEVENT
 UID:cider-music-bingo-bold-rock-hard-cider-2027-02-04@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270204T230000Z
 DTEND:20270205T010000Z
 SUMMARY:Cider Music Bingo
@@ -674,7 +674,7 @@ URL:https://aftonawaits.com/whats-on/e/cider-music-bingo-bold-rock-hard-cider-20
 END:VEVENT
 BEGIN:VEVENT
 UID:mardi-in-the-mountains-wintergreen-resort-2027-02-05@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Mardi in the Mountains
@@ -685,7 +685,7 @@ URL:https://aftonawaits.com/whats-on/e/mardi-in-the-mountains-wintergreen-resort
 END:VEVENT
 BEGIN:VEVENT
 UID:rom-com-movie-trivia-pretty-woman-bold-rock-hard-cider-2027-02-05@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270205T230000Z
 DTEND:20270206T010000Z
 SUMMARY:Rom-Com Movie Trivia: Pretty Woman
@@ -695,7 +695,7 @@ URL:https://aftonawaits.com/whats-on/e/rom-com-movie-trivia-pretty-woman-bold-ro
 END:VEVENT
 BEGIN:VEVENT
 UID:divorced-dad-rock-night-basic-city-beer-co-2027-02-05@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270206T010000Z
 SUMMARY:Divorced Dad Rock Night
 LOCATION:Basic City Beer Co\, East Main Street\, Waynesboro\, VA 22980
@@ -703,7 +703,7 @@ URL:https://aftonawaits.com/whats-on/e/divorced-dad-rock-night-basic-city-beer-c
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-duke-john-paul-jones-arena-2027-02-06@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:UVA men’s basketball vs. Duke
@@ -715,7 +715,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-duke-john-paul-jo
 END:VEVENT
 BEGIN:VEVENT
 UID:live-music-michael-bergamo-afton-mountain-vineyards-2027-02-06@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270206T180000Z
 SUMMARY:Live music: Michael Bergamo
 LOCATION:Afton Mountain Vineyards\, 234 Vineyard Ln\, Afton\, VA 22920
@@ -723,7 +723,7 @@ URL:https://aftonawaits.com/whats-on/e/live-music-michael-bergamo-afton-mountain
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-women-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-07@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:UVA women’s basketball vs. Louisville
@@ -735,7 +735,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-women-s-basketball-vs-louisville-john
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-lacrosse-vs-vmi-klo-ckner-stadium-2027-02-10@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270210T210000Z
 SUMMARY:UVA men’s lacrosse vs. VMI
 LOCATION:Klöckner Stadium\, Faulkner Dr\, Charlottesville\, VA 22903
@@ -745,7 +745,7 @@ URL:https://aftonawaits.com/whats-on/e/uva-men-s-lacrosse-vs-vmi-klo-ckner-stadi
 END:VEVENT
 BEGIN:VEVENT
 UID:umphrey-s-mcgee-basic-city-beer-co-2027-02-10@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270211T010000Z
 SUMMARY:Umphrey's McGee
 LOCATION:Basic City Beer Co\, East Main Street\, Waynesboro\, VA 22980
@@ -754,7 +754,7 @@ URL:https://aftonawaits.com/whats-on/e/umphrey-s-mcgee-basic-city-beer-co-2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:valentine-s-and-presidents-day-weekend-wintergreen-resort-2027-02-12@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Valentine's and Presidents' Day Weekend
@@ -766,7 +766,7 @@ URL:https://aftonawaits.com/whats-on/e/valentine-s-and-presidents-day-weekend-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:rom-com-movie-trivia-when-harry-met-sally-bold-rock-hard-cider-2027-02-12@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270212T230000Z
 DTEND:20270213T010000Z
 SUMMARY:Rom-Com Movie Trivia: When Harry Met Sally
@@ -776,7 +776,7 @@ URL:https://aftonawaits.com/whats-on/e/rom-com-movie-trivia-when-harry-met-sally
 END:VEVENT
 BEGIN:VEVENT
 UID:uva-men-s-basketball-vs-notre-dame-john-paul-jones-arena-2027-02-13@aftonawaits.com
-DTSTAMP:20261216T012752Z
+DTSTAMP:20261216T023456Z
 DTSTART:20270213T190000Z
 SUMMARY:UVA men’s basketball vs. Notre Dame
 LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
