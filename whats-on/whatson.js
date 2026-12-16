@@ -24,6 +24,11 @@
   var span = function (a, b) { return a === b ? fmt(a) : a.slice(0, 7) === b.slice(0, 7) ? fmt(a) + ' to ' + (+b.slice(8)) : fmt(a) + ' to ' + fmt(b); };
   var tally = function (per, el) { (el.dataset.cats || '').split(' ').forEach(function (c) { if (c) per[c] = (per[c] || 0) + 1; }); };
 
+  // the small line under Events: the number the list shows, in the words of the range ("17 this weekend", "32 in January",
+  // "6 on your dates"); with one category on, "6 music events"; with more filters, "6 matching"
+  var evSub = $('[data-evsub]'), phrase = function () { return fixed ? root.dataset.sub || 'listed' : S.when === 'next' ? 'next weekend' : S.when === '30' ? 'in the next 30 days' : S.when === 'dates' ? 'on your dates' : 'this weekend'; };
+  var subLine = function (n, filtered) { if (!evSub) return; var one = S.cats.size === 1 && !S.flags.size && chips.filter(function (c) { return S.cats.has(c.dataset.cat); })[0];
+    evSub.textContent = !filtered || !(S.cats.size || S.flags.size) ? n + ' ' + phrase() : one ? n + ' ' + one.firstChild.textContent.trim().replace(/^[A-Z](?![A-Z])/, function (c) { return c.toLowerCase(); }) + (n === 1 ? ' event' : ' events') : n + ' matching'; };
   var apply = function (push) { var r = range(), n = 0, per = {}, any = 0, ev = S.view === 'events';
     if (pane.events) pane.events.hidden = !ev; if (pane.places) pane.places.hidden = ev; doc.documentElement.classList.remove('v-places');
     $$('.seg [data-view]').forEach(function (a) { if (a.dataset.view === S.view) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
@@ -38,7 +43,7 @@
       dayEls.forEach(function (d) { d.hidden = !$$('.ev', d).some(function (el) { return !el.hidden; }); });
       subs.forEach(function (s) { var x = s.nextElementSibling, live = false; while (x) { if (!x.hidden) live = true; x = x.nextElementSibling; } s.hidden = !live; });
       $('[data-count]', pane.events).textContent = n + (n === 1 ? ' event' : ' events') + (fixed ? '' : ' · ' + span(r[0], r[1]));
-      $('[data-empty="filters"]').hidden = !(n === 0 && any > 0); $('[data-empty="range"]').hidden = !(n === 0 && any === 0);
+      $('[data-empty="filters"]').hidden = !(n === 0 && any > 0); $('[data-empty="range"]').hidden = !(n === 0 && any === 0); subLine(n, true);
     } else {
       // each section: what matches the filters, the first six of it (none for a section that opens closed), and its "Show all"
       var left = {};
@@ -48,12 +53,13 @@
         var more = $('.psec__more', sec), mb = $('[data-more]', more); more.hidden = k <= lim; mb.setAttribute('aria-expanded', open ? 'true' : 'false'); mb.textContent = open ? 'Show fewer' : 'Show all ' + k + ' ' + sec.dataset.many; });
       jumps.forEach(function (a) { var k = left[a.dataset.jump] || 0; $('[data-n]', a).textContent = k; if (k) a.removeAttribute('aria-disabled'); else a.setAttribute('aria-disabled', 'true'); });
       $('[data-count]', pane.places).textContent = n + (n === 1 ? ' place' : ' places') + ', nearest first in each section'; $('[data-empty="places"]').hidden = n > 0;
+      if (pane.events) subLine(rows.concat(runs).filter(function (el) { return inRange(el, r); }).length, false);
     }
     if (jumpNav) { jumpNav.hidden = ev; if (catChips) catChips.hidden = !ev; }
     chips.forEach(function (c) { var k2 = per[c.dataset.cat] || 0, on = S.cats.has(c.dataset.cat); $('[data-n]', c).textContent = k2; c.setAttribute('aria-pressed', on ? 'true' : 'false'); c.hidden = !k2 && !on; });
     flags.forEach(function (c) { c.setAttribute('aria-pressed', S.flags.has(c.dataset.flag) ? 'true' : 'false'); c.hidden = !ev && (c.dataset.flag === 'free' || c.dataset.flag === 'eve'); });
     var fn = $('[data-filters-n]'); if (fn) { fn.hidden = !S.flags.size; fn.textContent = ' ' + S.flags.size; }
-    var wb = $('[data-when-open]'); if (wb) { wb.hidden = !ev; $('[data-when-label]', wb).textContent = S.when === 'weekend' ? 'This weekend · ' + span(r[0], r[1]) : S.when === 'next' ? 'Next weekend · ' + span(r[0], r[1]) : S.when === '30' ? 'Next 30 days' : span(r[0], r[1]); }
+    var wb = $('[data-when-open]'); if (wb) { wb.hidden = !ev; if (!fixed) $('[data-when-label]', wb).textContent = S.when === 'weekend' ? 'This weekend · ' + span(r[0], r[1]) : S.when === 'next' ? 'Next weekend · ' + span(r[0], r[1]) : S.when === '30' ? 'Next 30 days' : span(r[0], r[1]); }
     $$('[data-when]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.when === S.when ? 'true' : 'false'); });
     $$('.mapt [data-map]').forEach(function (b) { b.setAttribute('aria-pressed', (b.dataset.map === '1') === S.map ? 'true' : 'false'); });
     if (push !== false && !shared) { var p = new URLSearchParams(); if (both && S.view === 'places') p.set('view', 'places'); if (ev && !fixed && S.when !== 'weekend') p.set('when', S.when); if (ev && S.when === 'dates') { p.set('from', S.from); p.set('to', S.to); }
@@ -70,6 +76,8 @@
     var t = e.target.closest('button'); if (!t) return;
     if ('whenOpen' in t.dataset) { if (err) err.hidden = true; $('[data-from]', whenD).value = S.when === 'dates' ? S.from : ''; $('[data-to]', whenD).value = S.when === 'dates' ? S.to : ''; return whenD.showModal(); }
     if ('popClose' in t.dataset) return t.closest('dialog').close();
+    // on a month or list page a quick range opens the main page with that range
+    if (t.dataset.when && fixed) { location.href = '/whats-on/' + (t.dataset.when === 'weekend' ? '' : '?when=' + t.dataset.when); return; }
     if (t.dataset.when) { S.when = t.dataset.when; whenD.close(); return apply(); }
     if (t.dataset.cat) { if (S.cats.has(t.dataset.cat)) S.cats.delete(t.dataset.cat); else { S.cats.add(t.dataset.cat); if (window.aaTrack) window.aaTrack('filter_category', { category: t.dataset.cat, view: S.view }); } return apply(); }
     if (t.dataset.flag) { if (S.flags.has(t.dataset.flag)) S.flags.delete(t.dataset.flag); else S.flags.add(t.dataset.flag); return apply(); }
@@ -84,7 +92,7 @@
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeFilters(true); });
   // the From/To pair: choosing To before From says so, and nothing changes until it is put right
   var df = whenD && $('[data-dates]', whenD); if (df) df.addEventListener('submit', function (e) { e.preventDefault(); var f = $('[data-from]', df).value, t = $('[data-to]', df).value, msg = !f || !t ? 'Choose both a From and a To date.' : t < f ? 'The To date is before the From date. Choose a To date on or after ' + fmt(f) + '.' : '';
-    err.textContent = msg; err.hidden = !msg; if (msg) return void $(t && f && t < f ? '[data-to]' : !f ? '[data-from]' : '[data-to]', df).focus(); S.when = 'dates'; S.from = f; S.to = t > horizon ? horizon : t; whenD.close(); apply(); });
+    err.textContent = msg; err.hidden = !msg; if (msg) return void $(t && f && t < f ? '[data-to]' : !f ? '[data-from]' : '[data-to]', df).focus(); if (fixed) { location.href = '/whats-on/?when=dates&from=' + f + '&to=' + (t > horizon ? horizon : t); return; } S.when = 'dates'; S.from = f; S.to = t > horizon ? horizon : t; whenD.close(); apply(); });
   var form = doc.querySelector('[data-email-form]'); if (form) form.addEventListener('submit', function (e) { e.preventDefault(); fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } }).then(function (r) { if (!r.ok) throw 0; form.querySelector('.wl2__row').hidden = true; form.querySelector('.wl2__done').hidden = false; if (window.aaTrack) window.aaTrack('email_signup', { list: 'this-weekend' }); }).catch(function () { form.submit(); }); });
 
   // ---- the map: loaded only when asked for. A sticky column on a desktop; a full-screen dialog on a phone. ----

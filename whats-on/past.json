@@ -44,7 +44,7 @@
   "placeId": "pollak-vineyards"
  },
  "live-music-greg-ward-starr-hill-brewery-2026-12-18": {
-  "title": "Live Music: Greg Ward",
+  "title": "Live music: Greg Ward",
   "day": "2026-12-18",
   "venue": "Starr Hill Brewery",
   "placeId": "starr-hill-brewery"
@@ -68,19 +68,19 @@
   "placeId": "glass-hollow-studios"
  },
  "live-music-shane-click-afton-mountain-vineyards-2026-12-19": {
-  "title": "Live Music: Shane Click",
+  "title": "Live music: Shane Click",
   "day": "2026-12-19",
   "venue": "Afton Mountain Vineyards",
   "placeId": "afton-mountain-vineyards"
  },
  "live-music-with-john-and-jim-valley-road-vineyards-2026-12-19": {
-  "title": "Live Music with John and Jim",
+  "title": "Live music: John and Jim",
   "day": "2026-12-19",
   "venue": "Valley Road Vineyards",
   "placeId": "valley-road-vineyards"
  },
  "live-music-sean-stringer-brewing-tree-beer-co-2026-12-19": {
-  "title": "Live Music: Sean Stringer",
+  "title": "Live music: Sean Stringer",
   "day": "2026-12-19",
   "venue": "Brewing Tree Beer Co",
   "placeId": "brewing-tree-beer-co"
@@ -92,7 +92,7 @@
   "placeId": "blue-mountain-barrel-house"
  },
  "live-music-kurt-crandall-starr-hill-brewery-2026-12-19": {
-  "title": "Live Music: Kurt Crandall",
+  "title": "Live music: Kurt Crandall",
   "day": "2026-12-19",
   "venue": "Starr Hill Brewery",
   "placeId": "starr-hill-brewery"
@@ -134,13 +134,13 @@
   "placeId": "starr-hill-brewery"
  },
  "live-music-rob-midnight-afton-mountain-vineyards-2026-12-26": {
-  "title": "Live Music: Rob Midnight",
+  "title": "Live music: Rob Midnight",
   "day": "2026-12-26",
   "venue": "Afton Mountain Vineyards",
   "placeId": "afton-mountain-vineyards"
  },
  "live-music-alex-arbaugh-brewing-tree-beer-co-2026-12-26": {
-  "title": "Live Music: Alex Arbaugh",
+  "title": "Live music: Alex Arbaugh",
   "day": "2026-12-26",
   "venue": "Brewing Tree Beer Co",
   "placeId": "brewing-tree-beer-co"
@@ -242,7 +242,7 @@
   "placeId": "bold-rock-hard-cider"
  },
  "live-music-lama-and-the-hound-bold-rock-hard-cider-2027-01-30": {
-  "title": "Live Music: Lama and the Hound",
+  "title": "Live music: Lama and the Hound",
   "day": "2027-01-30",
   "venue": "Bold Rock Hard Cider",
   "placeId": "bold-rock-hard-cider"
@@ -788,7 +788,7 @@
   "placeId": "hazy-mountain-vineyards-brewery"
  },
  "ribs-and-jibs-terrain-park-event-mlk-weekend-wintergreen-resort-2027-01-16": {
-  "title": "Ribs and Jibs Terrain Park Event / MLK Weekend",
+  "title": "Ribs and Jibs Terrain Park Event (MLK weekend)",
   "day": "2027-01-16",
   "venue": "Wintergreen Resort",
   "placeId": "wintergreen-resort"
