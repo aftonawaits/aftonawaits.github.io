@@ -789,4 +789,15 @@ DESCRIPTION:Virginia men’s lacrosse hosts Fairfield at Klöckner Stadiu
  m in Charlottesville.
 URL:https://aftonawaits.com/whats-on/e/uva-men-s-lacrosse-vs-fairfield-klo-ckner-stadium-2027-02-14/
 END:VEVENT
+BEGIN:VEVENT
+UID:uva-men-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-15@aftonawaits.com
+DTSTAMP:20261216T131116Z
+DTSTART:20270216T000000Z
+SUMMARY:UVA men’s basketball vs. Louisville
+LOCATION:John Paul Jones Arena\, Copeley Rd\, Charlottesville\, VA 229
+ 04
+DESCRIPTION:Virginia men’s basketball hosts Louisville at John Paul Jo
+ nes Arena in Charlottesville.
+URL:https://aftonawaits.com/whats-on/e/uva-men-s-basketball-vs-louisville-john-paul-jones-arena-2027-02-15/
+END:VEVENT
 END:VCALENDAR
