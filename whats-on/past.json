@@ -846,5 +846,47 @@
   "day": "2027-02-12",
   "venue": "Wintergreen Resort",
   "placeId": "wintergreen-resort"
+ },
+ "deep-dive-into-tasting-masterclass-king-family-vineyards-2027-01-26": {
+  "title": "Deep Dive into Tasting Masterclass",
+  "day": "2027-01-26",
+  "venue": "King Family Vineyards",
+  "placeId": "king-family-vineyards"
+ },
+ "deep-dive-into-tasting-masterclass-king-family-vineyards-2027-01-28": {
+  "title": "Deep Dive into Tasting Masterclass",
+  "day": "2027-01-28",
+  "venue": "King Family Vineyards",
+  "placeId": "king-family-vineyards"
+ },
+ "tour-de-france-with-a-virginia-detour-masterclass-king-family-vineyards-2027-02-23": {
+  "title": "Tour de France with a Virginia Detour Masterclass",
+  "day": "2027-02-23",
+  "venue": "King Family Vineyards",
+  "placeId": "king-family-vineyards"
+ },
+ "tour-de-france-with-a-virginia-detour-masterclass-king-family-vineyards-2027-02-25": {
+  "title": "Tour de France with a Virginia Detour Masterclass",
+  "day": "2027-02-25",
+  "venue": "King Family Vineyards",
+  "placeId": "king-family-vineyards"
+ },
+ "uva-softball-vs-clemson-palmer-park-2027-03-19": {
+  "title": "UVA softball vs. Clemson",
+  "day": "2027-03-19",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-nc-state-disharoon-park-2027-03-19": {
+  "title": "UVA baseball vs. NC State",
+  "day": "2027-03-19",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "tv-trivia-the-office-bold-rock-hard-cider-2027-03-19": {
+  "title": "TV Trivia: The Office",
+  "day": "2027-03-19",
+  "venue": "Bold Rock Hard Cider",
+  "placeId": "bold-rock-hard-cider"
  }
 }
