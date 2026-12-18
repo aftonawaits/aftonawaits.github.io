@@ -888,5 +888,35 @@
   "day": "2027-03-19",
   "venue": "Bold Rock Hard Cider",
   "placeId": "bold-rock-hard-cider"
+ },
+ "the-grinch-at-the-holiday-lights-festival-brewing-tree-beer-co-2026-12-19": {
+  "title": "The Grinch at the Holiday Lights Festival",
+  "day": "2026-12-19",
+  "venue": "Brewing Tree Beer Co",
+  "placeId": "brewing-tree-beer-co"
+ },
+ "uva-women-s-lacrosse-vs-louisville-klo-ckner-stadium-2027-03-20": {
+  "title": "UVA women’s lacrosse vs. Louisville",
+  "day": "2027-03-20",
+  "venue": "Klöckner Stadium",
+  "placeId": null
+ },
+ "uva-softball-vs-clemson-palmer-park-2027-03-20": {
+  "title": "UVA softball vs. Clemson",
+  "day": "2027-03-20",
+  "venue": "Palmer Park",
+  "placeId": null
+ },
+ "uva-baseball-vs-nc-state-disharoon-park-2027-03-20": {
+  "title": "UVA baseball vs. NC State",
+  "day": "2027-03-20",
+  "venue": "Disharoon Park",
+  "placeId": null
+ },
+ "uva-men-s-lacrosse-vs-maryland-klo-ckner-stadium-2027-03-20": {
+  "title": "UVA men’s lacrosse vs. Maryland",
+  "day": "2027-03-20",
+  "venue": "Klöckner Stadium",
+  "placeId": null
  }
 }
