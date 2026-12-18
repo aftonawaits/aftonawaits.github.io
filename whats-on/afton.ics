@@ -32,25 +32,6 @@ DESCRIPTION:A lakeside walk through holiday light displays at Boar’s H
 URL:https://aftonawaits.com/whats-on/e/winter-wander-trail-of-lights-boar-s-head-resort/
 END:VEVENT
 BEGIN:VEVENT
-UID:trail-run-club-starr-hill-brewery-2026-12-17@aftonawaits.com
-DTSTAMP:20261217T095538Z
-DTSTART:20261217T230000Z
-DTEND:20261218T000000Z
-SUMMARY:Trail Run Club
-LOCATION:Starr Hill Brewery\, 5391 Three Notch'd Rd Crozet\, VA 22932
-URL:https://aftonawaits.com/whats-on/e/trail-run-club-starr-hill-brewery-2026-12-17/
-END:VEVENT
-BEGIN:VEVENT
-UID:bold-book-club-it-s-beginning-to-look-a-lot-like-murder-bold-rock-hard-cider-2026-12-17@aftonawaits.com
-DTSTAMP:20261217T095538Z
-DTSTART:20261217T233000Z
-DTEND:20261218T013000Z
-SUMMARY:Bold Book Club: It’s Beginning to Look a Lot Like Murder
-LOCATION:Bold Rock Hard Cider\, 1020 Rockfish Valley Hwy\, Nellysford\
- , VA 22958
-URL:https://aftonawaits.com/whats-on/e/bold-book-club-it-s-beginning-to-look-a-lot-like-murder-bold-rock-hard-cider-2026-12-17/
-END:VEVENT
-BEGIN:VEVENT
 UID:make-a-glass-ornament-class-glass-hollow-studios-2026-12-18@aftonawaits.com
 DTSTAMP:20261217T095538Z
 DTSTART;VALUE=DATE:20261218
